@@ -149,7 +149,7 @@
           </div>
 
           <div class="pt-2 border-t border-slate-700/50 flex items-center justify-between text-[11px] text-slate-400 font-medium">
-            <span>#VAAcademiesHub</span>
+            <span>#VAandOpsHub</span>
             <span>vaandopshub.github.io</span>
           </div>
         </div>
@@ -467,14 +467,14 @@
 
         let post = '';
         if (currentTone === 'milestone') {
-          post = `Small milestone I'm proud of: I just wrapped up the ${track.program} track at @VA & Ops Hub${scoreNote}.\n\nI practiced hands-on workflows like ${track.skills}—and everything was free and self-paced, which made it easy to learn alongside my regular schedule.\n\nIf you're sharpening your virtual assistant or remote ops skills, it's a solid place to start.${verifyLine}\n\n#VirtualAssistant #RemoteWork #VAAcademiesHub`;
+          post = `Small milestone I'm proud of: I just wrapped up the ${track.program} track at @VA & Ops Hub${scoreNote}.\n\nI practiced hands-on workflows like ${track.skills}—and everything was free and self-paced, which made it easy to learn alongside my regular schedule.\n\nIf you're sharpening your virtual assistant or remote ops skills, it's a solid place to start.${verifyLine}\n\n#VirtualAssistant #RemoteWork #VAandOpsHub`;
         } else if (currentTone === 'skills') {
           const items = track.skills.split(',').map(x => '• ' + x.trim().replace(/^and\s+/i, '')).join('\n');
-          post = `Just completed ${track.name} (${track.program})${scoreNote} via @VA & Ops Hub.\n\nA few practical workflows I worked through:\n${items}\n\nSharing in case anyone else is building practical operations skills right now.${verifyLine}\n\n#ExecutiveAssistant #Operations #VAAcademiesHub`;
+          post = `Just completed ${track.name} (${track.program})${scoreNote} via @VA & Ops Hub.\n\nA few practical workflows I worked through:\n${items}\n\nSharing in case anyone else is building practical operations skills right now.${verifyLine}\n\n#ExecutiveAssistant #Operations #VAandOpsHub`;
         } else if (currentTone === 'wrapped') {
-          post = `My ${new Date().getFullYear()} VA Learning Wrapped on @VA & Ops Hub:\n• ${s.totalLessons} lessons completed across ${s.tracksStarted} track(s)\n• ${s.totalXP.toLocaleString()} XP earned\n• ${s.certsEarned}/12 verified certificate(s)\n• Learner style: ${s.archetype.title}\n\nNice way to look back at steady progress without paying for expensive courses.${verifyLine}\n\n#VAWrapped #RemoteOps #VAAcademiesHub`;
+          post = `My ${new Date().getFullYear()} VA Learning Wrapped on @VA & Ops Hub:\n• ${s.totalLessons} lessons completed across ${s.tracksStarted} track(s)\n• ${s.totalXP.toLocaleString()} XP earned\n• ${s.certsEarned}/12 verified certificate(s)\n• Learner style: ${s.archetype.title}\n\nNice way to look back at steady progress without paying for expensive courses.${verifyLine}\n\n#VAWrapped #RemoteOps #VAandOpsHub`;
         } else {
-          post = `Wrapped up ${track.name}${scoreNote} at @VA & Ops Hub — practical, free, self-paced training in ${track.skills.split(',')[0].trim()} & more.${verifyLine} #VAAcademiesHub`;
+          post = `Wrapped up ${track.name}${scoreNote} at @VA & Ops Hub — practical, free, self-paced training in ${track.skills.split(',')[0].trim()} & more.${verifyLine} #VAandOpsHub`;
         }
 
         const ta = document.getElementById('postTextarea');
@@ -531,7 +531,7 @@
         // Brand tag
         ctx.fillStyle = '#34d399';
         ctx.font = '800 28px Inter, Arial, sans-serif';
-        ctx.fillText('VA ACADEMIES HUB  •  LEARNING WRAPPED', 108, 148);
+        ctx.fillText('VA & OPS HUB  •  LEARNING WRAPPED', 108, 148);
 
         // Year pill
         ctx.fillStyle = 'rgba(15, 23, 42, 0.85)';
@@ -594,7 +594,7 @@
 
         ctx.fillStyle = '#34d399';
         ctx.font = '700 24px Inter, Arial, sans-serif';
-        ctx.fillText('#VAAcademiesHub', 108, 992);
+        ctx.fillText('#VAandOpsHub', 108, 992);
 
         ctx.fillStyle = '#94a3b8';
         ctx.textAlign = 'right';
