@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DY7SP4HKY0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DY7SP4HKY0');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/jpeg" href="favicon.jpg" />
+  <title>My VA Learning Wrapped &amp; Share Studio — VA &amp; Ops Hub</title>
+  <meta name="description" content="See your free Virtual Assistant learning progress as a shareable Wrapped recap card, and generate natural LinkedIn, Facebook, X, or WhatsApp posts celebrating your verified achievement." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://vaandopshub.github.io/wrapped.html" />
+  <meta property="og:title" content="My VA Learning Wrapped — VA &amp; Ops Hub" />
+  <meta property="og:description" content="Celebrate your Virtual Assistant learning milestones with a custom shareable Wrapped card and natural achievement posts." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vaandopshub.github.io/wrapped.html" />
+  <meta property="og:image" content="https://vaandopshub.github.io/og-cover.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #060b16; color: #f8fafc;
+    }
+    .glass {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      backdrop-filter: blur(12px);
+    }
+    .wrapped-bg {
+      background:
+        radial-gradient(ellipse at 18% 12%, rgba(16, 185, 129, 0.24), transparent 50%),
+        radial-gradient(ellipse at 82% 88%, rgba(99, 102, 241, 0.28), transparent 52%),
+        radial-gradient(ellipse at 50% 45%, rgba(245, 158, 11, 0.10), transparent 58%),
+        #0b1224;
+    }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid #10b981;
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Minimal, non-intrusive top bar -->
+  <header class="border-b border-slate-800/80 bg-slate-950/75 backdrop-blur sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 text-white font-extrabold tracking-tight text-sm sm:text-base hover:opacity-90">
+        <img src="favicon.jpg" alt="VA &amp; Ops Hub" class="w-8 h-8 rounded-lg object-cover border border-emerald-500/40" />
+        <span>VA &amp; Ops Hub</span>
+      </a>
+      <nav class="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm font-semibold text-slate-300">
+        <a href="index.html" class="hover:text-white">All 16 Tracks</a>
+        <a href="verify.html" class="hidden sm:inline hover:text-emerald-300">Verify Cert</a>
+        <a href="inbox-drill.html" class="hidden sm:inline hover:text-amber-300">5-Min Drill</a>
+        <a href="https://www.linkedin.com/company/145643818/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10">
+    <!-- Hero -->
+    <section class="text-center space-y-3 max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-bold tracking-wide uppercase">
+        <span>100% Local &amp; Private</span>
+        <span class="opacity-50">•</span>
+        <span>Zero Login</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white">
+        Your <span class="bg-gradient-to-r from-emerald-400 via-teal-300 to-indigo-400 bg-clip-text text-transparent">VA Learning Wrapped</span> &amp; Share Studio
+      </h1>
+      <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+        See how far you've come across all 16 academies right from this browser. Download a shareable recap card or copy a natural, non-salesy post celebrating your milestone on LinkedIn, Facebook, X, or WhatsApp.
+      </p>
+    </section>
+
+    <!-- Wrapped Mode Banner (auto-shown if 0 local progress) -->
+    <div id="emptyNotice" class="hidden max-w-3xl mx-auto rounded-2xl border border-amber-500/30 bg-amber-500/10 px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="space-y-1">
+        <p class="text-sm font-bold text-amber-200">No learning progress saved in this browser yet</p>
+        <p class="text-xs text-slate-300">You're viewing a sample preview below. Complete even 1 lesson or pass a track exam on this device to unlock your real stats—or enter a Certificate ID manually in the Share Studio.</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="index.html" class="px-3.5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition">Start a Track →</a>
+      </div>
+    </div>
+
+    <!-- Section 1: Interactive Wrapped Recap -->
+    <section class="grid lg:grid-cols-12 gap-6 items-start">
+      <!-- Live Branded Preview Card -->
+      <div class="lg:col-span-5 space-y-4">
+        <div class="wrapped-bg rounded-3xl border border-slate-700/70 p-6 sm:p-7 shadow-2xl space-y-6 relative overflow-hidden">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+              <img src="favicon.jpg" alt="" class="w-7 h-7 rounded-md border border-emerald-400/40" />
+              <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-300">VA Wrapped</span>
+            </div>
+            <span id="cardYearBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">2026</span>
+          </div>
+
+          <div class="space-y-1.5">
+            <p id="cardArchetypeLabel" class="text-xs font-bold uppercase tracking-widest text-indigo-300">Your Learner Archetype</p>
+            <h2 id="cardArchetypeTitle" class="text-2xl sm:text-3xl font-black text-white leading-tight">First-Step Explorer</h2>
+            <p id="cardLearnerName" class="text-sm font-medium text-slate-300">Ready to build ops mastery</p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-2xl bg-slate-950/60 border border-slate-700/60 p-3.5">
+              <div id="statXP" class="text-2xl font-black text-emerald-400">0</div>
+              <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wide mt-0.5">Total XP</div>
+            </div>
+            <div class="rounded-2xl bg-slate-950/60 border border-slate-700/60 p-3.5">
+              <div id="statLessons" class="text-2xl font-black text-white">0</div>
+              <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wide mt-0.5">Lessons Done</div>
+            </div>
+            <div class="rounded-2xl bg-slate-950/60 border border-slate-700/60 p-3.5">
+              <div id="statCerts" class="text-2xl font-black text-indigo-300">0 / 12</div>
+              <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wide mt-0.5">Certificates</div>
+            </div>
+            <div class="rounded-2xl bg-slate-950/60 border border-slate-700/60 p-3.5">
+              <div id="statBestExam" class="text-2xl font-black text-amber-300">—</div>
+              <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wide mt-0.5">Best Exam</div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-slate-950/55 border border-slate-700/60 p-3.5 flex items-center justify-between gap-3">
+            <div>
+              <div class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Top Focus Track</div>
+              <div id="cardTopTrack" class="text-sm font-bold text-white mt-0.5">Pick your first track</div>
+            </div>
+            <span id="cardQuizzesBadge" class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">0 quizzes passed</span>
+          </div>
+
+          <div class="pt-2 border-t border-slate-700/50 flex items-center justify-between text-[11px] text-slate-400 font-medium">
+            <span>#VAAcademiesHub</span>
+            <span>vaandopshub.github.io</span>
+          </div>
+        </div>
+
+        <!-- Optional Name Input + Download Button -->
+        <div class="glass rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between gap-3">
+            <label for="displayNameInput" class="text-xs font-bold text-slate-300">Name shown on card (optional)</label>
+            <button id="toggleSampleBtn" type="button" class="text-[11px] font-semibold text-indigo-300 hover:text-indigo-200 underline cursor-pointer">Preview sample</button>
+          </div>
+          <input id="displayNameInput" type="text" maxlength="48" placeholder="e.g., Your Name" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/80 border border-slate-700 text-sm text-white placeholder:text-slate-500" />
+          <button id="downloadWrappedBtn" type="button" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition cursor-pointer">
+            Download Shareable Card (1080×1080 PNG)
+          </button>
+          <p class="text-[11px] text-slate-400 text-center">
+            Generated privately inside your browser — nothing is uploaded anywhere.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Column: Track Progress Breakdown + Story Highlights -->
+      <div class="lg:col-span-7 space-y-6">
+        <!-- Highlights Grid -->
+        <div class="glass rounded-3xl p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-lg sm:text-xl font-extrabold text-white">Your Progress Snapshot</h2>
+            <span id="tracksStartedBadge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-500/15 border border-indigo-500/30 text-indigo-300">0 of 16 tracks started</span>
+          </div>
+          <div id="trackBarsContainer" class="grid sm:grid-cols-2 gap-3"></div>
+        </div>
+
+        <!-- Natural Achievement Post Builder -->
+        <div id="share-studio" class="glass rounded-3xl p-6 space-y-5">
+          <div class="space-y-1">
+            <div class="text-[11px] font-bold uppercase tracking-widest text-emerald-300">Natural Organic Share Studio</div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-white">Share What You Achieved — Without Sounding Salesy</h2>
+            <p class="text-xs text-slate-400">Pick a tone, edit it in your own words, copy it, and share it naturally to celebrate your work.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label for="shareTrackSelect" class="block text-xs font-bold text-slate-300 mb-1.5">Achievement / Track</label>
+              <select id="shareTrackSelect" class="w-full px-3 py-2.5 rounded-xl bg-slate-950/80 border border-slate-700 text-sm text-white"></select>
+            </div>
+            <div>
+              <label for="shareCertIdInput" class="block text-xs font-bold text-slate-300 mb-1.5">Certificate ID (optional)</label>
+              <input id="shareCertIdInput" type="text" maxlength="40" placeholder="e.g., SOA-2026-..." class="w-full px-3 py-2.5 rounded-xl bg-slate-950/80 border border-slate-700 text-sm text-white placeholder:text-slate-500" />
+            </div>
+          </div>
+
+          <!-- Tone selector -->
+          <div class="space-y-1.5">
+            <span class="block text-xs font-bold text-slate-300">Post style</span>
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Post tone">
+              <button type="button" data-tone="milestone" class="tone-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-emerald-500 bg-emerald-500/15 text-emerald-200 cursor-pointer">Milestone &amp; Gratitude</button>
+              <button type="button" data-tone="skills" class="tone-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-700 bg-slate-900/70 text-slate-300 hover:text-white cursor-pointer">Skills Breakdown</button>
+              <button type="button" data-tone="wrapped" class="tone-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-700 bg-slate-900/70 text-slate-300 hover:text-white cursor-pointer">My Wrapped Recap</button>
+              <button type="button" data-tone="short" class="tone-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-700 bg-slate-900/70 text-slate-300 hover:text-white cursor-pointer">Short (X / WhatsApp)</button>
+            </div>
+          </div>
+
+          <!-- Editable caption box -->
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <label for="postTextarea" class="text-xs font-bold text-slate-300">Your post draft (editable)</label>
+              <span id="charCountLabel" class="text-[11px] text-slate-400">0 chars</span>
+            </div>
+            <textarea id="postTextarea" rows="7" class="w-full p-3.5 rounded-2xl bg-slate-950/90 border border-slate-700 text-sm text-slate-100 leading-relaxed resize-y"></textarea>
+            <p class="text-[11px] text-slate-400">
+              Tip for LinkedIn: after pasting, delete &amp; retype <strong class="text-emerald-300">@VA &amp; Ops Hub</strong> and pick our page from the dropdown so it turns into a clickable tag.
+            </p>
+          </div>
+
+          <!-- Action buttons -->
+          <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-2.5">
+            <button id="copyPostBtn" type="button" class="lg:col-span-2 py-2.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm transition cursor-pointer">Copy Post Text</button>
+            <a id="shareLinkedInBtn" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-[#0A66C2] hover:opacity-90 text-white font-bold text-xs text-center transition">LinkedIn</a>
+            <a id="shareFacebookBtn" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-[#1877F2] hover:opacity-90 text-white font-bold text-xs text-center transition">Facebook</a>
+            <div class="grid grid-cols-2 gap-2.5">
+              <a id="shareXBtn" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold text-xs text-center transition">X</a>
+              <a id="shareWhatsAppBtn" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 px-2 rounded-xl bg-[#25D366]/20 hover:bg-[#25D366]/30 border border-[#25D366]/50 text-emerald-200 font-bold text-xs text-center transition">WhatsApp</a>
+            </div>
+          </div>
+          <p id="copyFeedback" class="hidden text-xs font-bold text-emerald-400 text-center" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hidden canvas for crisp 1080x1080 export -->
+    <canvas id="wrappedCanvas" width="1080" height="1080" class="hidden" aria-hidden="true"></canvas>
+  </main>
+
+  <footer class="mt-10 border-t border-slate-800/80 py-6 text-center text-xs text-slate-400 px-4">
+    <div class="flex flex-wrap items-center justify-center gap-4 font-semibold mb-2">
+      <a href="index.html" class="hover:text-white">All 16 Tracks</a>
+      <a href="verify.html" class="hover:text-emerald-300">Verify Certificate</a>
+      <a href="about.html" class="hover:text-white">About</a>
+      <a href="faq.html" class="hover:text-white">FAQ</a>
+      <a href="privacy.html" class="hover:text-white">Privacy &amp; Cookies</a>
+      <a href="partners.html" class="hover:text-white">Partners</a>
+      <a href="https://www.linkedin.com/company/145643818/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-300">LinkedIn</a>
+    </div>
+    <p class="text-[11px] text-slate-500">All Wrapped stats are calculated locally from your browser storage—no account or login required.</p>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const HUB_URL = 'https://vaandopshub.github.io/';
+      const VERIFY_URL = 'https://vaandopshub.github.io/verify.html';
+      const LINKEDIN_PAGE = 'https://www.linkedin.com/company/145643818/';
+
+      // Exact read-only map matching index.html TRACK_STORAGE_MAP
+      const TRACKS = [
+        { id: 'buildops', key: 'buildops_academy_v1', name: 'BuildOps Academy', program: 'Construction Administration', file: 'buildops.html', skills: 'RFIs, submittals, COIs, lien waivers & pay apps' },
+        { id: 'execdesk', key: 'execdesk_academy_v1', name: 'ExecDesk Academy', program: 'Executive Virtual Assistant', file: 'execdesk.html', skills: 'inbox triage, executive writing, global scheduling & SOPs' },
+        { id: 'realtyops', key: 'realtyops_academy_v1', name: 'RealtyOps Academy', program: 'Real Estate Transaction Coordinator', file: 'realtyops.html', skills: 'MLS prep, contract-to-close timelines & escrow coordination' },
+        { id: 'meddesk', key: 'meddesk_academy_v1', name: 'MedDesk Academy', program: 'Medical Virtual Assistant & HIPAA', file: 'meddesk.html', skills: 'HIPAA privacy, patient intake, insurance checks & EHR scheduling' },
+        { id: 'shopops', key: 'shopops_academy_v1', name: 'ShopOps Academy', program: 'E-Commerce & Shopify Operations', file: 'shopops.html', skills: 'Shopify listings, order fulfillment, returns & customer workflows' },
+        { id: 'ledgerops', key: 'ledgerops_academy_v1', name: 'LedgerOps Academy', program: 'Bookkeeping & QuickBooks/Xero', file: 'ledgerops.html', skills: 'bank reconciliation, AP/AR workflows, expense coding & W-9/1099s' },
+        { id: 'contentops', key: 'contentops_academy_v1', name: 'ContentOps Academy', program: 'Social Media & Content Operations', file: 'contentops.html', skills: 'content pillars, calendars, repurposing & community workflows' },
+        { id: 'lexdesk', key: 'lexdesk_academy_v1', name: 'LexDesk Academy', program: 'Legal Virtual Assistant', file: 'lexdesk.html', skills: 'client intake, conflict checks, docketing & confidentiality' },
+        { id: 'talentops', key: 'talentops_academy_v1', name: 'TalentOps Academy', program: 'HR & Recruiting Coordinator', file: 'talentops.html', skills: 'Boolean sourcing, ATS pipelines, scorecards & onboarding' },
+        { id: 'growthops', key: 'growthops_academy_v1', name: 'GrowthOps Academy', program: 'Marketing & CRM Automation', file: 'growthops.html', skills: 'CRM pipelines, UTMs, email QA & landing-page checks' },
+        { id: 'autoai', key: 'va_hub_autoai_v1', name: 'AutoAI Academy', program: 'AI & Workflow Automation VA', file: 'autoai.html', skills: 'structured prompting, webhooks, Zapier/Make & AI-ready SOPs' },
+        { id: 'leadops', key: 'va_hub_leadops_v1', name: 'LeadOps Academy', program: 'Lead Generation & Outbound Sales VA', file: 'leadops.html', skills: 'ICP research, list verification, cold email & LinkedIn selling' },
+        { id: 'secureops', key: 'va_hub_secureops_v1', name: 'SecureOps Academy', program: 'Cybersecurity & Data Privacy', file: 'secureops.html', skills: 'MFA, password hygiene, phishing defense, least privilege & privacy' },
+        { id: 'dataops', key: 'va_hub_dataops_v1', name: 'DataOps Academy', program: 'Data Analytics & BI Operations', file: 'dataops.html', skills: 'Excel, Google Sheets, SQL, Power BI & KPI dashboards' },
+        { id: 'projectops', key: 'va_hub_projectops_v1', name: 'ProjectOps Academy', program: 'Project Management & Coordination', file: 'projectops.html', skills: 'WBS, scheduling, RAID logs, Asana, ClickUp, Jira & status reports' },
+        { id: 'clientops', key: 'va_hub_clientops_v1', name: 'ClientOps Academy', program: 'Customer Success & Support Ops', file: 'clientops.html', skills: 'onboarding, Zendesk, SLAs, escalations & CSAT/NPS' }
+      ];
+
+      let useSampleMode = false;
+      let currentTone = 'milestone';
+      let currentStats = null;
+
+      function trackEvent(name, params) {
+        try {
+          if (typeof gtag === 'function') gtag('event', name, params || {});
+        } catch (e) {}
+      }
+
+      function computeTrackStats(rawJson) {
+        if (!rawJson) return { started: false, lessons: 0, quizzesPassed: 0, masteredCards: 0, xp: 0, passed: false, score: 0, total: 0, pct: 0, certId: '', learnerName: '' };
+        try {
+          const s = JSON.parse(rawJson);
+          const lessons = Array.isArray(s.completedLessons) ? s.completedLessons.length : 0;
+          const qObj = s.quizScores && typeof s.quizScores === 'object' ? Object.values(s.quizScores) : [];
+          const quizzesPassed = qObj.filter(q => q && q.passed).length;
+          const quizXP = qObj.reduce((acc, q) => acc + ((q && q.score ? q.score : 0) * 40) + (q && q.passed ? 100 : 0), 0);
+          const masteredCards = Array.isArray(s.masteredCards) ? s.masteredCards.length : 0;
+          const fe = s.finalExam || {};
+          const passed = Boolean(fe.passed);
+          const score = fe.score || 0;
+          const total = fe.total || 0;
+          const pct = total ? Math.round((score / total) * 100) : 0;
+          const xp = lessons * 50 + quizXP + masteredCards * 10 + (passed ? 500 : 0);
+          const started = lessons > 0 || quizzesPassed > 0 || masteredCards > 0 || passed;
+          return {
+            started,
+            lessons,
+            quizzesPassed,
+            masteredCards,
+            xp,
+            passed,
+            score,
+            total,
+            pct,
+            certId: s.certId || '',
+            learnerName: (s.certName || s.learnerName || '').trim()
+          };
+        } catch (e) {
+          return { started: false, lessons: 0, quizzesPassed: 0, masteredCards: 0, xp: 0, passed: false, score: 0, total: 0, pct: 0, certId: '', learnerName: '' };
+        }
+      }
+
+      function getRealSnapshot() {
+        const perTrack = TRACKS.map(t => {
+          let raw = null;
+          try { raw = localStorage.getItem(t.key); } catch (e) {}
+          return Object.assign({}, t, computeTrackStats(raw));
+        });
+        return aggregateSnapshot(perTrack, false);
+      }
+
+      function getSampleSnapshot() {
+        const perTrack = TRACKS.map((t, i) => {
+          if (t.id === 'execdesk') return Object.assign({}, t, { started: true, lessons: 32, quizzesPassed: 8, masteredCards: 18, xp: 3980, passed: true, score: 19, total: 20, pct: 95, certId: 'EDA-SAMPLE', learnerName: 'Sample Learner' });
+          if (t.id === 'autoai') return Object.assign({}, t, { started: true, lessons: 18, quizzesPassed: 4, masteredCards: 10, xp: 1820, passed: false, score: 0, total: 0, pct: 0, certId: '', learnerName: 'Sample Learner' });
+          if (t.id === 'leadops') return Object.assign({}, t, { started: true, lessons: 8, quizzesPassed: 2, masteredCards: 4, xp: 760, passed: false, score: 0, total: 0, pct: 0, certId: '', learnerName: 'Sample Learner' });
+          return Object.assign({}, t, { started: false, lessons: 0, quizzesPassed: 0, masteredCards: 0, xp: 0, passed: false, score: 0, total: 0, pct: 0, certId: '', learnerName: '' });
+        });
+        return aggregateSnapshot(perTrack, true);
+      }
+
+      function getArchetype(agg) {
+        if (agg.certsEarned >= 3) return { label: 'Multi-Track Builder', title: 'Full-Stack Ops Pro' };
+        if (agg.bestExamPct === 100 && agg.certsEarned >= 1) return { label: 'Verified Perfectionist', title: 'Precision Operator' };
+        if (agg.topTrack && agg.topTrack.id === 'autoai') return { label: 'Systems Thinker', title: 'AI-Ready Automator' };
+        if (agg.certsEarned >= 1) return { label: 'Certified Graduate', title: 'Proof-of-Work VA' };
+        if (agg.totalLessons >= 15) return { label: 'Consistent Momentum', title: 'Deep-Focus Learner' };
+        if (agg.totalLessons >= 1) return { label: 'Off The Starting Line', title: 'Rising Specialist' };
+        return { label: 'Ready to Begin', title: 'First-Step Explorer' };
+      }
+
+      function aggregateSnapshot(perTrack, isSample) {
+        const totalXP = perTrack.reduce((a, t) => a + t.xp, 0);
+        const totalLessons = perTrack.reduce((a, t) => a + t.lessons, 0);
+        const totalQuizzes = perTrack.reduce((a, t) => a + t.quizzesPassed, 0);
+        const tracksStarted = perTrack.filter(t => t.started).length;
+        const certsEarned = perTrack.filter(t => t.passed).length;
+        const bestTrack = perTrack.filter(t => t.passed).sort((a, b) => b.pct - a.pct)[0] || null;
+        const topTrack = perTrack.slice().sort((a, b) => b.xp - a.xp)[0];
+        const firstNamed = perTrack.find(t => t.learnerName);
+        const agg = {
+          isSample,
+          perTrack,
+          totalXP,
+          totalLessons,
+          totalQuizzes,
+          tracksStarted,
+          certsEarned,
+          bestExamScore: bestTrack ? `${bestTrack.score}/${bestTrack.total}` : '—',
+          bestExamPct: bestTrack ? bestTrack.pct : 0,
+          topTrack: topTrack && topTrack.started ? topTrack : null,
+          defaultName: firstNamed ? firstNamed.learnerName : ''
+        };
+        agg.archetype = getArchetype(agg);
+        return agg;
+      }
+
+      function renderWrapped() {
+        const real = getRealSnapshot();
+        const empty = real.tracksStarted === 0;
+        const emptyNotice = document.getElementById('emptyNotice');
+        const toggleBtn = document.getElementById('toggleSampleBtn');
+
+        if (empty && !useSampleMode) {
+          useSampleMode = true;
+          emptyNotice.classList.remove('hidden');
+        } else if (!empty) {
+          emptyNotice.classList.add('hidden');
+        }
+
+        currentStats = useSampleMode ? getSampleSnapshot() : real;
+        toggleBtn.textContent = useSampleMode ? (empty ? 'Showing sample preview' : 'Switch to my real stats') : 'Preview sample';
+
+        const nameInput = document.getElementById('displayNameInput');
+        if (!nameInput.value && !currentStats.isSample && currentStats.defaultName) {
+          nameInput.value = currentStats.defaultName;
+        }
+        const shownName = nameInput.value.trim() || (currentStats.isSample ? 'Sample Learner Preview' : 'VA & Ops Hub Learner');
+
+        document.getElementById('cardYearBadge').textContent = String(new Date().getFullYear());
+        document.getElementById('cardArchetypeLabel').textContent = currentStats.archetype.label;
+        document.getElementById('cardArchetypeTitle').textContent = currentStats.archetype.title;
+        document.getElementById('cardLearnerName').textContent = shownName;
+        document.getElementById('statXP').textContent = currentStats.totalXP.toLocaleString();
+        document.getElementById('statLessons').textContent = String(currentStats.totalLessons);
+        document.getElementById('statCerts').textContent = `${currentStats.certsEarned} / 12`;
+        document.getElementById('statBestExam').textContent = currentStats.bestExamScore;
+        document.getElementById('cardTopTrack').textContent = currentStats.topTrack ? currentStats.topTrack.name : 'Pick your first track';
+        document.getElementById('cardQuizzesBadge').textContent = `${currentStats.totalQuizzes} ${currentStats.totalQuizzes === 1 ? 'quiz' : 'quizzes'} passed`;
+        document.getElementById('tracksStartedBadge').textContent = `${currentStats.tracksStarted} of 16 tracks started`;
+
+        const bars = document.getElementById('trackBarsContainer');
+        bars.innerHTML = currentStats.perTrack.map(t => {
+          const pct = Math.min(100, Math.round((t.lessons / 32) * 100));
+          const badge = t.passed
+            ? `<span class="text-[10px] font-bold text-emerald-300">✓ ${t.score}/${t.total}</span>`
+            : (t.started ? `<span class="text-[10px] font-bold text-indigo-300">${pct}%</span>` : `<span class="text-[10px] text-slate-500">Not started</span>`);
+          return `<a href="${t.file}" class="block rounded-xl bg-slate-950/60 border border-slate-800 hover:border-slate-600 p-3 transition">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-xs font-bold text-slate-200 truncate">${t.name}</span>
+              ${badge}
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-slate-800 overflow-hidden">
+              <div class="h-full rounded-full ${t.passed ? 'bg-emerald-400' : 'bg-indigo-400'}" style="width:${pct}%"></div>
+            </div>
+          </a>`;
+        }).join('');
+
+        buildSharePost();
+      }
+
+      function populateTrackSelect() {
+        const sel = document.getElementById('shareTrackSelect');
+        sel.innerHTML = TRACKS.map(t => `<option value="${t.id}">${t.name} — ${t.program}</option>`).join('');
+        // Preselect certified track or top started track if available
+        const real = getRealSnapshot();
+        const pick = real.perTrack.find(t => t.passed) || real.topTrack || real.perTrack[0];
+        if (pick) {
+          sel.value = pick.id;
+          if (pick.certId) document.getElementById('shareCertIdInput').value = pick.certId;
+        }
+      }
+
+      function getShareUrl(certId) {
+        if (certId && certId !== 'EDA-SAMPLE') {
+          return `${VERIFY_URL}?id=${encodeURIComponent(certId)}`;
+        }
+        return `${HUB_URL}?utm_source=graduate_share&utm_medium=social&utm_campaign=organic_wrapped`;
+      }
+
+      function buildSharePost() {
+        const trackId = document.getElementById('shareTrackSelect').value;
+        const track = TRACKS.find(t => t.id === trackId) || TRACKS[0];
+        const certId = document.getElementById('shareCertIdInput').value.trim();
+        const shareUrl = getShareUrl(certId);
+        const s = currentStats || getRealSnapshot();
+        const trackStat = s.perTrack.find(t => t.id === trackId);
+        const scoreNote = trackStat && trackStat.passed ? ` (scored ${trackStat.score}/${trackStat.total})` : '';
+        const verifyLine = certId ? `\nVerify credential: ${shareUrl}` : `\nFree tracks: ${shareUrl}`;
+
+        let post = '';
+        if (currentTone === 'milestone') {
+          post = `Small milestone I'm proud of: I just wrapped up the ${track.program} track at @VA & Ops Hub${scoreNote}.\n\nI practiced hands-on workflows like ${track.skills}—and everything was free and self-paced, which made it easy to learn alongside my regular schedule.\n\nIf you're sharpening your virtual assistant or remote ops skills, it's a solid place to start.${verifyLine}\n\n#VirtualAssistant #RemoteWork #VAAcademiesHub`;
+        } else if (currentTone === 'skills') {
+          const items = track.skills.split(',').map(x => '• ' + x.trim().replace(/^and\s+/i, '')).join('\n');
+          post = `Just completed ${track.name} (${track.program})${scoreNote} via @VA & Ops Hub.\n\nA few practical workflows I worked through:\n${items}\n\nSharing in case anyone else is building practical operations skills right now.${verifyLine}\n\n#ExecutiveAssistant #Operations #VAAcademiesHub`;
+        } else if (currentTone === 'wrapped') {
+          post = `My ${new Date().getFullYear()} VA Learning Wrapped on @VA & Ops Hub:\n• ${s.totalLessons} lessons completed across ${s.tracksStarted} track(s)\n• ${s.totalXP.toLocaleString()} XP earned\n• ${s.certsEarned}/12 verified certificate(s)\n• Learner style: ${s.archetype.title}\n\nNice way to look back at steady progress without paying for expensive courses.${verifyLine}\n\n#VAWrapped #RemoteOps #VAAcademiesHub`;
+        } else {
+          post = `Wrapped up ${track.name}${scoreNote} at @VA & Ops Hub — practical, free, self-paced training in ${track.skills.split(',')[0].trim()} & more.${verifyLine} #VAAcademiesHub`;
+        }
+
+        const ta = document.getElementById('postTextarea');
+        ta.value = post;
+        updateShareLinks();
+      }
+
+      function updateShareLinks() {
+        const text = document.getElementById('postTextarea').value;
+        const certId = document.getElementById('shareCertIdInput').value.trim();
+        const url = getShareUrl(certId);
+
+        document.getElementById('charCountLabel').textContent = `${text.length} chars`;
+        document.getElementById('shareLinkedInBtn').href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
+        document.getElementById('shareFacebookBtn').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}&quote=${encodeURIComponent(text)}`;
+        document.getElementById('shareXBtn').href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}`;
+        document.getElementById('shareWhatsAppBtn').href = `https://wa.me/?text=${encodeURIComponent(text)}`;
+      }
+
+      function drawWrappedCanvas() {
+        const canvas = document.getElementById('wrappedCanvas');
+        const ctx = canvas.getContext('2d');
+        const W = 1080, H = 1080;
+        const s = currentStats || getRealSnapshot();
+        const displayName = document.getElementById('displayNameInput').value.trim() || (s.isSample ? 'Sample Preview' : 'VA & Ops Hub Learner');
+
+        // Background gradient
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, '#071022');
+        bg.addColorStop(0.5, '#0b1730');
+        bg.addColorStop(1, '#091124');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        // Soft glowing orbs
+        const glow1 = ctx.createRadialGradient(200, 180, 40, 200, 180, 460);
+        glow1.addColorStop(0, 'rgba(16, 185, 129, 0.30)');
+        glow1.addColorStop(1, 'rgba(16, 185, 129, 0)');
+        ctx.fillStyle = glow1;
+        ctx.fillRect(0, 0, W, H);
+
+        const glow2 = ctx.createRadialGradient(900, 900, 60, 900, 900, 520);
+        glow2.addColorStop(0, 'rgba(99, 102, 241, 0.32)');
+        glow2.addColorStop(1, 'rgba(99, 102, 241, 0)');
+        ctx.fillStyle = glow2;
+        ctx.fillRect(0, 0, W, H);
+
+        // Subtle frame
+        ctx.strokeStyle = 'rgba(148, 163, 184, 0.25)';
+        ctx.lineWidth = 3;
+        roundRect(ctx, 56, 56, W - 112, H - 112, 42);
+        ctx.stroke();
+
+        // Brand tag
+        ctx.fillStyle = '#34d399';
+        ctx.font = '800 28px Inter, Arial, sans-serif';
+        ctx.fillText('VA ACADEMIES HUB  •  LEARNING WRAPPED', 108, 148);
+
+        // Year pill
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.85)';
+        roundRect(ctx, 848, 108, 124, 54, 27);
+        ctx.fill();
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = '800 26px Inter, Arial, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(String(new Date().getFullYear()), 910, 144);
+        ctx.textAlign = 'left';
+
+        // Archetype + Name
+        ctx.fillStyle = '#a5b4fc';
+        ctx.font = '700 24px Inter, Arial, sans-serif';
+        ctx.fillText(s.archetype.label.toUpperCase(), 108, 250);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '900 72px Inter, Arial, sans-serif';
+        ctx.fillText(s.archetype.title, 108, 336);
+
+        ctx.fillStyle = '#cbd5e1';
+        ctx.font = '600 32px Inter, Arial, sans-serif';
+        ctx.fillText(displayName, 108, 392);
+
+        // 2x2 Stat tiles
+        const tiles = [
+          { val: s.totalXP.toLocaleString(), lbl: 'TOTAL XP', color: '#34d399', x: 108, y: 460 },
+          { val: String(s.totalLessons), lbl: 'LESSONS COMPLETED', color: '#ffffff', x: 558, y: 460 },
+          { val: `${s.certsEarned} / 12`, lbl: 'CERTIFICATES EARNED', color: '#a5b4fc', x: 108, y: 664 },
+          { val: s.bestExamScore, lbl: 'BEST FINAL EXAM', color: '#fbbf24', x: 558, y: 664 }
+        ];
+        tiles.forEach(tile => {
+          ctx.fillStyle = 'rgba(2, 6, 23, 0.65)';
+          roundRect(ctx, tile.x, tile.y, 414, 172, 28);
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          ctx.fillStyle = tile.color;
+          ctx.font = '900 62px Inter, Arial, sans-serif';
+          ctx.fillText(tile.val, tile.x + 34, tile.y + 92);
+
+          ctx.fillStyle = '#94a3b8';
+          ctx.font = '700 20px Inter, Arial, sans-serif';
+          ctx.fillText(tile.lbl, tile.x + 34, tile.y + 136);
+        });
+
+        // Top track footer strip
+        ctx.fillStyle = '#cbd5e1';
+        ctx.font = '600 26px Inter, Arial, sans-serif';
+        ctx.fillText('Top track: ' + (s.topTrack ? s.topTrack.name : '16 Free Tracks'), 108, 912);
+
+        // Divider + footer
+        ctx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+        ctx.beginPath();
+        ctx.moveTo(108, 948);
+        ctx.lineTo(972, 948);
+        ctx.stroke();
+
+        ctx.fillStyle = '#34d399';
+        ctx.font = '700 24px Inter, Arial, sans-serif';
+        ctx.fillText('#VAAcademiesHub', 108, 992);
+
+        ctx.fillStyle = '#94a3b8';
+        ctx.textAlign = 'right';
+        ctx.fillText('vaandopshub.github.io', 972, 992);
+        ctx.textAlign = 'left';
+
+        const link = document.createElement('a');
+        link.download = `va-learning-wrapped-${new Date().getFullYear()}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+
+        trackEvent('wrapped_card_downloaded', {
+          sample: s.isSample ? 'yes' : 'no',
+          certs_earned: s.certsEarned,
+          lessons_done: s.totalLessons
+        });
+      }
+
+      function roundRect(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.closePath();
+      }
+
+      // Wire events
+      document.getElementById('toggleSampleBtn').addEventListener('click', () => {
+        const real = getRealSnapshot();
+        if (real.tracksStarted === 0) return;
+        useSampleMode = !useSampleMode;
+        renderWrapped();
+      });
+      document.getElementById('displayNameInput').addEventListener('input', renderWrapped);
+      document.getElementById('downloadWrappedBtn').addEventListener('click', drawWrappedCanvas);
+      document.getElementById('shareTrackSelect').addEventListener('change', () => {
+        const id = document.getElementById('shareTrackSelect').value;
+        const found = getRealSnapshot().perTrack.find(t => t.id === id);
+        if (found && found.certId) document.getElementById('shareCertIdInput').value = found.certId;
+        buildSharePost();
+      });
+      document.getElementById('shareCertIdInput').addEventListener('input', buildSharePost);
+      document.getElementById('postTextarea').addEventListener('input', updateShareLinks);
+
+      document.querySelectorAll('.tone-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentTone = btn.getAttribute('data-tone');
+          document.querySelectorAll('.tone-btn').forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('border-emerald-500', active);
+            b.classList.toggle('bg-emerald-500/15', active);
+            b.classList.toggle('text-emerald-200', active);
+            b.classList.toggle('border-slate-700', !active);
+            b.classList.toggle('bg-slate-900/70', !active);
+            b.classList.toggle('text-slate-300', !active);
+          });
+          buildSharePost();
+        });
+      });
+
+      document.getElementById('copyPostBtn').addEventListener('click', () => {
+        const text = document.getElementById('postTextarea').value;
+        const fb = document.getElementById('copyFeedback');
+        const showDone = () => {
+          fb.textContent = 'Copied! Paste into LinkedIn, Facebook, X, or WhatsApp.';
+          fb.classList.remove('hidden');
+          trackEvent('share_post_copied', { tone: currentTone });
+          setTimeout(() => fb.classList.add('hidden'), 3500);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showDone).catch(() => {
+            document.getElementById('postTextarea').select();
+            document.execCommand('copy');
+            showDone();
+          });
+        } else {
+          document.getElementById('postTextarea').select();
+          document.execCommand('copy');
+          showDone();
+        }
+      });
+
+      ['shareLinkedInBtn', 'shareFacebookBtn', 'shareXBtn', 'shareWhatsAppBtn'].forEach(id => {
+        document.getElementById(id).addEventListener('click', () => {
+          trackEvent('share_platform_clicked', { platform: id.replace('share', '').replace('Btn', '').toLowerCase(), tone: currentTone });
+        });
+      });
+
+      // Init
+      populateTrackSelect();
+      renderWrapped();
+      trackEvent('wrapped_viewed', { tracks_started: getRealSnapshot().tracksStarted });
+    })();
+  </script>
+</body>
+</html>

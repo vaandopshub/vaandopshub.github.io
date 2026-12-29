@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verify Certificate — VA &amp; Ops Hub (All 16 Tracks)</title>
+  <link rel="icon" type="image/jpeg" href="favicon.jpg" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+  <meta name="description" content="Verify any VA &amp; Ops Hub completion certificate ID across all 16 free Virtual Assistant tracks." />
+  <link rel="canonical" href="https://vaacademieshub.github.io/va-academies-hub/verify.html" />
+  <meta property="og:title" content="Certificate Verification — VA &amp; Ops Hub" />
+
+  <style data-stage7-a11y="1">a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid #10b981;outline-offset:2px;border-radius:4px;}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}</style>
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen flex items-center justify-center p-4 font-sans">
+  <div class="max-w-lg w-full bg-white border border-slate-200 rounded-2xl shadow-lg p-7">
+    <div class="flex items-center justify-between gap-2 mb-2">
+      <div class="text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500">Official Credential Registry</div>
+      <a href="index.html" class="text-xs font-bold text-slate-700 hover:text-slate-900 underline underline-offset-2">← Back to Hub</a>
+    </div>
+    <h1 class="text-2xl font-extrabold text-slate-900 mb-1">Certificate Verification</h1>
+    <p class="text-sm text-slate-600 mb-5">Enter a Credential ID from any of the 16 VA &amp; Ops Hub tracks (BuildOps, ExecDesk, RealtyOps, MedDesk, ShopOps, LedgerOps, ContentOps, LexDesk, TalentOps, GrowthOps, AutoAI, LeadOps, SecureOps, DataOps, ProjectOps, or ClientOps) to confirm its status.</p>
+
+    <form id="verify-form" class="flex flex-col sm:flex-row gap-2 mb-5">
+      <input id="cert-input" type="text" placeholder="e.g., REVA-ABCD-1234-WXYZ" required
+        class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 font-mono text-sm uppercase outline-none focus:border-slate-900" />
+      <button type="submit" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold shrink-0">Verify</button>
+    </form>
+
+    <div id="result-box"></div>
+    <div class="mt-6 pt-4 border-t border-slate-200 text-center text-[11px] text-slate-500 space-y-1">
+      <div>VA &amp; Ops Hub · Public Competency Verification Registry (All 16 Tracks)</div>
+      <div>Self-paced completion credentials — not accredited degrees, licenses, or government certifications.</div>
+    </div>
+  </div>
+
+  <script>
+    const REGISTRY_API_URL = 'https://script.google.com/macros/s/AKfycbylbD5kcuryy0TiNESrTsMm-NR1Za3HxqFGIlEyOKRNSoPxMU1z54_m1dSM3Fst4WkFdQ/exec';
+
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    async function lookupCert(certId) {
+      const box = document.getElementById('result-box');
+      const id = String(certId || '').trim().toUpperCase();
+      if (!id) return;
+      box.innerHTML = `<div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-slate-600 text-xs">Checking official registry for <code>${esc(id)}</code>...</div>`;
+      try {
+        const res = await fetch(`${REGISTRY_API_URL}?id=${encodeURIComponent(id)}&format=json`);
+        const data = await res.json();
+        if (data.found && data.verified) {
+          const r = data.record;
+          box.innerHTML = `
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 mb-3">
+              <div class="font-extrabold text-sm">✓ Completion record found</div>
+              <div class="text-xs mt-0.5">Active record confirmed in the official Google Sheets registry.</div>
+            </div>
+            <dl class="text-xs space-y-2">
+              <div class="flex justify-between border-b border-slate-100 pb-1.5"><dt class="text-slate-500">Credential ID</dt><dd class="font-mono font-bold">${esc(r.certId)}</dd></div>
+              <div class="flex justify-between border-b border-slate-100 pb-1.5"><dt class="text-slate-500">Recipient</dt><dd class="font-bold">${esc(r.name)}</dd></div>
+              <div class="flex justify-between border-b border-slate-100 pb-1.5"><dt class="text-slate-500">Program</dt><dd class="font-semibold">${esc(r.program)}</dd></div>
+              <div class="flex justify-between border-b border-slate-100 pb-1.5"><dt class="text-slate-500">Issuing Academy</dt><dd class="font-semibold">${esc(r.academy)}</dd></div>
+              <div class="flex justify-between border-b border-slate-100 pb-1.5"><dt class="text-slate-500">Final Exam Score</dt><dd class="font-bold text-emerald-700">${esc(r.score)}/${esc(r.total)} (${esc(r.pct)})</dd></div>
+              <div class="flex justify-between"><dt class="text-slate-500">Date Issued</dt><dd class="font-semibold">${esc(r.issuedAt)}</dd></div>
+            </dl>`;
+        } else if (data.found && !data.verified) {
+          box.innerHTML = `<div class="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 text-xs"><strong>Credential Inactive / Revoked:</strong> Status is <strong>${esc(data.record.status)}</strong>.</div>`;
+        } else {
+          box.innerHTML = `<div class="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs"><strong>Not Found:</strong> No certificate matches <code>${esc(id)}</code>.</div>`;
+        }
+      } catch (e) {
+        box.innerHTML = `<div class="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 text-xs">Could not reach the verification registry right now. Please try again.</div>`;
+      }
+    }
+
+    document.getElementById('verify-form').addEventListener('submit', e => {
+      e.preventDefault();
+      lookupCert(document.getElementById('cert-input').value);
+    });
+    const params = new URLSearchParams(window.location.search);
+    const initialId = params.get('id') || params.get('verify');
+    if (initialId) {
+      document.getElementById('cert-input').value = initialId.toUpperCase();
+      lookupCert(initialId);
+    }
+  </script>
+</body>
+</html>

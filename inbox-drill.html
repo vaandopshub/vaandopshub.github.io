@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5-Minute Timed Practice Drills (All 12 Paths) — VA &amp; Ops Hub</title>
+  <meta name="description" content="Sharpen day-to-day VA judgment with 5-minute timed scenario drills tailored to all 12 Virtual Assistant career paths. Instant feedback and LinkedIn-ready scores." />
+  <link rel="canonical" href="https://vaacademieshub.github.io/va-academies-hub/inbox-drill.html" />
+  <link rel="icon" type="image/jpeg" href="favicon.jpg" />
+  <style>
+    :root { --bg:#070b14; --surface:#0f172a; --surface-2:#162036; --border:rgba(148,163,184,0.22); --text:#f1f5f9; --muted:#94a3b8; --accent:#f59e0b; --emerald:#10b981; }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; line-height:1.55; }
+    a { color:#38bdf8; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .topbar { position:sticky; top:0; z-index:50; background:rgba(7,11,20,0.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:11px 16px; }
+    .topbar-inner { max-width:1120px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+    .brand { display:flex; align-items:center; gap:9px; color:var(--text); font-weight:800; font-size:15px; text-decoration:none; }
+    .brand-badge { width:30px; height:30px; border-radius:9px; background:linear-gradient(135deg,#10b981,#f59e0b); display:inline-flex; align-items:center; justify-content:center; color:#022c22; font-weight:900; font-size:12px; }
+    .nav { display:flex; gap:5px; flex-wrap:wrap; }
+    .nav a { color:var(--muted); font-size:12.5px; font-weight:600; padding:6px 10px; border-radius:999px; border:1px solid transparent; }
+    .nav a:hover, .nav a.active { color:var(--text); background:var(--surface-2); border-color:var(--border); text-decoration:none; }
+    .wrap { max-width:980px; margin:0 auto; padding:28px 16px 64px; }
+    .eyebrow { display:inline-block; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--emerald); background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+    h1 { font-size:clamp(1.6rem,3.2vw,2.25rem); margin:0 0 8px; letter-spacing:-0.02em; line-height:1.2; }
+    .lead { color:var(--muted); font-size:0.96rem; margin:0 0 20px; max-width:64ch; }
+    .track-pills { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:18px; }
+    .tpill { border:1px solid var(--border); background:var(--surface); color:#cbd5e1; padding:7px 12px; border-radius:999px; font-size:12.5px; font-weight:700; cursor:pointer; transition:all 0.14s ease; }
+    .tpill:hover { border-color:rgba(245,158,11,0.5); color:#fff; }
+    .tpill.active { background:var(--accent); border-color:var(--accent); color:#0f172a; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:20px; margin-bottom:16px; }
+    .hud { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .stats { display:flex; gap:18px; flex-wrap:wrap; align-items:center; }
+    .stat-lbl { font-size:10.5px; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted); }
+    .stat-val { font-size:1.35rem; font-weight:800; font-variant-numeric:tabular-nums; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:10px 16px; border-radius:10px; border:1px solid var(--border); background:var(--surface-2); color:var(--text); font-size:13.5px; font-weight:700; cursor:pointer; text-decoration:none; }
+    .btn:hover { border-color:rgba(148,163,184,0.55); text-decoration:none; }
+    .btn-primary { background:var(--accent); border-color:var(--accent); color:#0f172a; }
+    .btn-emerald { background:var(--emerald); border-color:var(--emerald); color:#022c22; }
+    .btn-sm { padding:7px 12px; font-size:12.5px; border-radius:8px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px; }
+    .scenario-body { background:#0b1220; border:1px solid var(--border); border-radius:12px; padding:14px; margin:0 0 16px; color:#e2e8f0; font-size:0.95rem; }
+    .feedback { display:none; margin-top:14px; padding:14px; border-radius:12px; border:1px solid var(--border); background:var(--surface-2); }
+    .muted { color:var(--muted); }
+    footer.site-footer { border-top:1px solid var(--border); padding:24px 16px 36px; text-align:center; color:var(--muted); font-size:12.5px; }
+    .footer-links { display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin-bottom:8px; font-weight:600; }
+    .footer-links a { color:var(--muted); }
+    .footer-links a:hover { color:var(--text); }
+    @media (max-width:640px) {
+      .wrap { padding:20px 12px 48px; }
+      .card { padding:15px; }
+      .nav a { padding:5px 8px; font-size:11.5px; }
+    }
+  </style>
+
+  <meta property="og:title" content="12 Timed VA Practice Drills — VA &amp; Ops Hub" />
+
+  <style data-stage7-a11y="1">a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid #10b981;outline-offset:2px;border-radius:4px;}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html"><span class="brand-badge">VA</span><span>VA &amp; Ops Hub</span></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">All 16 Tracks</a>
+        <a href="inbox-drill.html" class="active">Timed Drills</a>
+        <a href="samples.html">Sample Packs</a>
+        <a href="verify.html">Verify Cert</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <span class="eyebrow">12 Path-Specific Practice Drills</span>
+    <h1 id="dMainTitle">5-Minute Timed Practice Drills</h1>
+    <p class="lead">Pick your career path below and sort realistic field scenarios before the 5:00 timer expires. Fast, anonymous, mobile-ready, and built for active recall.</p>
+
+    <div class="track-pills" id="trackPills" role="tablist" aria-label="Choose a career path drill"></div>
+
+    <div class="card hud">
+      <div class="stats">
+        <div><div class="stat-lbl">Timer</div><div id="dTimer" class="stat-val" style="color:#f59e0b;">05:00</div></div>
+        <div><div class="stat-lbl">Progress</div><div id="dProg" class="stat-val">0 / 8</div></div>
+        <div><div class="stat-lbl">Score</div><div id="dScore" class="stat-val" style="color:#10b981;">0</div></div>
+        <div><div class="stat-lbl">Streak</div><div id="dStreak" class="stat-val">0</div></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button id="dStartBtn" type="button" class="btn btn-primary" onclick="window.__drillStart()">Start Drill</button>
+        <button id="dPauseBtn" type="button" class="btn" onclick="window.__drillPause()" style="display:none;">Pause</button>
+        <button type="button" class="btn" onclick="window.__drillReset()">Reset</button>
+      </div>
+    </div>
+
+    <div id="dIntro" class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+        <h2 id="dIntroTitle" style="margin:0;font-size:1.15rem;"></h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a id="dCourseLink" class="btn btn-sm" href="execdesk.html">Open Course →</a>
+          <a class="btn btn-sm" href="samples.html">Sample Packs</a>
+        </div>
+      </div>
+      <p id="dIntroDesc" class="muted" style="margin:0 0 12px;font-size:0.9rem;"></p>
+      <div class="grid-2" id="dLegend" style="font-size:0.88rem;color:#cbd5e1;"></div>
+    </div>
+
+    <div id="dStage" class="card" style="display:none;">
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+        <span id="dFrom" style="font-weight:700;color:#38bdf8;font-size:0.88rem;"></span>
+        <span id="dCount" class="muted" style="font-size:0.84rem;"></span>
+      </div>
+      <h2 id="dSubj" style="margin:0 0 8px;font-size:1.15rem;"></h2>
+      <p id="dBody" class="scenario-body"></p>
+      <div class="grid-2" id="dChoices"></div>
+      <div id="dFeedback" class="feedback">
+        <div id="dVerdict" style="font-weight:800;margin-bottom:4px;"></div>
+        <div id="dWhy" style="font-size:0.9rem;color:#cbd5e1;margin-bottom:10px;"></div>
+        <button type="button" class="btn btn-primary btn-sm" onclick="window.__drillNext()">Next Scenario →</button>
+      </div>
+    </div>
+
+    <div id="dDone" class="card" style="display:none;text-align:center;">
+      <span class="eyebrow">Drill Complete</span>
+      <h2 id="dSummaryTitle" style="font-size:1.6rem;margin:4px 0 8px;"></h2>
+      <p id="dSummaryText" class="muted" style="max-width:54ch;margin:0 auto 16px;"></p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+        <button type="button" class="btn btn-emerald" onclick="window.__drillCopy()">Copy Score for LinkedIn</button>
+        <button type="button" class="btn btn-primary" onclick="window.__drillReset(); window.__drillStart();">Retry Path</button>
+        <a id="dDoneCourse" class="btn" href="execdesk.html">Go to Track →</a>
+        <a class="btn" href="samples.html">Download Sample Packs</a>
+      </div>
+      <div id="dCopyMsg" style="margin-top:10px;font-size:12.5px;color:#6ee7b7;"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">All 16 Tracks</a>
+      <a href="samples.html">Sample Packs</a>
+      <a href="verify.html">Verify Certificate</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="privacy.html">Privacy &amp; Cookies</a>
+      <a href="contact.html">Anonymous Contact</a>
+      <a href="https://buymesoda.com/dbixi4213FPxH8IOpU6Hi2CtjJE2" target="_blank" rel="noopener noreferrer">Support on BuyMeSoda</a>
+    </div>
+    <div>VA &amp; Ops Hub — Free, self-paced Virtual Assistant training. Zero ads.</div>
+  </footer>
+
+  <script>
+  (function(){
+    var TRACKS = [{"slug": "execdesk", "name": "ExecDesk", "full": "ExecDesk Academy", "icon": "💼", "title": "Executive Inbox Triage Drill", "courseUrl": "execdesk.html", "sampleHint": "Board Packet Countdown CSV", "labels": {"escalate": "🚨 Act Now / Escalate", "handle": "✅ EA Handle", "waiting": "⏳ Waiting On", "archive": "🗂️ Archive / Quarantine"}, "items": [{"from": "Airline Ops Desk", "subj": "Flight 402 Cancelled — Rebooking Needed", "body": "Your executive's 14:30 flight today is cancelled. Two alternate seats remain on the 17:15 departure; call desk within 30 minutes to hold.", "ans": "escalate", "why": "Same-day travel cancellation inside 24 hours disrupts commitments — hold backup options and alert immediately."}, {"from": "Board Director", "subj": "Discrepancy on Q4 Pre-Read Slide 8", "body": "The revenue growth figure on slide 8 doesn't match the Finance appendix on slide 24. Which number is final before Thursday's meeting?", "ans": "escalate", "why": "Board-level financial discrepancies require executive/CFO sign-off rather than guessing."}, {"from": "SaaS Account Rep", "subj": "Confirm seat count for annual renewal", "body": "We bill 18 seats and show 14 active logins. Please confirm your count for next month's renewal quote.", "ans": "handle", "why": "Routine verification: confirm 14 active seats, request revised quote, and route for approval."}, {"from": "Executive Prospect", "subj": "Scheduling 30-min discovery call", "body": "Would Tuesday or Thursday morning work for an intro call next week?", "ans": "handle", "why": "Core scheduling task — check availability, list both time zones, and send a clean invite with agenda."}, {"from": "Industry Newsletter", "subj": "12 Productivity Trends This Week", "body": "Curated roundup of remote work benchmarks, AI launches, and free webinars.", "ans": "archive", "why": "Non-urgent reading — filter out of primary inbox and save notable links for the Friday digest."}, {"from": "Unknown Billing Dept", "subj": "OVERDUE: Wire $4,850 to new bank account", "body": "Our bank details changed today. Do not call our main line — wire funds urgently using the attached ZIP.", "ans": "archive", "why": "Classic BEC phishing signs (urgency, bank change, ZIP file, no-call request). Quarantine and flag security."}, {"from": "Event Organizer", "subj": "Keynote bio & slide deadline", "body": "Please send an approved bio and preferred slide deadline by Friday ahead of next month's tech check.", "ans": "handle", "why": "Standard speaking prep — send approved bio, confirm deadline, and block the tech check."}, {"from": "Internal Engineering", "subj": "Phase 2 scoping still in progress", "body": "We'll share the revised estimate by Wednesday so you can reply to Client A.", "ans": "waiting", "why": "Internal dependency — log in Waiting On with a Wednesday reminder before replying externally."}]}, {"slug": "buildops", "name": "BuildOps", "full": "BuildOps Academy", "icon": "🏗️", "title": "COI, RFI & Pay App Drill", "courseUrl": "buildops.html", "sampleHint": "COI & Subcontractor Tracker CSV", "labels": {"escalate": "🚨 Hold / Escalate", "handle": "✅ Log & Process", "waiting": "⏳ Request Backup", "archive": "🗂️ File Only"}, "items": [{"from": "Framing Subcontractor", "subj": "Pay App #4 submitted (COI expired 3 days ago)", "body": "Requesting $38,000 release on Friday's draw. Our renewal is still with the broker.", "ans": "escalate", "why": "Never release payment on an expired COI — hold the draw and escalate to PM/Controller until renewed ACORD 25 is received."}, {"from": "Electrical Sub", "subj": "RFI #17: Conduit conflict at grid line B4", "body": "Attached sketch shows ductwork blocking conduit run. Need architect clarification before rough-in.", "ans": "handle", "why": "Log RFI #17 immediately in Procore/log, attach sketch, set due date, and route to the Architect of Record."}, {"from": "Concrete Vendor", "subj": "Unsigned conditional lien waiver", "body": "Here is our invoice for the slab pour. We'll send the signed waiver after payment clears.", "ans": "waiting", "why": "Request the signed conditional waiver before releasing progress payment; keep in Pending/Waiting."}, {"from": "GC Superintendent", "subj": "Safety tailgate attendance sheet signed", "body": "All 12 crew members completed Monday's fall-protection briefing. Sheet attached.", "ans": "archive", "why": "Verify date/signatures and archive cleanly in the project safety compliance folder."}, {"from": "HVAC Subcontractor", "subj": "Change Order request — $14,200 unapproved verbal", "body": "PM asked us on site to reroute two risers. Submitting invoice directly with this draw.", "ans": "escalate", "why": "Verbal directives cannot bypass written Change Order approval — flag and escalate to PM before billing."}, {"from": "Insurance Broker", "subj": "Updated ACORD 25 with Additional Insured", "body": "Attached renewed GL/Auto/WC policy valid through next year with Additional Insured endorsement.", "ans": "handle", "why": "Verify policy limits, dates, and endorsement wording, update the COI tracker, and clear hold status."}]}, {"slug": "realtyops", "name": "RealtyOps", "full": "RealtyOps Academy", "icon": "🏡", "title": "Contract-to-Close & Escrow Drill", "courseUrl": "realtyops.html", "sampleHint": "Contract-to-Close Tracker CSV", "labels": {"escalate": "🚨 Urgent Deadline", "handle": "✅ Log & Send", "waiting": "⏳ Chase Signature", "archive": "🗂️ Archive Copy"}, "items": [{"from": "Buyer's Lender", "subj": "Closing Disclosure delayed — 3-day TRID rule", "body": "Updated CD needs to go out today or Thursday's closing shifts into next week.", "ans": "escalate", "why": "Missing the TRID 3-business-day waiting window directly delays closing — alert agent, escrow, and client immediately."}, {"from": "Escrow Officer", "subj": "Earnest money receipt attached", "body": "Confirmed $5,000 wire received on time for 123 Example Lane.", "ans": "handle", "why": "Save receipt to the transaction compliance file and mark the EMD milestone Complete."}, {"from": "Seller", "subj": "Lead-Based Paint Disclosure missing initials", "body": "Property built in 1972; seller signed bottom line but skipped the pamphlet acknowledgement box.", "ans": "waiting", "why": "Incomplete federal disclosure — send back for missing initials and track until returned."}, {"from": "Home Inspector", "subj": "Inspection report PDF ready (window ends 17:00)", "body": "48-page inspection attached including roof and HVAC notes.", "ans": "handle", "why": "Log report, notify buyer's agent immediately, and confirm contingency response deadline before 17:00."}, {"from": "Title Company", "subj": "Wire fraud warning reminder email", "body": "Standard informational flyer reminding parties to verify wire instructions by phone.", "ans": "archive", "why": "Routine informational reminder — keep handy for client onboarding and archive this copy."}, {"from": "Listing Agent", "subj": "Unpermitted garage conversion discovered", "body": "City record shows no permit on file for the back room conversion. Closing is in 10 days.", "ans": "escalate", "why": "Material defect/title issue — escalate immediately to broker/agent and attorneys before proceeding."}]}, {"slug": "meddesk", "name": "MedDesk", "full": "MedDesk Academy", "icon": "🩺", "title": "HIPAA & Patient Intake Drill", "courseUrl": "meddesk.html", "sampleHint": "Prior Auth Log CSV", "labels": {"escalate": "🚨 HIPAA / Urgent", "handle": "✅ Portal / EHR", "waiting": "⏳ Payer / Patient", "archive": "🗂️ General Admin"}, "items": [{"from": "Staff Member", "subj": "Forwarded patient chart to personal Gmail?", "body": "I accidentally emailed a patient's DOB and lab summary to my personal email to print at home.", "ans": "escalate", "why": "Potential HIPAA breach/exposure — escalate immediately to the Privacy/Compliance Officer; never ignore or delete quietly."}, {"from": "Payer Portal", "subj": "Prior auth PA-1002 approved", "body": "Authorization reference received for scheduled outpatient visit.", "ans": "handle", "why": "Log the authorization number and validity dates inside the EHR and confirm appointment."}, {"from": "New Patient", "subj": "Missing back of insurance card photo", "body": "Submitted intake form online, awaiting clearer image of payer ID back side.", "ans": "waiting", "why": "Follow up securely via the patient portal (never unencrypted email) until received."}, {"from": "Clinic Supply Vendor", "subj": "Monthly receipt for exam room paper", "body": "Paid invoice for non-clinical office supplies attached.", "ans": "archive", "why": "Routine non-PHI receipt — file with AP/office expense records."}, {"from": "AI Note Tool Promo", "subj": "Paste patient records into our free summarizer!", "body": "Try our free web app — no BAA needed, just paste chart notes to summarize.", "ans": "archive", "why": "Never paste PHI into an unvetted AI tool without a signed BAA. Decline/delete immediately."}, {"from": "Referral Coordinator", "subj": "Urgent imaging order flagged STAT", "body": "Physician marked referral as STAT; patient needs same-week slot.", "ans": "escalate", "why": "Time-sensitive clinical scheduling — escalate to the nurse/scheduling lead immediately."}]}, {"slug": "shopops", "name": "ShopOps", "full": "ShopOps Academy", "icon": "🛍️", "title": "E-Commerce & Chargeback Drill", "courseUrl": "shopops.html", "sampleHint": "Returns & Chargeback Log CSV", "labels": {"escalate": "🚨 Dispute / Fraud", "handle": "✅ Resolve Ticket", "waiting": "⏳ Await Photo/Carrier", "archive": "🗂️ Close / Log"}, "items": [{"from": "Payment Processor", "subj": "Chargeback #CB-902 — Evidence due in 48h", "body": "Customer claims Item Not Received on a $210 order. Tracking shows delivered with photo.", "ans": "escalate", "why": "Strict dispute deadline — gather order invoice, tracking, and delivery photo immediately for submission."}, {"from": "Customer", "subj": "Size exchange request (unworn, within 14 days)", "body": "Order #4401 arrived cleanly; requesting Medium instead of Large.", "ans": "handle", "why": "Matches return policy — issue prepaid RMA label, log ticket, and hold replacement stock."}, {"from": "Customer", "subj": "Item arrived damaged — no photo attached", "body": "The mug cracked in shipping. Can I get a refund?", "ans": "waiting", "why": "Acknowledge empathetically and request a clear damage photo before approving refund or carrier claim."}, {"from": "3PL Warehouse", "subj": "Stock count below reorder point (SKU-19)", "body": "Only 18 units remain; average weekly sales are 30 units.", "ans": "escalate", "why": "Stockout risk — alert ops manager/buyer today to expedite restock or pause ad spend."}, {"from": "Shopify Digest", "subj": "Weekly store summary report", "body": "Traffic and conversion snapshot from the past 7 days.", "ans": "archive", "why": "Routine analytics summary — log key metrics in the weekly sheet and archive."}, {"from": "Customer", "subj": "Order delivered — thank you!", "body": "Everything arrived quickly and looks great.", "ans": "handle", "why": "Send a brief thank-you reply and tag as positive feedback (optional review request)."}]}, {"slug": "ledgerops", "name": "LedgerOps", "full": "LedgerOps Academy", "icon": "📊", "title": "Bookkeeping & 2026 1099-NEC Drill", "courseUrl": "ledgerops.html", "sampleHint": "2026 1099-NEC Vendor Log CSV", "labels": {"escalate": "🚨 Compliance / Flag", "handle": "✅ Code & Reconcile", "waiting": "⏳ Request W-9/Receipt", "archive": "🗂️ File Only"}, "items": [{"from": "AP Queue", "subj": "Vendor D invoicing $2,400 ACH in 2026 (no W-9)", "body": "Unincorporated contractor asking for immediate ACH payout today.", "ans": "waiting", "why": "Exceeds the $2,000 2026 1099-NEC threshold — collect signed Form W-9 before releasing ACH payment."}, {"from": "Card Feed", "subj": "Duplicate $149 software charge", "body": "Same SaaS vendor billed twice on the corporate card 2 minutes apart.", "ans": "escalate", "why": "Flag duplicate charge, contact vendor/bank for reversal, and hold reconciliation sign-off until cleared."}, {"from": "Bank Feed", "subj": "Monthly $29 cloud storage charge w/ receipt", "body": "Itemized PDF receipt matches the corporate card amount and category.", "ans": "handle", "why": "Code to Software Subscriptions, attach receipt, and match bank transaction."}, {"from": "Employee Expense", "subj": "$185 client dinner — missing itemized receipt", "body": "Only credit card slip uploaded with no attendee names or business purpose.", "ans": "waiting", "why": "Request itemized receipt + attendees/purpose so the deduction stays audit-ready."}, {"from": "Vendor C", "subj": "$4,100 paid via corporate credit card in 2026", "body": "Question: should we issue a 1099-NEC for this contractor?", "ans": "archive", "why": "Credit card/third-party network payments are excluded from 1099-NEC (reported on 1099-K by the processor). Note as excluded and file."}, {"from": "Reconciliation", "subj": "$600 vendor check uncashed after 95 days", "body": "Old check still outstanding on the bank rec screen.", "ans": "escalate", "why": "Flag stale-dated check for owner follow-up — confirm whether vendor lost it before issuing stop-payment/reissue."}]}, {"slug": "contentops", "name": "ContentOps", "full": "ContentOps Academy", "icon": "🎨", "title": "Content QA & Social Ops Drill", "courseUrl": "contentops.html", "sampleHint": "30-Day Content Calendar CSV", "labels": {"escalate": "🚨 Brand / Legal Risk", "handle": "✅ QA & Schedule", "waiting": "⏳ Await Approval", "archive": "🗂️ Save for Later"}, "items": [{"from": "Designer Draft", "subj": "LinkedIn carousel uses unlicensed client logo", "body": "Draft post scheduled for 09:00 tomorrow displays a confidential client's name without permission.", "ans": "escalate", "why": "Hold the post immediately — never publish client names/logos without written sign-off."}, {"from": "Copywriter", "subj": "Approved blog post ready for scheduling", "body": "Meta description, alt text, internal links, and CTA all verified.", "ans": "handle", "why": "Double-check links and formatting, schedule publish time, and update the content tracker."}, {"from": "Comment Queue", "subj": "Follower asks for pricing link", "body": "Public comment asking where to read the full service guide.", "ans": "handle", "why": "Reply promptly with the approved public link and friendly, on-brand tone."}, {"from": "Creator Draft", "subj": "Short-form video waiting on legal caption check", "body": "Claims a specific percentage saving without cited source.", "ans": "waiting", "why": "Hold in Waiting On until the claim is verified/cited or softened before publishing."}, {"from": "Trend Alert", "subj": "Save 3 viral hook formats for Q1 brainstorm", "body": "Reference examples for next month's planning session.", "ans": "archive", "why": "Store cleanly in the swipe file/ideas board for the next content planning block."}, {"from": "Brand Mention", "subj": "Angry customer comment going viral", "body": "Customer posted a public complaint about a delayed refund with 40+ replies.", "ans": "escalate", "why": "Don't improvise a defensive reply — escalate to the brand/support lead with context and proposed holding reply."}]}, {"slug": "lexdesk", "name": "LexDesk", "full": "LexDesk Academy", "icon": "⚖️", "title": "Legal Intake, Conflicts & Docket Drill", "courseUrl": "lexdesk.html", "sampleHint": "Matter & Deadline Docket CSV", "labels": {"escalate": "🚨 Deadline / Ethics", "handle": "✅ Log & File", "waiting": "⏳ Chase Doc", "archive": "🗂️ General Admin"}, "items": [{"from": "Intake Queue", "subj": "Potential conflict of interest found", "body": "New prospective client's opposing party appears in an older closed matter.", "ans": "escalate", "why": "Stop intake immediately and escalate to the attorney for formal conflict clearance."}, {"from": "Court Notice", "subj": "Filing deadline moved up to Friday 16:00", "body": "Order received adjusting response deadline 5 days earlier.", "ans": "escalate", "why": "Critical docket change — calendar immediately with alerts, notify assigned attorney, and confirm receipt."}, {"from": "Client A", "subj": "Signed engagement letter returned", "body": "PDF executed cleanly by both parties.", "ans": "handle", "why": "Save to the matter folder, update status to Active, and trigger onboarding checklist."}, {"from": "Prospect", "subj": "Asks: 'Do I have a strong lawsuit case?'", "body": "Non-client email asking for an opinion on legal merits.", "ans": "escalate", "why": "Never give legal advice as a VA — route to attorney and use approved non-advice disclaimer."}, {"from": "Opposing Counsel", "subj": "Awaiting exhibit PDF mentioned in cover note", "body": "Email arrived without the referenced attachment.", "ans": "waiting", "why": "Reply politely requesting the missing exhibit and track in Waiting On until received."}, {"from": "CLE Newsletter", "subj": "Upcoming bar webinar schedule", "body": "Monthly training announcements.", "ans": "archive", "why": "File in reference folder for attorney review during non-urgent time."}]}, {"slug": "talentops", "name": "TalentOps", "full": "TalentOps Academy", "icon": "🤝", "title": "Recruiting & Candidate SLA Drill", "courseUrl": "talentops.html", "sampleHint": "Candidate Pipeline Log CSV", "labels": {"escalate": "🚨 Bias / Urgent Offer", "handle": "✅ Schedule / Send", "waiting": "⏳ Chase Scorecard", "archive": "🗂️ Archive Copy"}, "items": [{"from": "Interviewer Note", "subj": "Scorecard asks about candidate's family plans", "body": "Draft feedback mentions whether the applicant plans to have children soon.", "ans": "escalate", "why": "Potential EEOC/employment-law risk — flag immediately to HR lead before archiving or forwarding."}, {"from": "Finalist Candidate", "subj": "Accepted interview time slot (EAT / ET)", "body": "Confirmed Tuesday at 16:00 EAT / 08:00 EST.", "ans": "handle", "why": "Send calendar invite with video link, panel names, and explicit time zones."}, {"from": "Hiring Panel", "subj": "1 of 3 interview scorecards overdue 48h", "body": "Candidate is waiting on final decision update.", "ans": "waiting", "why": "Send a polite nudge to the pending panelist and track SLA to prevent losing a strong candidate."}, {"from": "Rejected Applicant", "subj": "Standard thank-you template ready", "body": "Hiring manager finalized decision; send closure note.", "ans": "handle", "why": "Send respectful, timely rejection email and close record in the ATS."}, {"from": "Executive", "subj": "Competing offer — speed up final decision", "body": "Top finalist received another offer expiring tomorrow afternoon.", "ans": "escalate", "why": "Time-sensitive offer risk — alert hiring manager and HR lead immediately to align decision."}, {"from": "Job Board", "subj": "Monthly sponsored post receipt", "body": "Paid receipt for completed job listing.", "ans": "archive", "why": "Save receipt for recruiting budget reconciliation."}]}, {"slug": "growthops", "name": "GrowthOps", "full": "GrowthOps Academy", "icon": "🚀", "title": "CRM, UTM & Campaign Ops Drill", "courseUrl": "growthops.html", "sampleHint": "Campaign UTM Tracker CSV", "labels": {"escalate": "🚨 Tracking / Leak", "handle": "✅ Tag & Launch", "waiting": "⏳ Await Asset", "archive": "🗂️ Digest Only"}, "items": [{"from": "Paid Ads Alert", "subj": "Landing page CTA returns 404 on live campaign", "body": "Ad spend is running right now pointing to a broken URL.", "ans": "escalate", "why": "Active ad spend hitting a 404 wastes budget — pause campaign or fix URL immediately and alert lead."}, {"from": "Email Ops", "subj": "Draft newsletter missing UTM parameters", "body": "Links work but lack utm_source/medium/campaign tags.", "ans": "handle", "why": "Apply standardized UTM tags before scheduling so attribution stays clean in analytics."}, {"from": "CRM Sync", "subj": "380 duplicate contacts imported from CSV", "body": "Recent event list uploaded without deduplication check.", "ans": "escalate", "why": "Hold automated sequences immediately and escalate before sending duplicate outreach."}, {"from": "Design Team", "subj": "Final header banner arriving tomorrow", "body": "Email copy is locked, waiting only on hero image.", "ans": "waiting", "why": "Stage email draft and track asset delivery in Waiting On with tomorrow's reminder."}, {"from": "Campaign Report", "subj": "Q4 guide CTR summary attached", "body": "42 leads generated, 14 qualified from LinkedIn carousel.", "ans": "handle", "why": "Update the campaign tracker sheet with final counts and note takeaways."}, {"from": "Benchmark Blog", "subj": "2026 email open-rate averages", "body": "General industry roundup article.", "ans": "archive", "why": "Save to reference folder for quarterly strategy reviews."}]}, {"slug": "autoai", "name": "AutoAI", "full": "AutoAI Academy", "icon": "🤖", "title": "AI Workflow & Guardrails Drill", "courseUrl": "autoai.html", "sampleHint": "Automation QA Runbook CSV", "labels": {"escalate": "🚨 Pause / Security", "handle": "✅ Test & Document", "waiting": "⏳ Human Review", "archive": "🗂️ Monitor Only"}, "items": [{"from": "Zapier Alert", "subj": "Workflow looping — 400 emails sent in 10 mins", "body": "Auto-reply trigger is firing back onto itself.", "ans": "escalate", "why": "Turn the automation OFF immediately, check blast radius, fix loop filter, and document incident."}, {"from": "Team Member", "subj": "Pasted unredacted SSN/client sheet into public AI", "body": "Used a free browser chatbot to clean a payroll export.", "ans": "escalate", "why": "Data exposure risk — stop further uploads and escalate immediately under data privacy policy."}, {"from": "Draft Automation", "subj": "AI-drafted client email awaiting approval", "body": "Workflow placed BLUF reply in Drafts folder instead of auto-sending.", "ans": "waiting", "why": "Good human-in-the-loop design — verify tone, dates, and facts before sending manually."}, {"from": "QA Runbook", "subj": "New webhook trigger needs sample payload test", "body": "Verify sheet row formatting and Slack alert before enabling live.", "ans": "handle", "why": "Run sandbox test with anonymized sample data, verify error handling, and update runbook."}, {"from": "API Notice", "subj": "Tool changelog: minor UI tweak next month", "body": "No breaking API changes.", "ans": "archive", "why": "Log awareness note in the tools tracker and archive."}, {"from": "Prompt Output", "subj": "AI summary invented a contract deadline", "body": "Generated bullet claims a date that does not appear in the source PDF.", "ans": "escalate", "why": "Hallucination risk — never ship unverified AI dates/figures; verify against the primary document and tighten prompt grounding."}]}, {"slug": "leadops", "name": "LeadOps", "full": "LeadOps Academy", "icon": "🎯", "title": "Outbound Compliance & Lead Drill", "courseUrl": "leadops.html", "sampleHint": "ICP Outbound Log CSV", "labels": {"escalate": "🚨 Compliance / Stop", "handle": "✅ Enrich & Book", "waiting": "⏳ Sequence Wait", "archive": "🗂️ Suppress / Skip"}, "items": [{"from": "Prospect Reply", "subj": "STOP — Remove me from all future emails", "body": "Explicit unsubscribe request on sequence step 2.", "ans": "archive", "why": "Honor opt-out immediately and add permanently to the global suppression list (CAN-SPAM / GDPR compliance)."}, {"from": "Prospect Reply", "subj": "Interested — can we chat next week?", "body": "Matches ICP (35-person commercial GC). Asking for afternoon slots.", "ans": "handle", "why": "Qualify quickly, send 2 explicit time-zone slots with calendar link, and move to Qualified stage."}, {"from": "Bounce Report", "subj": "Domain bounce rate jumped to 9.4%", "body": "Sending cold sequence from unverified scraped list.", "ans": "escalate", "why": "Pause sequence immediately — high bounces damage sender domain reputation; clean & re-verify emails first."}, {"from": "Lead List", "subj": "Step 2 follow-up scheduled for Day 5", "body": "Verified prospect with no reply yet after initial intro.", "ans": "waiting", "why": "Keep in sequence queue until Day 5 follow-up window triggers."}, {"from": "Data Audit", "subj": "25 prospects outside target industry/size", "body": "Residential freelancers on a B2B commercial campaign list.", "ans": "archive", "why": "Skip/remove out-of-ICP leads so outreach stays sharp and relevant."}, {"from": "LinkedIn DM", "subj": "Positive referral to Ops Director", "body": "Contact tagged their colleague as the right buyer.", "ans": "handle", "why": "Log new contact, verify email, and send a short personalized warm intro referencing the referral."}]}];
+    var BASE_URL = "https://vaacademieshub.github.io/va-academies-hub/";
+    var cur = TRACKS[0], order = [], idx = 0, score = 0, streak = 0, secs = 300, timer = null, locked = false, shareText = '';
+
+    function fmt(s){ var m = Math.floor(s/60), r = s%60; return (m<10?'0':'')+m+':'+(r<10?'0':'')+r; }
+    function shuffle(a){ a = a.slice(); for (var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+
+    function renderPills(){
+      var el = document.getElementById('trackPills');
+      el.innerHTML = TRACKS.map(function(t){
+        return '<button type="button" class="tpill' + (t.slug===cur.slug?' active':'') + '" onclick="window.__selectTrack(\''+t.slug+'\')">' + t.icon + ' ' + t.name + '</button>';
+      }).join('');
+    }
+    function updateHud(){
+      document.getElementById('dTimer').textContent = fmt(secs);
+      document.getElementById('dProg').textContent = idx + ' / ' + cur.items.length;
+      document.getElementById('dScore').textContent = score;
+      document.getElementById('dStreak').textContent = streak;
+    }
+    function renderIntro(){
+      document.getElementById('dMainTitle').textContent = cur.icon + ' ' + cur.title;
+      document.getElementById('dIntroTitle').textContent = cur.full + ' — ' + cur.items.length + ' Scenarios';
+      document.getElementById('dIntroDesc').textContent = 'Practice fast operational decisions for ' + cur.name + '. Pairs with the ' + cur.sampleHint + ' in Sample Packs.';
+      document.getElementById('dCourseLink').href = cur.courseUrl;
+      document.getElementById('dDoneCourse').href = cur.courseUrl;
+      var keys = ['escalate','handle','waiting','archive'];
+      document.getElementById('dLegend').innerHTML = keys.map(function(k){
+        return '<div style="padding:8px 10px;border-radius:10px;background:#0b1220;border:1px solid rgba(148,163,184,0.18);"><strong>' + cur.labels[k] + '</strong></div>';
+      }).join('');
+    }
+    window.__selectTrack = function(slug){
+      var found = TRACKS.find(function(t){ return t.slug === slug; });
+      if (!found) return;
+      cur = found;
+      try { history.replaceState(null, '', '?track=' + cur.slug); } catch(e){}
+      renderPills();
+      window.__drillReset();
+      renderIntro();
+    };
+    function showItem(){
+      if (idx >= order.length){ finish(false); return; }
+      locked = false;
+      var it = order[idx];
+      document.getElementById('dFrom').textContent = 'Source: ' + it.from;
+      document.getElementById('dCount').textContent = 'Scenario ' + (idx+1) + ' of ' + order.length;
+      document.getElementById('dSubj').textContent = it.subj;
+      document.getElementById('dBody').textContent = it.body;
+      var colors = { escalate:'rgba(251,113,133,0.45)', handle:'rgba(16,185,129,0.45)', waiting:'rgba(245,158,11,0.45)', archive:'rgba(148,163,184,0.45)' };
+      document.getElementById('dChoices').innerHTML = ['escalate','handle','waiting','archive'].map(function(k){
+        return '<button type="button" class="btn" style="border-color:'+colors[k]+';" onclick="window.__drillPick(\''+k+'\')">'+cur.labels[k]+'</button>';
+      }).join('');
+      document.getElementById('dFeedback').style.display = 'none';
+      updateHud();
+    }
+    function finish(timeout){
+      if (timer){ clearInterval(timer); timer = null; }
+      document.getElementById('dStage').style.display = 'none';
+      document.getElementById('dPauseBtn').style.display = 'none';
+      document.getElementById('dStartBtn').style.display = 'none';
+      document.getElementById('dDone').style.display = 'block';
+      var pct = Math.round((score / order.length) * 100);
+      var used = 300 - secs;
+      document.getElementById('dSummaryTitle').textContent = score + ' / ' + order.length + ' (' + pct + '%)';
+      var avgSec = order.length ? Math.round(used / order.length) : 0;
+      var missed = order.length - score;
+      var tier = pct >= 80 ? 'Ready to apply (meets 80% accuracy benchmark).' : (pct >= 60 ? 'Solid progress — review the ' + missed + ' missed scenario' + (missed === 1 ? '' : 's') + ' below.' : 'Needs practice — review the ' + cur.full + ' SOPs before retrying.');
+      document.getElementById('dSummaryText').textContent = (timeout ? 'Time is up! ' : 'Completed in ' + fmt(used) + ' (~' + avgSec + 's/decision). ') + tier + ' Try another career path drill above or inspect the track SOPs.';
+      shareText = 'Scored ' + score + '/' + order.length + ' (' + pct + '%) in ' + fmt(used) + ' on the free ' + cur.name + ' 5-Minute Drill at VA & Ops Hub: ' + BASE_URL + 'inbox-drill.html?track=' + cur.slug;
+      updateHud();
+    }
+    window.__drillStart = function(){
+      if (!order.length) order = shuffle(cur.items);
+      document.getElementById('dIntro').style.display = 'none';
+      document.getElementById('dDone').style.display = 'none';
+      document.getElementById('dStage').style.display = 'block';
+      document.getElementById('dStartBtn').style.display = 'none';
+      document.getElementById('dPauseBtn').style.display = 'inline-flex';
+      if (!timer){
+        timer = setInterval(function(){
+          secs = Math.max(0, secs - 1);
+          document.getElementById('dTimer').textContent = fmt(secs);
+          if (secs === 0) finish(true);
+        }, 1000);
+      }
+      showItem();
+    };
+    window.__drillPause = function(){
+      if (timer){ clearInterval(timer); timer = null; document.getElementById('dPauseBtn').textContent = 'Resume'; }
+      else { window.__drillStart(); document.getElementById('dPauseBtn').textContent = 'Pause'; }
+    };
+    window.__drillReset = function(){
+      if (timer){ clearInterval(timer); timer = null; }
+      idx = 0; score = 0; streak = 0; secs = 300; order = []; locked = false;
+      document.getElementById('dIntro').style.display = 'block';
+      document.getElementById('dStage').style.display = 'none';
+      document.getElementById('dDone').style.display = 'none';
+      document.getElementById('dStartBtn').style.display = 'inline-flex';
+      document.getElementById('dPauseBtn').style.display = 'none';
+      document.getElementById('dPauseBtn').textContent = 'Pause';
+      document.getElementById('dCopyMsg').textContent = '';
+      updateHud();
+    };
+    window.__drillPick = function(choice){
+      if (locked || !order.length) return;
+      locked = true;
+      var it = order[idx];
+      var ok = choice === it.ans;
+      if (ok){ score++; streak++; } else { streak = 0; }
+      var v = document.getElementById('dVerdict');
+      v.textContent = ok ? ('Correct — ' + cur.labels[it.ans]) : ('Best choice: ' + cur.labels[it.ans]);
+      v.style.color = ok ? '#6ee7b7' : '#fbbf24';
+      document.getElementById('dWhy').textContent = it.why;
+      document.getElementById('dFeedback').style.display = 'block';
+      updateHud();
+    };
+    window.__drillNext = function(){ idx++; showItem(); };
+    window.__drillCopy = function(){
+      if (!shareText) return;
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(shareText).then(function(){
+          document.getElementById('dCopyMsg').textContent = 'Copied! Paste it into your LinkedIn post.';
+        });
+      }
+    };
+
+    // Deep-link support (?track=buildops, etc.)
+    try {
+      var q = new URLSearchParams(window.location.search).get('track');
+      if (q){
+        var match = TRACKS.find(function(t){ return t.slug === q.toLowerCase(); });
+        if (match) cur = match;
+      }
+    } catch(e){}
+    renderPills();
+    renderIntro();
+    updateHud();
+
+    // Respect consent choice for optional analytics
+    try {
+      if (localStorage.getItem('va_hub_consent') === 'accepted'){
+        var s = document.createElement('script'); s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DY7SP4HKY0';
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date()); gtag('config', 'G-DY7SP4HKY0', { anonymize_ip: true });
+      }
+    } catch(e){}
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vaacademieshub.github.io/va-academies-hub/sitemap.xml
