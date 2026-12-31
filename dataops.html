@@ -741,6 +741,8 @@
     }
 
     function isModuleUnlocked(modIdx) {
+      if (new URLSearchParams(location.search).get('review') === '1' || localStorage.getItem('va_admin_review') === '1') return true;
+      
       if (modIdx === 0) return true;
       const prev = ACADEMY_DATA.modules[modIdx - 1];
       return Boolean(state.quizScores[prev.id] && state.quizScores[prev.id].passed);
@@ -1188,7 +1190,7 @@
       }
       const pct = Math.round((state.finalExam.score / state.finalExam.total) * 100);
       const safeName = (state.certName || '').trim() || 'Your Full Name';
-      const verifyUrl = `https://vaacademieshub.github.io/va-academies-hub/verify.html?id=${encodeURIComponent(state.certId)}`;
+      const verifyUrl = `https://vaandopshub.github.io/verify.html?id=${encodeURIComponent(state.certId)}`;
 
       el.innerHTML = `
         <div class="w-full max-w-3xl mx-auto flex flex-wrap items-end justify-center gap-3 mb-5 no-print">

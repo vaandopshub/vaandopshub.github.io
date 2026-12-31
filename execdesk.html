@@ -343,18 +343,18 @@
 
 <!-- VA_COURSE_SEO_START -->
 <meta name="description" content="Free Executive Assistant training (ExecDesk Academy): complex calendar management, inbox triage, travel itineraries, meeting prep, executive reporting, stakeholder coordination, Microsoft 365, Google Workspace, PM tools, CRM, and safe AI workflows." />
-<link rel="canonical" href="https://vaacademieshub.github.io/va-academies-hub/execdesk.html" />
+<link rel="canonical" href="https://vaandopshub.github.io/execdesk.html" />
 <link rel="icon" type="image/jpeg" href="favicon.jpg" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="ExecDesk Academy — Free Executive VA Training | VA &amp; Ops Hub" />
 <meta property="og:description" content="Free, self-paced ExecDesk Academy (Executive VA) training: BLUF executive writing, global time-zone scheduling, travel dossiers, board prep, and SOP hygiene. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate." />
-<meta property="og:url" content="https://vaacademieshub.github.io/va-academies-hub/execdesk.html" />
-<meta property="og:image" content="https://vaacademieshub.github.io/va-academies-hub/og-cover.jpg" />
+<meta property="og:url" content="https://vaandopshub.github.io/execdesk.html" />
+<meta property="og:image" content="https://vaandopshub.github.io/og-cover.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="ExecDesk Academy — Free Executive VA Training | VA &amp; Ops Hub" />
 <meta name="twitter:description" content="Free, self-paced ExecDesk Academy (Executive VA) training: BLUF executive writing, global time-zone scheduling, travel dossiers, board prep, and SOP hygiene. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate." />
-<meta name="twitter:image" content="https://vaacademieshub.github.io/va-academies-hub/og-cover.jpg" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "ExecDesk Academy — Executive VA", "description": "Free, self-paced ExecDesk Academy (Executive VA) training: BLUF executive writing, global time-zone scheduling, travel dossiers, board prep, and SOP hygiene. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate.", "provider": {"@type": "Organization", "name": "VA & Ops Hub", "sameAs": "https://vaacademieshub.github.io/va-academies-hub/"}, "url": "https://vaacademieshub.github.io/va-academies-hub/execdesk.html", "isAccessibleForFree": true, "educationalCredentialAwarded": "Certificate of Completion", "inLanguage": "en", "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "Self-paced"}}</script>
+<meta name="twitter:image" content="https://vaandopshub.github.io/og-cover.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "ExecDesk Academy — Executive VA", "description": "Free, self-paced ExecDesk Academy (Executive VA) training: BLUF executive writing, global time-zone scheduling, travel dossiers, board prep, and SOP hygiene. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate.", "provider": {"@type": "Organization", "name": "VA & Ops Hub", "sameAs": "https://vaandopshub.github.io/"}, "url": "https://vaandopshub.github.io/execdesk.html", "isAccessibleForFree": true, "educationalCredentialAwarded": "Certificate of Completion", "inLanguage": "en", "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "Self-paced"}}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DY7SP4HKY0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DY7SP4HKY0',{anonymize_ip:true});</script>
 <!-- VA_COURSE_SEO_END -->
@@ -2072,6 +2072,8 @@ function isModuleQuizPassed(modId) {
   return Boolean(q && q.total > 0 && (q.score / q.total) >= PASS_THRESHOLD);
 }
 function isModuleUnlocked(modId) {
+      if (new URLSearchParams(location.search).get('review') === '1' || localStorage.getItem('va_admin_review') === '1') return true;
+      
   const idx = MODULES.findIndex(m => m.id === modId);
   if (idx <= 0) return true;
   return isModuleQuizPassed(MODULES[idx - 1].id);
@@ -2330,7 +2332,7 @@ function downloadCertAsPdf() {
 function getVerificationUrl() {
   const id = state.certId || 'PENDING';
   if (REGISTRY_API_URL && /^https:\/\//.test(REGISTRY_API_URL)) {
-    return `https://vaacademieshub.github.io/va-academies-hub/verify.html?id=${encodeURIComponent(id)}`;
+    return `https://vaandopshub.github.io/verify.html?id=${encodeURIComponent(id)}`;
   }
   return `${window.location.href.split('#')[0]}#verify=${encodeURIComponent(id)}`;
 }

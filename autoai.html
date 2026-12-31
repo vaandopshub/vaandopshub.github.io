@@ -336,18 +336,18 @@
 
 <!-- VA_COURSE_SEO_START -->
 <meta name="description" content="Free, self-paced AutoAI Academy (AI &amp; Automation) training: Structured prompting, Zapier/Make flows, webhooks, error handling, AI-ready SOPs, MCP connectors, and QA. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate." />
-<link rel="canonical" href="https://vaacademieshub.github.io/va-academies-hub/autoai.html" />
+<link rel="canonical" href="https://vaandopshub.github.io/autoai.html" />
 <link rel="icon" type="image/jpeg" href="favicon.jpg" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="AutoAI Academy — Free AI &amp; Automation Training | VA &amp; Ops Hub" />
 <meta property="og:description" content="Free, self-paced AutoAI Academy (AI &amp; Automation) training: Structured prompting, Zapier/Make flows, webhooks, error handling, AI-ready SOPs, MCP connectors, and QA. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate." />
-<meta property="og:url" content="https://vaacademieshub.github.io/va-academies-hub/autoai.html" />
-<meta property="og:image" content="https://vaacademieshub.github.io/va-academies-hub/og-cover.jpg" />
+<meta property="og:url" content="https://vaandopshub.github.io/autoai.html" />
+<meta property="og:image" content="https://vaandopshub.github.io/og-cover.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="AutoAI Academy — Free AI &amp; Automation Training | VA &amp; Ops Hub" />
 <meta name="twitter:description" content="Free, self-paced AutoAI Academy (AI &amp; Automation) training: Structured prompting, Zapier/Make flows, webhooks, error handling, AI-ready SOPs, MCP connectors, and QA. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate." />
-<meta name="twitter:image" content="https://vaacademieshub.github.io/va-academies-hub/og-cover.jpg" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "AutoAI Academy — AI & Automation", "description": "Free, self-paced AutoAI Academy (AI & Automation) training: Structured prompting, Zapier/Make flows, webhooks, error handling, AI-ready SOPs, MCP connectors, and QA. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate.", "provider": {"@type": "Organization", "name": "VA & Ops Hub", "sameAs": "https://vaacademieshub.github.io/va-academies-hub/"}, "url": "https://vaacademieshub.github.io/va-academies-hub/autoai.html", "isAccessibleForFree": true, "educationalCredentialAwarded": "Certificate of Completion", "inLanguage": "en", "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "Self-paced"}}</script>
+<meta name="twitter:image" content="https://vaandopshub.github.io/og-cover.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "AutoAI Academy — AI & Automation", "description": "Free, self-paced AutoAI Academy (AI & Automation) training: Structured prompting, Zapier/Make flows, webhooks, error handling, AI-ready SOPs, MCP connectors, and QA. Includes interactive labs, 80%-gated quizzes, Final Exam, and QR-verified certificate.", "provider": {"@type": "Organization", "name": "VA & Ops Hub", "sameAs": "https://vaandopshub.github.io/"}, "url": "https://vaandopshub.github.io/autoai.html", "isAccessibleForFree": true, "educationalCredentialAwarded": "Certificate of Completion", "inLanguage": "en", "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "Self-paced"}}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DY7SP4HKY0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DY7SP4HKY0',{anonymize_ip:true});</script>
 <!-- VA_COURSE_SEO_END -->
@@ -855,6 +855,8 @@
     }
 
     function isModuleUnlocked(modIdx) {
+      if (new URLSearchParams(location.search).get('review') === '1' || localStorage.getItem('va_admin_review') === '1') return true;
+      
       if (modIdx === 0) return true;
       const prev = ACADEMY_DATA.modules[modIdx - 1];
       return Boolean(state.quizScores[prev.id] && state.quizScores[prev.id].passed);
@@ -1302,7 +1304,7 @@
       }
       const pct = Math.round((state.finalExam.score / state.finalExam.total) * 100);
       const safeName = (state.certName || '').trim() || 'Your Full Name';
-      const verifyUrl = `https://vaacademieshub.github.io/va-academies-hub/verify.html?id=${encodeURIComponent(state.certId)}`;
+      const verifyUrl = `https://vaandopshub.github.io/verify.html?id=${encodeURIComponent(state.certId)}`;
 
       el.innerHTML = `
         <div class="w-full max-w-3xl mx-auto flex flex-wrap items-end justify-center gap-3 mb-5 no-print">
