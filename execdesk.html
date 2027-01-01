@@ -687,688 +687,799 @@ const HERO_IMG = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgFBgc
 
 const MODULES = [
   {
-    id: 'm1', num: 1, title: 'Foundations & Executive Partnership', shortTitle: 'Foundations & Rhythm', icon: 'compass', estHours: '3 hrs',
-    summary: 'What separates a top 5% Executive Virtual Assistant from a basic task-taker: ownership, anticipation, confidentiality, and daily operating cadence.',
-    lessons: [
+    "id": "m1",
+    "num": 1,
+    "title": "Foundations & Executive Partnership",
+    "shortTitle": "Foundations & Rhythm",
+    "icon": "compass",
+    "estHours": "3 hrs",
+    "summary": "What separates a top 5% Executive Virtual Assistant from a basic task-taker: ownership, anticipation, confidentiality, and daily operating cadence.",
+    "lessons": [
       {
-        id: 'm1-l1', title: '1.1 Role Evolution: Admin Assistant vs. Executive VA vs. Chief of Staff', duration: '20 min',
-        objectives: ['Distinguish routine administrative support from strategic executive partnership.', 'Recognize what 2026 hiring research shows actually predicts job performance.'],
-        content: `
-          <p>Companies hiring Executive Virtual Assistants (EVAs) in 2026 aren’t paying for someone who waits for step-by-step instructions. They hire <strong>force multipliers</strong> who protect an executive’s calendar, inbox, focus, and reputation.</p>
-          <table>
-            <thead><tr><th>Tier</th><th>Core Scope</th><th>Decision Authority</th></tr></thead>
-            <tbody>
-              <tr><td><strong>General VA</strong></td><td>Task execution (data entry, basic research, social scheduling)</td><td>Follows explicit instructions</td></tr>
-              <tr><td><strong>Executive VA (EVA)</strong></td><td>Inbox, calendar, travel, stakeholder comms, meeting briefs, ops tracking, AI/automation upkeep</td><td>Exercises judgment using agreed rules & anticipates conflicts</td></tr>
-              <tr><td><strong>Senior EA / CoS Support</strong></td><td>Cross-functional project ownership, board prep, OKR reporting, hiring coordination, vendor negotiation</td><td>Owns end-to-end outcomes & shields leadership from noise</td></tr>
-            </tbody>
-          </table>
-          <h3>What Actually Predicts Hiring Success (2026 Data)</h3>
-          <p>Recent hiring research highlighted in Pareto Talent’s 2026 EA guide (citing Sackett et al., 2022) shows that <strong>structured interviews (0.42 validity)</strong> and <strong>work sample tests (0.33 validity)</strong> predict job performance dramatically better than raw years of experience (0.07). Expect real-world inbox triage, calendar rebuilding, or spreadsheet cleanup test tasks—and practice finishing them cleanly before applying.</p>
-        `,
-        resources: [
-          { label: 'Pareto Talent: 2026 Executive Assistant JD & Hiring Data', url: 'https://paretotalent.com/guides/executive-assistant-job-description/', badge: 'FREE' },
-          { label: 'DonnaPro: Executive Virtual Assistant Skills Guide (2026)', url: 'https://donnapro.com/careers/guides/executive-virtual-assistant-skills/', badge: 'FREE' }
+        "id": "m1-l1",
+        "title": "1.1 Role Evolution: Admin Assistant vs. Executive VA vs. Chief of Staff",
+        "duration": "20 min",
+        "objectives": [
+          "Distinguish routine administrative support from strategic executive partnership.",
+          "Recognize what 2026 hiring research shows actually predicts job performance."
+        ],
+        "content": "\n          <p>Companies hiring Executive Virtual Assistants (EVAs) in 2026 aren’t paying for someone who waits for step-by-step instructions. They hire <strong>force multipliers</strong> who protect an executive’s calendar, inbox, focus, and reputation.</p>\n          <table>\n            <thead><tr><th>Tier</th><th>Core Scope</th><th>Decision Authority</th></tr></thead>\n            <tbody>\n              <tr><td><strong>General VA</strong></td><td>Task execution (data entry, basic research, social scheduling)</td><td>Follows explicit instructions</td></tr>\n              <tr><td><strong>Executive VA (EVA)</strong></td><td>Inbox, calendar, travel, stakeholder comms, meeting briefs, ops tracking, AI/automation upkeep</td><td>Exercises judgment using agreed rules & anticipates conflicts</td></tr>\n              <tr><td><strong>Senior EA / CoS Support</strong></td><td>Cross-functional project ownership, board prep, OKR reporting, hiring coordination, vendor negotiation</td><td>Owns end-to-end outcomes & shields leadership from noise</td></tr>\n            </tbody>\n          </table>\n          <h3>What Actually Predicts Hiring Success (2026 Data)</h3>\n          <p>Recent hiring research highlighted in Pareto Talent’s 2026 EA guide (citing Sackett et al., 2022) shows that <strong>structured interviews (0.42 validity)</strong> and <strong>work sample tests (0.33 validity)</strong> predict job performance dramatically better than raw years of experience (0.07). Expect real-world inbox triage, calendar rebuilding, or spreadsheet cleanup test tasks—and practice finishing them cleanly before applying.</p>\n        ",
+        "resources": [
+          {
+            "label": "Pareto Talent: 2026 Executive Assistant JD & Hiring Data",
+            "url": "https://paretotalent.com/guides/executive-assistant-job-description/",
+            "badge": "FREE"
+          },
+          {
+            "label": "DonnaPro: Executive Virtual Assistant Skills Guide (2026)",
+            "url": "https://donnapro.com/careers/guides/executive-virtual-assistant-skills/",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm1-l2', title: '1.2 Onboarding a New Executive: The First-Week Playbook', duration: '20 min',
-        objectives: ['Run a structured discovery interview covering calendar rules, communication style, and VIP lists.', 'Eliminate constant back-and-forth questions within 14 days.'],
-        content: `
-          <p>The fastest way to build executive trust is capturing preferences once in a <strong>Living Executive User Manual</strong> instead of asking the same question twice.</p>
-          <h3>The 6 Discovery Questions to Ask on Day 1</h3>
-          <ol>
-            <li><strong>Peak Energy Windows:</strong> When do you do deep strategic work vs. accept external meetings?</li>
-            <li><strong>VIP & Escalation List:</strong> Whose emails/messages always bypass filters and warrant immediate alerts (board members, key clients, spouse/family, legal counsel)?</li>
-            <li><strong>Tone & Voice Sample:</strong> Share 3–5 sent emails that sound like you—concise vs. warm, formal vs. casual?</li>
-            <li><strong>Spending & Booking Authority:</strong> What dollar limit can I book/approve without pinging you (e.g., flights under $600, hotels under $250/night)?</li>
-            <li><strong>Travel Preferences:</strong> Preferred airline/loyalty numbers, aisle vs. window, hotel tier, buffer before flights?</li>
-            <li><strong>Single Daily Sync:</strong> Do you prefer a 10-minute morning standup, an async Slack digest, or a daily End-of-Day (EOD) memo?</li>
-          </ol>
-        `,
-        resources: [
-          { label: 'Virtustant: 10 Essential VA Skills & Rubric (2026)', url: 'https://www.virtustant.com/blog/virtual-assistant-skills', badge: 'FREE' }
+        "id": "m1-l2",
+        "title": "1.2 Onboarding a New Executive: The First-Week Playbook",
+        "duration": "20 min",
+        "objectives": [
+          "Run a structured discovery interview covering calendar rules, communication style, and VIP lists.",
+          "Eliminate constant back-and-forth questions within 14 days."
+        ],
+        "content": "\n          <p>The fastest way to build executive trust is capturing preferences once in a <strong>Living Executive User Manual</strong> instead of asking the same question twice.</p>\n          <h3>The 6 Discovery Questions to Ask on Day 1</h3>\n          <ol>\n            <li><strong>Peak Energy Windows:</strong> When do you do deep strategic work vs. accept external meetings?</li>\n            <li><strong>VIP & Escalation List:</strong> Whose emails/messages always bypass filters and warrant immediate alerts (board members, key clients, spouse/family, legal counsel)?</li>\n            <li><strong>Tone & Voice Sample:</strong> Share 3–5 sent emails that sound like you—concise vs. warm, formal vs. casual?</li>\n            <li><strong>Spending & Booking Authority:</strong> What dollar limit can I book/approve without pinging you (e.g., flights under $600, hotels under $250/night)?</li>\n            <li><strong>Travel Preferences:</strong> Preferred airline/loyalty numbers, aisle vs. window, hotel tier, buffer before flights?</li>\n            <li><strong>Single Daily Sync:</strong> Do you prefer a 10-minute morning standup, an async Slack digest, or a daily End-of-Day (EOD) memo?</li>\n          </ol>\n        ",
+        "resources": [
+          {
+            "label": "Virtustant: 10 Essential VA Skills & Rubric (2026)",
+            "url": "https://www.virtustant.com/blog/virtual-assistant-skills",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm1-l3', title: '1.3 Discretion, Confidentiality & Access Security', duration: '20 min',
-        objectives: ['Handle credentials, payroll, board decks, and personal data securely.', 'Avoid plaintext password sharing and phishing traps.'],
-        content: `
-          <p>Executives grant access to the crown jewels: private emails, compensation discussions, investor updates, contracts, and travel locations. <strong>One security slip breaks trust permanently.</strong></p>
-          <ul>
-            <li><strong>Never share passwords in email or chat:</strong> Use an enterprise password manager (e.g., 1Password, Bitwarden, Dashlane) with shared vaults and 2FA/MFA enabled.</li>
-            <li><strong>Least-Privilege Sharing:</strong> Check Google Drive / SharePoint links before sending—never default sensitive folders to "Anyone with the link can edit."</li>
-            <li><strong>Verify Urgent Money Requests:</strong> Executive impersonation phishing ("wire $8,500 right now, I’m in a meeting") is rampant. Always verify financial/wire changes via a <em>second channel</em> (phone/Slack call).</li>
-            <li><strong>NDA & Clean Workspace:</strong> Treat all client records under strict confidentiality even after an engagement ends.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Google Workspace Learning Center: Sharing & Security', url: 'https://support.google.com/a/users/?hl=en', badge: 'FREE' }
+        "id": "m1-l3",
+        "title": "1.3 Discretion, Confidentiality & Access Security",
+        "duration": "20 min",
+        "objectives": [
+          "Handle credentials, payroll, board decks, and personal data securely.",
+          "Avoid plaintext password sharing and phishing traps."
+        ],
+        "content": "\n          <p>Executives grant access to the crown jewels: private emails, compensation discussions, investor updates, contracts, and travel locations. <strong>One security slip breaks trust permanently.</strong></p>\n          <ul>\n            <li><strong>Never share passwords in email or chat:</strong> Use an enterprise password manager (e.g., 1Password, Bitwarden, Dashlane) with shared vaults and 2FA/MFA enabled.</li>\n            <li><strong>Least-Privilege Sharing:</strong> Check Google Drive / SharePoint links before sending—never default sensitive folders to \"Anyone with the link can edit.\"</li>\n            <li><strong>Verify Urgent Money Requests:</strong> Executive impersonation phishing (\"wire $8,500 right now, I’m in a meeting\") is rampant. Always verify financial/wire changes via a <em>second channel</em> (phone/Slack call).</li>\n            <li><strong>NDA & Clean Workspace:</strong> Treat all client records under strict confidentiality even after an engagement ends.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Google Workspace Learning Center: Sharing & Security",
+            "url": "https://support.google.com/a/users/?hl=en",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm1-l4', title: '1.4 The Daily Operating Rhythm & EOD Reporting', duration: '20 min',
-        objectives: ['Structure your day around proactive blocks rather than reactive notifications.', 'Deliver crisp End-of-Day (EOD) summaries executives actually love reading.'],
-        content: `
-          <h3>High-Output Daily Cadence</h3>
-          <ul>
-            <li><strong>Morning Check-In (30 min):</strong> Audit today’s calendar for conflicts/missing links, flag urgent overnight emails, confirm meeting briefs are attached.</li>
-            <li><strong>Midday Execution Block:</strong> Deep project work, travel bookings, SOP updates, CRM hygiene, expense matching.</li>
-            <li><strong>Afternoon Triage & Next-Day Prep:</strong> Clear inbox to agreed baseline, verify tomorrow’s agenda + prep notes, chase overdue open loops.</li>
-            <li><strong>End-of-Day (EOD) Digest (5 min):</strong> Send one short message with 3 sections: <em>Completed Today</em>, <em>Waiting On / Blocked</em>, and <em>Decisions Needed From You (max 3 bullets)</em>.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Indeed: Virtual Assistant Job Description (2026)', url: 'https://www.indeed.com/hire/job-description/virtual-assistant', badge: 'FREE' }
+        "id": "m1-l4",
+        "title": "1.4 The Daily Operating Rhythm & EOD Reporting",
+        "duration": "20 min",
+        "objectives": [
+          "Structure your day around proactive blocks rather than reactive notifications.",
+          "Deliver crisp End-of-Day (EOD) summaries executives actually love reading."
+        ],
+        "content": "\n          <h3>High-Output Daily Cadence</h3>\n          <ul>\n            <li><strong>Morning Check-In (30 min):</strong> Audit today’s calendar for conflicts/missing links, flag urgent overnight emails, confirm meeting briefs are attached.</li>\n            <li><strong>Midday Execution Block:</strong> Deep project work, travel bookings, SOP updates, CRM hygiene, expense matching.</li>\n            <li><strong>Afternoon Triage & Next-Day Prep:</strong> Clear inbox to agreed baseline, verify tomorrow’s agenda + prep notes, chase overdue open loops.</li>\n            <li><strong>End-of-Day (EOD) Digest (5 min):</strong> Send one short message with 3 sections: <em>Completed Today</em>, <em>Waiting On / Blocked</em>, and <em>Decisions Needed From You (max 3 bullets)</em>.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Indeed: Virtual Assistant Job Description (2026)",
+            "url": "https://www.indeed.com/hire/job-description/virtual-assistant",
+            "badge": "FREE"
+          }
         ]
       }
     ]
   },
   {
-    id: 'm2', num: 2, title: 'Inbox Zero & Async Communication', shortTitle: 'Inbox & Comms', icon: 'mail', estHours: '3.5 hrs',
-    summary: 'Master Gmail & Outlook triage, labels/rules, ghostwriting in the executive’s voice, Slack/Teams etiquette, and closing open loops.',
-    lessons: [
+    "id": "m2",
+    "num": 2,
+    "title": "Inbox Zero & Async Communication",
+    "shortTitle": "Inbox & Comms",
+    "icon": "mail",
+    "estHours": "3.5 hrs",
+    "summary": "Master Gmail & Outlook triage, labels/rules, ghostwriting in the executive’s voice, Slack/Teams etiquette, and closing open loops.",
+    "lessons": [
       {
-        id: 'm2-l1', title: '2.1 The 4-Bucket Inbox Triage System (Gmail & Outlook)', duration: '25 min',
-        objectives: ['Sort 100+ daily emails rapidly without losing critical threads.', 'Build automated filters and labels that eliminate noise forever.'],
-        content: `
-          <p>Never leave an executive staring at 800 unread emails. Every single message enters one of four decisive buckets—<strong>touch it once</strong>:</p>
-          <table>
-            <thead><tr><th>Label / Bucket</th><th>Criteria</th><th>Action</th></tr></thead>
-            <tbody>
-              <tr><td><strong class="text-rose-600">1. Action — Executive</strong></td><td>Needs exec’s personal decision, signature, or VIP reply</td><td>Keep concise 2-line context summary + proposed draft ready</td></tr>
-              <tr><td><strong class="text-amber-600">2. Action — EA / Draft</strong></td><td>Scheduling, routine inquiries, vendor follow-ups, billing</td><td>Handle directly or save reply draft for 1-click exec approval</td></tr>
-              <tr><td><strong class="text-blue-600">3. Waiting On / Follow-Up</strong></td><td>You replied and need a response back</td><td>Snooze or track on Open Loops list (nudge in 48–72 hrs)</td></tr>
-              <tr><td><strong class="text-slate-600">4. Read Later / Archive</strong></td><td>Newsletters, receipts, CC-only FYIs</td><td>Auto-filter out of main inbox; archive receipts to Finance label</td></tr>
-            </tbody>
-          </table>
-          <p class="text-sm text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200">Practice sorting 6 realistic executive emails in <strong>Lab 1: Inbox Triage Simulator</strong>!</p>
-        `,
-        resources: [
-          { label: 'Google Workspace Training: Gmail & Productivity Tips', url: 'https://workspace.google.com/training/', badge: 'FREE' },
-          { label: 'Microsoft Learn: Free M365 Training Portal', url: 'https://www.microsoft.com/en/microsoft-learn', badge: 'FREE' }
+        "id": "m2-l1",
+        "title": "2.1 The 4-Bucket Inbox Triage System (Gmail & Outlook)",
+        "duration": "25 min",
+        "objectives": [
+          "Sort 100+ daily emails rapidly without losing critical threads.",
+          "Build automated filters and labels that eliminate noise forever."
+        ],
+        "content": "\n          <p>Never leave an executive staring at 800 unread emails. Every single message enters one of four decisive buckets—<strong>touch it once</strong>:</p>\n          <table>\n            <thead><tr><th>Label / Bucket</th><th>Criteria</th><th>Action</th></tr></thead>\n            <tbody>\n              <tr><td><strong class=\"text-rose-600\">1. Action — Executive</strong></td><td>Needs exec’s personal decision, signature, or VIP reply</td><td>Keep concise 2-line context summary + proposed draft ready</td></tr>\n              <tr><td><strong class=\"text-amber-600\">2. Action — EA / Draft</strong></td><td>Scheduling, routine inquiries, vendor follow-ups, billing</td><td>Handle directly or save reply draft for 1-click exec approval</td></tr>\n              <tr><td><strong class=\"text-blue-600\">3. Waiting On / Follow-Up</strong></td><td>You replied and need a response back</td><td>Snooze or track on Open Loops list (nudge in 48–72 hrs)</td></tr>\n              <tr><td><strong class=\"text-slate-600\">4. Read Later / Archive</strong></td><td>Newsletters, receipts, CC-only FYIs</td><td>Auto-filter out of main inbox; archive receipts to Finance label</td></tr>\n            </tbody>\n          </table>\n          <p class=\"text-sm text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200\">Practice sorting 6 realistic executive emails in <strong>Lab 1: Inbox Triage Simulator</strong>!</p>\n        ",
+        "resources": [
+          {
+            "label": "Google Workspace Training: Gmail & Productivity Tips",
+            "url": "https://workspace.google.com/training/",
+            "badge": "FREE"
+          },
+          {
+            "label": "Microsoft Learn: Free M365 Training Portal",
+            "url": "https://www.microsoft.com/en/microsoft-learn",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm2-l2', title: '2.2 Ghostwriting Emails & Executive Gatekeeping', duration: '20 min',
-        objectives: ['Write crisp, diplomatic emails matching your executive’s exact voice.', 'Say "no" politely to cold pitches and low-priority meeting requests without burning bridges.'],
-        content: `
-          <h3>Rules of Executive Ghostwriting</h3>
-          <ul>
-            <li><strong>BLUF (Bottom Line Up Front):</strong> Put the ask, decision, or answer in sentence 1—executives scan, they don't read essays.</li>
-            <li><strong>Offer Options, Not Homework:</strong> Instead of <em>"When are you free?"</em> write <em>"Does Tuesday 10:00–10:30 AM EST or Wednesday 2:00–2:30 PM EST work?"</em></li>
-            <li><strong>Diplomacy Under Pressure:</strong> Protect time politely: <em>"Alex’s calendar is fully committed through next Thursday, though we’d love to understand the context—could you share a 2-sentence summary so we can route this to the right owner?"</em></li>
-          </ul>
-        `,
-        resources: [
-          { label: 'DonnaPro: Communication & Collaboration Mastery', url: 'https://donnapro.com/careers/guides/executive-virtual-assistant-skills/', badge: 'FREE' }
+        "id": "m2-l2",
+        "title": "2.2 Ghostwriting Emails & Executive Gatekeeping",
+        "duration": "20 min",
+        "objectives": [
+          "Write crisp, diplomatic emails matching your executive’s exact voice.",
+          "Say \"no\" politely to cold pitches and low-priority meeting requests without burning bridges."
+        ],
+        "content": "\n          <h3>Rules of Executive Ghostwriting</h3>\n          <ul>\n            <li><strong>BLUF (Bottom Line Up Front):</strong> Put the ask, decision, or answer in sentence 1—executives scan, they don't read essays.</li>\n            <li><strong>Offer Options, Not Homework:</strong> Instead of <em>\"When are you free?\"</em> write <em>\"Does Tuesday 10:00–10:30 AM EST or Wednesday 2:00–2:30 PM EST work?\"</em></li>\n            <li><strong>Diplomacy Under Pressure:</strong> Protect time politely: <em>\"Alex’s calendar is fully committed through next Thursday, though we’d love to understand the context—could you share a 2-sentence summary so we can route this to the right owner?\"</em></li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "DonnaPro: Communication & Collaboration Mastery",
+            "url": "https://donnapro.com/careers/guides/executive-virtual-assistant-skills/",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm2-l3', title: '2.3 Slack & Microsoft Teams Async Etiquette', duration: '20 min',
-        objectives: ['Manage channels, threads, statuses, and notifications without overwhelming leadership.', 'Keep decisions searchable instead of buried in DMs.'],
-        content: `
-          <ul>
-            <li><strong>Threads Over Walls of Text:</strong> Always reply in-thread so channels stay scannable for everyone joining later.</li>
-            <li><strong>One Complete Message (No "Hi" Only):</strong> Combine greeting + context + specific ask + deadline into a single message.</li>
-            <li><strong>Decision Tagging:</strong> When an informal approval happens in chat, summarize it in a doc/task tracker so nothing vanishes in scrollback.</li>
-            <li><strong>Notification Hygiene:</strong> Batch non-urgent Slack pings into 2–3 daily digests rather than interrupting deep focus blocks.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Microsoft Learn: Official Microsoft Teams Training', url: 'https://learn.microsoft.com/en-us/training/teams/', badge: 'FREE' }
+        "id": "m2-l3",
+        "title": "2.3 Slack & Microsoft Teams Async Etiquette",
+        "duration": "20 min",
+        "objectives": [
+          "Manage channels, threads, statuses, and notifications without overwhelming leadership.",
+          "Keep decisions searchable instead of buried in DMs."
+        ],
+        "content": "\n          <ul>\n            <li><strong>Threads Over Walls of Text:</strong> Always reply in-thread so channels stay scannable for everyone joining later.</li>\n            <li><strong>One Complete Message (No \"Hi\" Only):</strong> Combine greeting + context + specific ask + deadline into a single message.</li>\n            <li><strong>Decision Tagging:</strong> When an informal approval happens in chat, summarize it in a doc/task tracker so nothing vanishes in scrollback.</li>\n            <li><strong>Notification Hygiene:</strong> Batch non-urgent Slack pings into 2–3 daily digests rather than interrupting deep focus blocks.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Microsoft Learn: Official Microsoft Teams Training",
+            "url": "https://learn.microsoft.com/en-us/training/teams/",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm2-l4', title: '2.4 Closing Open Loops & Stakeholder Follow-Ups', duration: '20 min',
-        objectives: ['Maintain a single source-of-truth Open Loops tracker.', 'Follow up firmly and politely until tasks are genuinely closed.'],
-        content: `
-          <p>An "open loop" is any promise, ask, deliverable, or waiting-on reply that has not yet reached completion. High-trust EVAs capture <strong>every</strong> loop from emails, Slack, and meetings into one master list with: <code>Item | Owner | Channel | Next Nudge Date | Status</code>.</p>
-          <p><strong>Standard Follow-Up Rule:</strong> Nudge external contacts at <strong>+2 business days</strong> (warm check-in), <strong>+5 business days</strong> (polite reminder with deadline impact), and escalate to the executive only if blocked beyond threshold.</p>
-        `,
-        resources: [
-          { label: 'Pareto Talent: Communication & Open Loops Best Practices', url: 'https://paretotalent.com/guides/executive-assistant-job-description/', badge: 'FREE' }
+        "id": "m2-l4",
+        "title": "2.4 Closing Open Loops & Stakeholder Follow-Ups",
+        "duration": "20 min",
+        "objectives": [
+          "Maintain a single source-of-truth Open Loops tracker.",
+          "Follow up firmly and politely until tasks are genuinely closed."
+        ],
+        "content": "\n          <p>An \"open loop\" is any promise, ask, deliverable, or waiting-on reply that has not yet reached completion. High-trust EVAs capture <strong>every</strong> loop from emails, Slack, and meetings into one master list with: <code>Item | Owner | Channel | Next Nudge Date | Status</code>.</p>\n          <p><strong>Standard Follow-Up Rule:</strong> Nudge external contacts at <strong>+2 business days</strong> (warm check-in), <strong>+5 business days</strong> (polite reminder with deadline impact), and escalate to the executive only if blocked beyond threshold.</p>\n        ",
+        "resources": [
+          {
+            "label": "Pareto Talent: Communication & Open Loops Best Practices",
+            "url": "https://paretotalent.com/guides/executive-assistant-job-description/",
+            "badge": "FREE"
+          }
         ]
       }
     ]
   },
   {
-    id: 'm3', num: 3, title: 'Strategic Calendar & Time Zones', shortTitle: 'Calendar & Time Zones', icon: 'calendar-clock', estHours: '3 hrs',
-    summary: 'Design calendars around energy and priorities, stop double-bookings, master cross-time-zone coordination, and write 1-page pre-meeting briefs.',
-    lessons: [
+    "id": "m3",
+    "num": 3,
+    "title": "Strategic Calendar & Time Zones",
+    "shortTitle": "Calendar & Time Zones",
+    "icon": "calendar-clock",
+    "estHours": "3 hrs",
+    "summary": "Design calendars around energy and priorities, stop double-bookings, master cross-time-zone coordination, and write 1-page pre-meeting briefs.",
+    "lessons": [
       {
-        id: 'm3-l1', title: '3.1 Color-Coding, Buffers & Focus Time Protection', duration: '20 min',
-        objectives: ['Build a color-coded calendar system showing priorities at a glance.', 'Insert travel/decompression buffers so schedules stay realistic.'],
-        content: `
-          <h3>Standard Executive Calendar Color System</h3>
-          <ul>
-            <li><strong>Deep Work / Focus Blocks (Protected):</strong> 90–120 min blocks—never overwrite without explicit approval.</li>
-            <li><strong>Revenue / Clients / Board:</strong> Top external priorities—highest scheduling precedence.</li>
-            <li><strong>Internal Team / 1:1s:</strong> Movable first if a VIP request collides.</li>
-            <li><strong>Personal / Travel / Commute Buffers:</strong> 15–30 min holds around major calls; realistic transit buffers for in-person venues.</li>
-          </ul>
-          <p><strong>Golden Rule:</strong> Always show <em>both</em> time zones in the title or body when inviting international participants, and verify Daylight Saving Time (DST) transitions during March/April and October/November!</p>
-        `,
-        resources: [
-          { label: 'Google Workspace: Official Calendar Training & Cheat Sheets', url: 'https://support.google.com/a/users/answer/9247501?hl=en', badge: 'FREE' }
+        "id": "m3-l1",
+        "title": "3.1 Color-Coding, Buffers & Focus Time Protection",
+        "duration": "20 min",
+        "objectives": [
+          "Build a color-coded calendar system showing priorities at a glance.",
+          "Insert travel/decompression buffers so schedules stay realistic."
+        ],
+        "content": "\n          <h3>Standard Executive Calendar Color System</h3>\n          <ul>\n            <li><strong>Deep Work / Focus Blocks (Protected):</strong> 90–120 min blocks—never overwrite without explicit approval.</li>\n            <li><strong>Revenue / Clients / Board:</strong> Top external priorities—highest scheduling precedence.</li>\n            <li><strong>Internal Team / 1:1s:</strong> Movable first if a VIP request collides.</li>\n            <li><strong>Personal / Travel / Commute Buffers:</strong> 15–30 min holds around major calls; realistic transit buffers for in-person venues.</li>\n          </ul>\n          <p><strong>Golden Rule:</strong> Always show <em>both</em> time zones in the title or body when inviting international participants, and verify Daylight Saving Time (DST) transitions during March/April and October/November!</p>\n        ",
+        "resources": [
+          {
+            "label": "Google Workspace: Official Calendar Training & Cheat Sheets",
+            "url": "https://support.google.com/a/users/answer/9247501?hl=en",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm3-l2', title: '3.2 Multi-Time-Zone Scheduling & Tools (Calendly / World Clock)', duration: '20 min',
-        objectives: ['Find overlapping working windows accurately across global cities.', 'Prevent scheduling mistakes during DST shift weeks.'],
-        content: `
-          <p>Never do timezone math in your head under pressure. Enable <strong>secondary time zones</strong> directly inside Google Calendar or Outlook, and double-check offsets on calendar-booking links.</p>
-          <ul>
-            <li>Always state the timezone abbreviation <strong>and</strong> UTC offset when ambiguous (e.g., <code>EST / UTC-5</code> or <code>CET / UTC+1</code>).</li>
-            <li>Send 2–3 concrete windows framed in the <em>recipient's</em> time zone for maximum courtesy.</li>
-            <li>For multi-attendee panels, use polling tools or scheduling assistants to eliminate 15-email reply chains.</li>
-          </ul>
-          <p class="text-sm text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200">Try <strong>Lab 2: Multi-Time-Zone Scheduler</strong> inside the Labs tab to generate error-free slot proposals!</p>
-        `,
-        resources: [
-          { label: 'Google Calendar: Add Co-workers’ Time Zones', url: 'https://support.google.com/a/users/answer/9247501?hl=en', badge: 'FREE' }
+        "id": "m3-l2",
+        "title": "3.2 Multi-Time-Zone Scheduling & Tools (Calendly / World Clock)",
+        "duration": "20 min",
+        "objectives": [
+          "Find overlapping working windows accurately across global cities.",
+          "Prevent scheduling mistakes during DST shift weeks."
+        ],
+        "content": "\n          <p>Never do timezone math in your head under pressure. Enable <strong>secondary time zones</strong> directly inside Google Calendar or Outlook, and double-check offsets on calendar-booking links.</p>\n          <ul>\n            <li>Always state the timezone abbreviation <strong>and</strong> UTC offset when ambiguous (e.g., <code>EST / UTC-5</code> or <code>CET / UTC+1</code>).</li>\n            <li>Send 2–3 concrete windows framed in the <em>recipient's</em> time zone for maximum courtesy.</li>\n            <li>For multi-attendee panels, use polling tools or scheduling assistants to eliminate 15-email reply chains.</li>\n          </ul>\n          <p class=\"text-sm text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200\">Try <strong>Lab 2: Multi-Time-Zone Scheduler</strong> inside the Labs tab to generate error-free slot proposals!</p>\n        ",
+        "resources": [
+          {
+            "label": "Google Calendar: Add Co-workers’ Time Zones",
+            "url": "https://support.google.com/a/users/answer/9247501?hl=en",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm3-l3', title: '3.3 Handling Collisions, Reschedules & Last-Minute Cancellations', duration: '20 min',
-        objectives: ['Resolve overlapping requests calmly using a clear priority hierarchy.', 'Communicate reschedules fast without sounding disorganized.'],
-        content: `
-          <p>When a VIP requests a slot that already holds another meeting:</p>
-          <ol>
-            <li>Check the existing meeting’s priority (Client/Board &gt; Internal 1:1 &gt; Routine sync).</li>
-            <li>Check if the existing meeting has an agenda—could it be handled asynchronously via email/Loom?</li>
-            <li>Hold the backup time provisionally <em>before</em> moving anything.</li>
-            <li>Notify the displaced attendee promptly with <strong>2 specific replacement options</strong> and a warm apology—never cancel with a blank "declined."</li>
-          </ol>
-        `,
-        resources: [
-          { label: 'Virtustant: Calendar Hygiene Scoring Rubric', url: 'https://www.virtustant.com/blog/virtual-assistant-skills', badge: 'FREE' }
+        "id": "m3-l3",
+        "title": "3.3 Handling Collisions, Reschedules & Last-Minute Cancellations",
+        "duration": "20 min",
+        "objectives": [
+          "Resolve overlapping requests calmly using a clear priority hierarchy.",
+          "Communicate reschedules fast without sounding disorganized."
+        ],
+        "content": "\n          <p>When a VIP requests a slot that already holds another meeting:</p>\n          <ol>\n            <li>Check the existing meeting’s priority (Client/Board &gt; Internal 1:1 &gt; Routine sync).</li>\n            <li>Check if the existing meeting has an agenda—could it be handled asynchronously via email/Loom?</li>\n            <li>Hold the backup time provisionally <em>before</em> moving anything.</li>\n            <li>Notify the displaced attendee promptly with <strong>2 specific replacement options</strong> and a warm apology—never cancel with a blank \"declined.\"</li>\n          </ol>\n        ",
+        "resources": [
+          {
+            "label": "Virtustant: Calendar Hygiene Scoring Rubric",
+            "url": "https://www.virtustant.com/blog/virtual-assistant-skills",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm3-l4', title: '3.4 Pre-Meeting Executive Briefs & Video Facilitation', duration: '20 min',
-        objectives: ['Prepare concise 1-page briefs before every important external meeting.', 'Run smooth Zoom/Meet/Teams calls with recordings and 24-hour recaps.'],
-        content: `
-          <p>An executive should <em>never</em> walk into a meeting asking "Wait, who is this person again?"</p>
-          <h3>The 5-Part Executive Brief (Attached to Calendar Invite)</h3>
-          <ul>
-            <li><strong>Who:</strong> Attendee names, titles, company, LinkedIn/bio snippet (2 lines each).</li>
-            <li><strong>Goal / Why Now:</strong> Single sentence explaining the objective of this call.</li>
-            <li><strong>History / Context:</strong> Summary of last email, open deal/ticket, or prior meeting notes.</li>
-            <li><strong>Decisions Needed:</strong> Specific items the executive must agree/push back on.</li>
-            <li><strong>Logistics:</strong> Confirmed dial-in link, deck/doc link, time zone, hard stop time.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Google Workspace Essentials (Meet & Calendar Badge)', url: 'https://www.skills.google/course_templates/779', badge: 'FREE' }
+        "id": "m3-l4",
+        "title": "3.4 Pre-Meeting Executive Briefs & Video Facilitation",
+        "duration": "20 min",
+        "objectives": [
+          "Prepare concise 1-page briefs before every important external meeting.",
+          "Run smooth Zoom/Meet/Teams calls with recordings and 24-hour recaps."
+        ],
+        "content": "\n          <p>An executive should <em>never</em> walk into a meeting asking \"Wait, who is this person again?\"</p>\n          <h3>The 5-Part Executive Brief (Attached to Calendar Invite)</h3>\n          <ul>\n            <li><strong>Who:</strong> Attendee names, titles, company, LinkedIn/bio snippet (2 lines each).</li>\n            <li><strong>Goal / Why Now:</strong> Single sentence explaining the objective of this call.</li>\n            <li><strong>History / Context:</strong> Summary of last email, open deal/ticket, or prior meeting notes.</li>\n            <li><strong>Decisions Needed:</strong> Specific items the executive must agree/push back on.</li>\n            <li><strong>Logistics:</strong> Confirmed dial-in link, deck/doc link, time zone, hard stop time.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Google Workspace Essentials (Meet & Calendar Badge)",
+            "url": "https://www.skills.google/course_templates/779",
+            "badge": "FREE"
+          }
         ]
       }
     ]
   },
   {
-    id: 'm4', num: 4, title: 'Travel, Itineraries & Events', shortTitle: 'Travel & Events', icon: 'plane', estHours: '2.5 hrs',
-    summary: 'Book stress-free multi-leg business trips, build timezone-aware itineraries, anticipate disruptions, and coordinate offsites and executive dinners.',
-    lessons: [
+    "id": "m4",
+    "num": 4,
+    "title": "Travel, Itineraries & Events",
+    "shortTitle": "Travel & Events",
+    "icon": "plane",
+    "estHours": "2.5 hrs",
+    "summary": "Book stress-free multi-leg business trips, build timezone-aware itineraries, anticipate disruptions, and coordinate offsites and executive dinners.",
+    "lessons": [
       {
-        id: 'm4-l1', title: '4.1 Booking Flights, Hotels & Ground Transport Within Policy', duration: '20 min',
-        objectives: ['Present clear, comparable booking options (price, duration, cancellation terms) before purchasing.'],
-        content: `
-          <p>Before clicking "Book," verify the <strong>4 Golden Travel Checks</strong>:</p>
-          <ol>
-            <li><strong>Exact Passport Name & DOB:</strong> Matches government ID character-for-character.</li>
-            <li><strong>Visa / Entry Rules:</strong> Flag passport expiration (&ge;6 months validity rule common internationally) and transit visas early.</li>
-            <li><strong>Cancellation / Change Flexibility:</strong> Executives’ schedules shift—compare refundable vs. non-refundable spread before purchasing.</li>
-            <li><strong>Buffer Realism:</strong> Never schedule an international layover under 90 minutes, or a meeting 30 minutes after touchdown.</li>
-          </ol>
-        `,
-        resources: [
-          { label: 'Pareto Talent: Travel & Logistics Scope Checklist', url: 'https://paretotalent.com/guides/executive-assistant-job-description/', badge: 'FREE' }
+        "id": "m4-l1",
+        "title": "4.1 Booking Flights, Hotels & Ground Transport Within Policy",
+        "duration": "20 min",
+        "objectives": [
+          "Present clear, comparable booking options (price, duration, cancellation terms) before purchasing."
+        ],
+        "content": "\n          <p>Before clicking \"Book,\" verify the <strong>4 Golden Travel Checks</strong>:</p>\n          <ol>\n            <li><strong>Exact Passport Name & DOB:</strong> Matches government ID character-for-character.</li>\n            <li><strong>Visa / Entry Rules:</strong> Flag passport expiration (&ge;6 months validity rule common internationally) and transit visas early.</li>\n            <li><strong>Cancellation / Change Flexibility:</strong> Executives’ schedules shift—compare refundable vs. non-refundable spread before purchasing.</li>\n            <li><strong>Buffer Realism:</strong> Never schedule an international layover under 90 minutes, or a meeting 30 minutes after touchdown.</li>\n          </ol>\n        ",
+        "resources": [
+          {
+            "label": "Pareto Talent: Travel & Logistics Scope Checklist",
+            "url": "https://paretotalent.com/guides/executive-assistant-job-description/",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm4-l2', title: '4.2 Building Bulletproof Master Travel Itineraries', duration: '20 min',
-        objectives: ['Format itineraries so every confirmation code, address, and emergency number is reachable offline.'],
-        content: `
-          <p>Add every flight, hotel check-in, and dinner reservation directly to the executive’s <strong>Calendar</strong> (with exact local time zone!) <em>plus</em> a single shareable PDF/Doc containing:</p>
-          <ul>
-            <li>Flight numbers, airline record locator/PNR, terminals, gate/seat, baggage allowance</li>
-            <li>Hotel address (in local language if overseas), confirmation #, check-in/out times, Wi-Fi/gym notes</li>
-            <li>Driver/ride-share pickup instructions & local emergency contact numbers</li>
-            <li>Printed/offline backup summary in case of weak airport roaming</li>
-          </ul>
-          <p class="text-sm text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200">Build a live trip budget in <strong>Lab 3: Travel Itinerary & Expense Tracker</strong>!</p>
-        `,
-        resources: [
-          { label: 'Google Workspace: Sharing Files Offline & Mobile', url: 'https://support.google.com/a/users/?hl=en', badge: 'FREE' }
+        "id": "m4-l2",
+        "title": "4.2 Building Bulletproof Master Travel Itineraries",
+        "duration": "20 min",
+        "objectives": [
+          "Format itineraries so every confirmation code, address, and emergency number is reachable offline."
+        ],
+        "content": "\n          <p>Add every flight, hotel check-in, and dinner reservation directly to the executive’s <strong>Calendar</strong> (with exact local time zone!) <em>plus</em> a single shareable PDF/Doc containing:</p>\n          <ul>\n            <li>Flight numbers, airline record locator/PNR, terminals, gate/seat, baggage allowance</li>\n            <li>Hotel address (in local language if overseas), confirmation #, check-in/out times, Wi-Fi/gym notes</li>\n            <li>Driver/ride-share pickup instructions & local emergency contact numbers</li>\n            <li>Printed/offline backup summary in case of weak airport roaming</li>\n          </ul>\n          <p class=\"text-sm text-emerald-800 bg-emerald-50 p-3 rounded-lg border border-emerald-200\">Build a live trip budget in <strong>Lab 3: Travel Itinerary & Expense Tracker</strong>!</p>\n        ",
+        "resources": [
+          {
+            "label": "Google Workspace: Sharing Files Offline & Mobile",
+            "url": "https://support.google.com/a/users/?hl=en",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm4-l3', title: '4.3 Handling Flight Delays & Travel Contingencies', duration: '15 min',
-        objectives: ['React immediately to cancellations with backup routing already researched.'],
-        content: `
-          <p>When a flight gets delayed or canceled, <strong>don't just send bad news</strong>. Message the executive with:</p>
-          <ol>
-            <li>Current status of the delayed leg</li>
-            <li><strong>2 concrete backup options</strong> (next airline flight + seat availability or alternate train/airport)</li>
-            <li>Confirmation that downstream hotels, drivers, and first meeting attendees have been notified or put on standby</li>
-          </ol>
-        `,
-        resources: [
-          { label: 'DonnaPro: Proactive Problem-Solving for EVAs', url: 'https://donnapro.com/careers/guides/executive-virtual-assistant-skills/', badge: 'FREE' }
+        "id": "m4-l3",
+        "title": "4.3 Handling Flight Delays & Travel Contingencies",
+        "duration": "15 min",
+        "objectives": [
+          "React immediately to cancellations with backup routing already researched."
+        ],
+        "content": "\n          <p>When a flight gets delayed or canceled, <strong>don't just send bad news</strong>. Message the executive with:</p>\n          <ol>\n            <li>Current status of the delayed leg</li>\n            <li><strong>2 concrete backup options</strong> (next airline flight + seat availability or alternate train/airport)</li>\n            <li>Confirmation that downstream hotels, drivers, and first meeting attendees have been notified or put on standby</li>\n          </ol>\n        ",
+        "resources": [
+          {
+            "label": "DonnaPro: Proactive Problem-Solving for EVAs",
+            "url": "https://donnapro.com/careers/guides/executive-virtual-assistant-skills/",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm4-l4', title: '4.4 Virtual & In-Person Event / Offsite Coordination', duration: '20 min',
-        objectives: ['Run a clean countdown checklist for board meetings, team offsites, and client dinners.'],
-        content: `
-          <ul>
-            <li><strong>6–8 Weeks Out:</strong> Budget approval, venue/date lock, save-the-date invites, A/V requirements.</li>
-            <li><strong>3–4 Weeks Out:</strong> Dietary restrictions survey, run-of-show agenda, catering deposits, speaker decks requested.</li>
-            <li><strong>1 Week Out:</strong> Final headcount, room setup diagrams, tech rehearsal for hybrid links, printed name tents/packets.</li>
-            <li><strong>48 Hours Post-Event:</strong> Thank-you notes, receipt reconciliation, feedback survey, debrief lessons-learned log.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Upwork: Virtual Assistant Responsibilities Guide', url: 'https://www.upwork.com/hire/virtual-assistants/job-description/', badge: 'FREE' }
+        "id": "m4-l4",
+        "title": "4.4 Virtual & In-Person Event / Offsite Coordination",
+        "duration": "20 min",
+        "objectives": [
+          "Run a clean countdown checklist for board meetings, team offsites, and client dinners."
+        ],
+        "content": "\n          <ul>\n            <li><strong>6–8 Weeks Out:</strong> Budget approval, venue/date lock, save-the-date invites, A/V requirements.</li>\n            <li><strong>3–4 Weeks Out:</strong> Dietary restrictions survey, run-of-show agenda, catering deposits, speaker decks requested.</li>\n            <li><strong>1 Week Out:</strong> Final headcount, room setup diagrams, tech rehearsal for hybrid links, printed name tents/packets.</li>\n            <li><strong>48 Hours Post-Event:</strong> Thank-you notes, receipt reconciliation, feedback survey, debrief lessons-learned log.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Upwork: Virtual Assistant Responsibilities Guide",
+            "url": "https://www.upwork.com/hire/virtual-assistants/job-description/",
+            "badge": "FREE"
+          }
         ]
       }
     ]
   },
   {
-    id: 'm5', num: 5, title: 'Docs, Cloud Drives & SOP Wikis', shortTitle: 'Docs & Knowledge Hubs', icon: 'folder-kanban', estHours: '3 hrs',
-    summary: 'Organize shared Google Drive / OneDrive structures, master Notion databases and badges, and document repeatable SOPs.',
-    lessons: [
+    "id": "m5",
+    "num": 5,
+    "title": "Docs, Cloud Drives & SOP Wikis",
+    "shortTitle": "Docs & Knowledge Hubs",
+    "icon": "folder-kanban",
+    "estHours": "3 hrs",
+    "summary": "Organize shared Google Drive / OneDrive structures, master Notion databases and badges, and document repeatable SOPs.",
+    "lessons": [
       {
-        id: 'm5-l1', title: '5.1 Cloud File Organization & Naming Conventions', duration: '20 min',
-        objectives: ['Create searchable Google Drive / SharePoint folders anyone on a team can navigate in 10 seconds.'],
-        content: `
-          <p>Use numbered top-level folders so business functions stay locked in logical order:</p>
-          <pre class="bg-slate-900 text-slate-100 p-4 rounded-lg text-xs overflow-x-auto leading-relaxed my-3">01_Executive_Admin/    (Travel, Receipts, Bios, Headshots)
-02_Board_and_Investors/ (Decks, Minutes, Financials)
-03_Operations_and_SOPs/ (Playbooks, Templates, Org Charts)
-04_Projects_Active/     (One subfolder per active initiative)
-05_Finance_and_Legal/   (Contracts, NDAs, Invoices — Restricted!)
-06_HR_and_Hiring/       (JDs, Onboarding, Policies — Restricted!)
-99_Archive/             (Closed years & superseded drafts)</pre>
-          <p><strong>Naming Rule:</strong> <code>YYYY-MM-DD_Category_ShortTitle_v1.ext</code> (never <code>final_final_v3.docx</code>).</p>
-        `,
-        resources: [
-          { label: 'Google Workspace Essentials (Drive & Docs Badge)', url: 'https://www.skills.google/course_templates/779', badge: 'FREE' }
+        "id": "m5-l1",
+        "title": "5.1 Cloud File Organization & Naming Conventions",
+        "duration": "20 min",
+        "objectives": [
+          "Create searchable Google Drive / SharePoint folders anyone on a team can navigate in 10 seconds."
+        ],
+        "content": "\n          <p>Use numbered top-level folders so business functions stay locked in logical order:</p>\n          <pre class=\"bg-slate-900 text-slate-100 p-4 rounded-lg text-xs overflow-x-auto leading-relaxed my-3\">01_Executive_Admin/    (Travel, Receipts, Bios, Headshots)\n02_Board_and_Investors/ (Decks, Minutes, Financials)\n03_Operations_and_SOPs/ (Playbooks, Templates, Org Charts)\n04_Projects_Active/     (One subfolder per active initiative)\n05_Finance_and_Legal/   (Contracts, NDAs, Invoices — Restricted!)\n06_HR_and_Hiring/       (JDs, Onboarding, Policies — Restricted!)\n99_Archive/             (Closed years & superseded drafts)</pre>\n          <p><strong>Naming Rule:</strong> <code>YYYY-MM-DD_Category_ShortTitle_v1.ext</code> (never <code>final_final_v3.docx</code>).</p>\n        ",
+        "resources": [
+          {
+            "label": "Google Workspace Essentials (Drive & Docs Badge)",
+            "url": "https://www.skills.google/course_templates/779",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm5-l2', title: '5.2 Notion Workspaces, Databases & Free Badges', duration: '25 min',
-        objectives: ['Build relational Notion hubs for executive tasks, contacts, and SOP wikis.', 'Know which Notion credentials are free vs. paid.'],
-        content: `
-          <p><strong>Notion</strong> is one of the fastest-growing tools in startup and remote executive assistant listings. Master pages/blocks first, then move into <strong>Linked Databases, Relations, Rollups, and Templates</strong>.</p>
-          <p><strong>Official Free vs. Paid Path:</strong> On <strong>Notion Academy</strong>, the four core skill badges (<em>Essentials, Workflows, Advanced, and Notion AI</em>) are <strong>100% free</strong> to earn (75%+ quiz score). The proctored <em>Notion Administrator Certification</em> is an optional <strong>paid exam ($100–$150)</strong> requiring all four free badges first.</p>
-        `,
-        resources: [
-          { label: 'Notion Help: Official Badges & Certifications Guide', url: 'https://www.notion.com/help/badges-and-certifications', badge: 'FREE' }
+        "id": "m5-l2",
+        "title": "5.2 Notion Workspaces, Databases & Free Badges",
+        "duration": "25 min",
+        "objectives": [
+          "Build relational Notion hubs for executive tasks, contacts, and SOP wikis.",
+          "Know which Notion credentials are free vs. paid."
+        ],
+        "content": "\n          <p><strong>Notion</strong> is one of the fastest-growing tools in startup and remote executive assistant listings. Master pages/blocks first, then move into <strong>Linked Databases, Relations, Rollups, and Templates</strong>.</p>\n          <p><strong>Official Free vs. Paid Path:</strong> On <strong>Notion Academy</strong>, the four core skill badges (<em>Essentials, Workflows, Advanced, and Notion AI</em>) are <strong>100% free</strong> to earn (75%+ quiz score). The proctored <em>Notion Administrator Certification</em> is an optional <strong>paid exam ($100–$150)</strong> requiring all four free badges first.</p>\n        ",
+        "resources": [
+          {
+            "label": "Notion Help: Official Badges & Certifications Guide",
+            "url": "https://www.notion.com/help/badges-and-certifications",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm5-l3', title: '5.3 Writing Repeatable SOPs (Standard Operating Procedures)', duration: '20 min',
-        objectives: ['Turn recurring messy workflows into clear, delegatable 1-page SOPs.'],
-        content: `
-          <p>Every time you execute a recurring task twice, write a crisp SOP using this 5-block format:</p>
-          <ol>
-            <li><strong>Purpose & Owner:</strong> What outcome it produces and who maintains it.</li>
-            <li><strong>Trigger & Cadence:</strong> When to run it (e.g., "Every Friday at 2 PM" or "When a new client signs").</li>
-            <li><strong>Tools / Links Needed:</strong> Direct links to templates, folders, and software.</li>
-            <li><strong>Numbered Steps:</strong> Short action verbs + screenshots/video Loom link.</li>
-            <li><strong>Definition of Done / QA Check:</strong> How to verify it is error-free before closing.</li>
-          </ol>
-        `,
-        resources: [
-          { label: 'Google Workspace Learning Center: Docs & Guides', url: 'https://support.google.com/a/users/?hl=en', badge: 'FREE' }
+        "id": "m5-l3",
+        "title": "5.3 Writing Repeatable SOPs (Standard Operating Procedures)",
+        "duration": "20 min",
+        "objectives": [
+          "Turn recurring messy workflows into clear, delegatable 1-page SOPs."
+        ],
+        "content": "\n          <p>Every time you execute a recurring task twice, write a crisp SOP using this 5-block format:</p>\n          <ol>\n            <li><strong>Purpose & Owner:</strong> What outcome it produces and who maintains it.</li>\n            <li><strong>Trigger & Cadence:</strong> When to run it (e.g., \"Every Friday at 2 PM\" or \"When a new client signs\").</li>\n            <li><strong>Tools / Links Needed:</strong> Direct links to templates, folders, and software.</li>\n            <li><strong>Numbered Steps:</strong> Short action verbs + screenshots/video Loom link.</li>\n            <li><strong>Definition of Done / QA Check:</strong> How to verify it is error-free before closing.</li>\n          </ol>\n        ",
+        "resources": [
+          {
+            "label": "Google Workspace Learning Center: Docs & Guides",
+            "url": "https://support.google.com/a/users/?hl=en",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm5-l4', title: '5.4 Executive Decks, Notes & Version Control', duration: '20 min',
-        objectives: ['Format clean slide decks, clean PDFs, and track document revision history without overwriting master files.'],
-        content: `
-          <ul>
-            <li>Always check font hierarchy, consistent alignment, slide margins, and accurate chart labels on board/client decks.</li>
-            <li>Use Google Docs / Word <strong>Suggesting / Track Changes</strong> mode instead of silently rewriting executive wording.</li>
-            <li>Before sending externally, export to PDF and verify hyperlinks, page breaks, and zero stray comments!</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Microsoft Learn: Office & Productivity Paths', url: 'https://www.microsoft.com/en/microsoft-learn', badge: 'FREE' }
+        "id": "m5-l4",
+        "title": "5.4 Executive Decks, Notes & Version Control",
+        "duration": "20 min",
+        "objectives": [
+          "Format clean slide decks, clean PDFs, and track document revision history without overwriting master files."
+        ],
+        "content": "\n          <ul>\n            <li>Always check font hierarchy, consistent alignment, slide margins, and accurate chart labels on board/client decks.</li>\n            <li>Use Google Docs / Word <strong>Suggesting / Track Changes</strong> mode instead of silently rewriting executive wording.</li>\n            <li>Before sending externally, export to PDF and verify hyperlinks, page breaks, and zero stray comments!</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Microsoft Learn: Office & Productivity Paths",
+            "url": "https://www.microsoft.com/en/microsoft-learn",
+            "badge": "FREE"
+          }
         ]
       }
     ]
   },
   {
-    id: 'm6', num: 6, title: 'Project Management & CRM Hygiene', shortTitle: 'PM & CRM Ops', icon: 'kanban', estHours: '3 hrs',
-    summary: 'Track cross-functional initiatives in Asana, ClickUp, or monday.com, maintain clean HubSpot CRMs, and turn raw data into executive reports.',
-    lessons: [
+    "id": "m6",
+    "num": 6,
+    "title": "Project Management & CRM Hygiene",
+    "shortTitle": "PM & CRM Ops",
+    "icon": "kanban",
+    "estHours": "3 hrs",
+    "summary": "Track cross-functional initiatives in Asana, ClickUp, or monday.com, maintain clean HubSpot CRMs, and turn raw data into executive reports.",
+    "lessons": [
       {
-        id: 'm6-l1', title: '6.1 Running Initiatives in Asana (Free Academy & Certs)', duration: '25 min',
-        objectives: ['Structure projects with List/Board/Timeline views, custom fields, dependencies, and automated rules.'],
-        content: `
-          <p>Executive assistants frequently manage small cross-functional projects end-to-end (hiring pipelines, office moves, product launches, quarterly planning). <strong>Asana Academy</strong> provides free self-paced courses, AI workflow trainings, and skill badges covering task management, dashboards, and automation rules.</p>
-          <ul>
-            <li>Every task needs <strong>1 Owner</strong>, <strong>1 Due Date</strong>, and a verb-led title (e.g., <em>"Send finalized venue contract to legal"</em>).</li>
-            <li>Use <strong>Dashboards & Status Updates</strong> (On Track / At Risk / Off Track) every Friday so executives spot blockers without reading 40 comments.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Asana Academy: Free Courses & Skill Badges', url: 'https://academy.asana.com/', badge: 'FREE' },
-          { label: 'Asana All Courses Catalog', url: 'https://academy.asana.com/page/all-courses', badge: 'FREE' },
-          { label: 'Asana Certification Programs', url: 'https://academy.asana.com/page/asana-certification', badge: 'FREE' }
+        "id": "m6-l1",
+        "title": "6.1 Running Initiatives in Asana (Free Academy & Certs)",
+        "duration": "25 min",
+        "objectives": [
+          "Structure projects with List/Board/Timeline views, custom fields, dependencies, and automated rules."
+        ],
+        "content": "\n          <p>Executive assistants frequently manage small cross-functional projects end-to-end (hiring pipelines, office moves, product launches, quarterly planning). <strong>Asana Academy</strong> provides free self-paced courses, AI workflow trainings, and skill badges covering task management, dashboards, and automation rules.</p>\n          <ul>\n            <li>Every task needs <strong>1 Owner</strong>, <strong>1 Due Date</strong>, and a verb-led title (e.g., <em>\"Send finalized venue contract to legal\"</em>).</li>\n            <li>Use <strong>Dashboards & Status Updates</strong> (On Track / At Risk / Off Track) every Friday so executives spot blockers without reading 40 comments.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Asana Academy: Free Courses & Skill Badges",
+            "url": "https://academy.asana.com/",
+            "badge": "FREE"
+          },
+          {
+            "label": "Asana All Courses Catalog",
+            "url": "https://academy.asana.com/page/all-courses",
+            "badge": "FREE"
+          },
+          {
+            "label": "Asana Certification Programs",
+            "url": "https://academy.asana.com/page/asana-certification",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm6-l2', title: '6.2 HubSpot CRM Hygiene & Contact Management', duration: '25 min',
-        objectives: ['Keep contact databases duplicate-free, tagged, and logged with meeting/email history.'],
-        content: `
-          <p>Executives meet dozens of prospects, investors, and partners every month. A clean CRM protects institutional memory. <strong>HubSpot Academy</strong> offers completely free courses and globally recognized certifications (Sales Hub, Inbound, Revenue Operations, CRM Setup).</p>
-          <h3>Weekly 15-Minute CRM Hygiene Ritual</h3>
-          <ul>
-            <li>Merge duplicate contacts and standardize company domains/titles.</li>
-            <li>Log notes and next follow-up dates after key executive calls.</li>
-            <li>Check deal pipeline stages for stale opportunities (&gt;14 days without activity) and flag them for the executive.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'HubSpot Academy: Free Courses Catalog', url: 'https://academy.hubspot.com/courses', badge: 'FREE' },
-          { label: 'HubSpot Academy: Free Certifications', url: 'https://academy.hubspot.com/certification-overview', badge: 'FREE' },
-          { label: 'HubSpot Free Lesson: Setting Up Your CRM', url: 'https://academy.hubspot.com/lessons/setting-up-your-crm', badge: 'FREE' }
+        "id": "m6-l2",
+        "title": "6.2 HubSpot CRM Hygiene & Contact Management",
+        "duration": "25 min",
+        "objectives": [
+          "Keep contact databases duplicate-free, tagged, and logged with meeting/email history."
+        ],
+        "content": "\n          <p>Executives meet dozens of prospects, investors, and partners every month. A clean CRM protects institutional memory. <strong>HubSpot Academy</strong> offers completely free courses and globally recognized certifications (Sales Hub, Inbound, Revenue Operations, CRM Setup).</p>\n          <h3>Weekly 15-Minute CRM Hygiene Ritual</h3>\n          <ul>\n            <li>Merge duplicate contacts and standardize company domains/titles.</li>\n            <li>Log notes and next follow-up dates after key executive calls.</li>\n            <li>Check deal pipeline stages for stale opportunities (&gt;14 days without activity) and flag them for the executive.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "HubSpot Academy: Free Courses Catalog",
+            "url": "https://academy.hubspot.com/courses",
+            "badge": "FREE"
+          },
+          {
+            "label": "HubSpot Academy: Free Certifications",
+            "url": "https://academy.hubspot.com/certification-overview",
+            "badge": "FREE"
+          },
+          {
+            "label": "HubSpot Free Lesson: Setting Up Your CRM",
+            "url": "https://academy.hubspot.com/lessons/setting-up-your-crm",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm6-l3', title: '6.3 Executive Dashboards & Weekly Status Reporting', duration: '20 min',
-        objectives: ['Distill sprawling spreadsheets into a 1-page KPI summary leadership reads in 60 seconds.'],
-        content: `
-          <p>Executives want <strong>signal, not noise</strong>. Pair every spreadsheet dump with a 3-bullet insight header:</p>
-          <ul>
-            <li><strong>Green (On Track):</strong> Key milestones hit this week.</li>
-            <li><strong>Amber/Red (Attention Needed):</strong> Specific variances, overdue items, or risks—with a <em>proposed fix</em>.</li>
-            <li><strong>Decision Required:</strong> Exact yes/no or Option A/B question for leadership.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Google Sheets Training & Charts Guide', url: 'https://support.google.com/a/users/answer/9282959?hl=en', badge: 'FREE' }
+        "id": "m6-l3",
+        "title": "6.3 Executive Dashboards & Weekly Status Reporting",
+        "duration": "20 min",
+        "objectives": [
+          "Distill sprawling spreadsheets into a 1-page KPI summary leadership reads in 60 seconds."
+        ],
+        "content": "\n          <p>Executives want <strong>signal, not noise</strong>. Pair every spreadsheet dump with a 3-bullet insight header:</p>\n          <ul>\n            <li><strong>Green (On Track):</strong> Key milestones hit this week.</li>\n            <li><strong>Amber/Red (Attention Needed):</strong> Specific variances, overdue items, or risks—with a <em>proposed fix</em>.</li>\n            <li><strong>Decision Required:</strong> Exact yes/no or Option A/B question for leadership.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Google Sheets Training & Charts Guide",
+            "url": "https://support.google.com/a/users/answer/9282959?hl=en",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm6-l4', title: '6.4 Hiring Coordination & Vendor Selection Admin', duration: '20 min',
-        objectives: ['Coordinate candidate interview panels smoothly and compare 3+ vendor quotes apples-to-apples.'],
-        content: `
-          <p>Many EVAs run recruiting logistics (ATS scheduling, scorecards, candidate updates) and vendor procurement (gathering 3 quotes in a clean comparison table comparing price, SLA, contract term, cancellation policy, and total annual cost).</p>
-        `,
-        resources: [
-          { label: 'Pareto Talent: Projects & Ops Coordination Checklist', url: 'https://paretotalent.com/guides/executive-assistant-job-description/', badge: 'FREE' }
+        "id": "m6-l4",
+        "title": "6.4 Hiring Coordination & Vendor Selection Admin",
+        "duration": "20 min",
+        "objectives": [
+          "Coordinate candidate interview panels smoothly and compare 3+ vendor quotes apples-to-apples."
+        ],
+        "content": "\n          <p>Many EVAs run recruiting logistics (ATS scheduling, scorecards, candidate updates) and vendor procurement (gathering 3 quotes in a clean comparison table comparing price, SLA, contract term, cancellation policy, and total annual cost).</p>\n        ",
+        "resources": [
+          {
+            "label": "Pareto Talent: Projects & Ops Coordination Checklist",
+            "url": "https://paretotalent.com/guides/executive-assistant-job-description/",
+            "badge": "FREE"
+          }
         ]
       }
     ]
   },
   {
-    id: 'm7', num: 7, title: 'Financial Admin & Spreadsheets', shortTitle: 'Finance & Sheets', icon: 'calculator', estHours: '3 hrs',
-    summary: 'Master Excel/Google Sheets formulas tested in interviews, receipt & expense reconciliation, invoice routing, and reading simple P&L variance reports.',
-    lessons: [
+    "id": "m7",
+    "num": 7,
+    "title": "Financial Admin & Spreadsheets",
+    "shortTitle": "Finance & Sheets",
+    "icon": "calculator",
+    "estHours": "3 hrs",
+    "summary": "Master Excel/Google Sheets formulas tested in interviews, receipt & expense reconciliation, invoice routing, and reading simple P&L variance reports.",
+    "lessons": [
       {
-        id: 'm7-l1', title: '7.1 Excel & Google Sheets Essentials for EVAs', duration: '25 min',
-        objectives: ['Use lookups, conditional sums, pivot tables, validation dropdowns, and charts confidently.'],
-        content: `
-          <ul>
-            <li><code>XLOOKUP</code> / <code>VLOOKUP</code> — Match vendor names, rates, or emails across tabs.</li>
-            <li><code>SUMIFS</code> / <code>COUNTIFS</code> — Total expenses by department/category or count open tasks per owner.</li>
-            <li><strong>Pivot Tables:</strong> Turn 500 raw corporate card transactions into a monthly category summary in under 30 seconds.</li>
-            <li><strong>Conditional Formatting & Validation:</strong> Catch duplicate invoice numbers, overdue bills, and dropdown typos automatically.</li>
-          </ul>
-        `,
-        resources: [
-          { label: 'Google Workspace: Official Sheets Training', url: 'https://support.google.com/a/users/answer/9282959?hl=en', badge: 'FREE' },
-          { label: 'Microsoft Learn: Free Browse All Training', url: 'https://learn.microsoft.com/en-us/training/browse/', badge: 'FREE' }
+        "id": "m7-l1",
+        "title": "7.1 Excel & Google Sheets Essentials for EVAs",
+        "duration": "25 min",
+        "objectives": [
+          "Use lookups, conditional sums, pivot tables, validation dropdowns, and charts confidently."
+        ],
+        "content": "\n          <ul>\n            <li><code>XLOOKUP</code> / <code>VLOOKUP</code> — Match vendor names, rates, or emails across tabs.</li>\n            <li><code>SUMIFS</code> / <code>COUNTIFS</code> — Total expenses by department/category or count open tasks per owner.</li>\n            <li><strong>Pivot Tables:</strong> Turn 500 raw corporate card transactions into a monthly category summary in under 30 seconds.</li>\n            <li><strong>Conditional Formatting & Validation:</strong> Catch duplicate invoice numbers, overdue bills, and dropdown typos automatically.</li>\n          </ul>\n        ",
+        "resources": [
+          {
+            "label": "Google Workspace: Official Sheets Training",
+            "url": "https://support.google.com/a/users/answer/9282959?hl=en",
+            "badge": "FREE"
+          },
+          {
+            "label": "Microsoft Learn: Free Browse All Training",
+            "url": "https://learn.microsoft.com/en-us/training/browse/",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm7-l2', title: '7.2 Expense Reports, Receipt Hygiene & Corporate Cards', duration: '20 min',
-        objectives: ['Reconcile monthly corporate card statements cleanly with zero missing receipts.'],
-        content: `
-          <ol>
-            <li>Capture itemized receipts (not just credit card total slips) immediately after travel or client meals.</li>
-            <li>Tag each expense with <strong>Date, Vendor, Amount, Category, Project/Client, Business Purpose, and Attendees</strong> (especially for meals).</li>
-            <li>Audit recurring SaaS subscriptions quarterly—flag unused seats to save the executive real cash!</li>
-          </ol>
-        `,
-        resources: [
-          { label: 'DonnaPro: Financial Admin Skills for EVAs', url: 'https://donnapro.com/careers/guides/executive-virtual-assistant-skills/', badge: 'FREE' }
+        "id": "m7-l2",
+        "title": "7.2 Expense Reports, Receipt Hygiene & Corporate Cards",
+        "duration": "20 min",
+        "objectives": [
+          "Reconcile monthly corporate card statements cleanly with zero missing receipts."
+        ],
+        "content": "\n          <ol>\n            <li>Capture itemized receipts (not just credit card total slips) immediately after travel or client meals.</li>\n            <li>Tag each expense with <strong>Date, Vendor, Amount, Category, Project/Client, Business Purpose, and Attendees</strong> (especially for meals).</li>\n            <li>Audit recurring SaaS subscriptions quarterly—flag unused seats to save the executive real cash!</li>\n          </ol>\n        ",
+        "resources": [
+          {
+            "label": "DonnaPro: Financial Admin Skills for EVAs",
+            "url": "https://donnapro.com/careers/guides/executive-virtual-assistant-skills/",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm7-l3', title: '7.3 Invoice Processing & Vendor Payment Routing', duration: '20 min',
-        objectives: ['Verify invoice accuracy, prevent duplicate payments, and maintain clean AP logs.'],
-        content: `
-          <p>Before forwarding any invoice for payment approval, check 5 items: <strong>Unique invoice #</strong> (not already paid!), <strong>Matches agreed quote/contract</strong>, <strong>Correct legal entity & billing address</strong>, <strong>Due date & early-pay discounts</strong>, and <strong>Tax/compliance form on file</strong>.</p>
-        `,
-        resources: [
-          { label: 'Upwork: Bookkeeping & Invoicing VA Tasks', url: 'https://www.upwork.com/hire/virtual-assistants/job-description/', badge: 'FREE' }
+        "id": "m7-l3",
+        "title": "7.3 Invoice Processing & Vendor Payment Routing",
+        "duration": "20 min",
+        "objectives": [
+          "Verify invoice accuracy, prevent duplicate payments, and maintain clean AP logs."
+        ],
+        "content": "\n          <p>Before forwarding any invoice for payment approval, check 5 items: <strong>Unique invoice #</strong> (not already paid!), <strong>Matches agreed quote/contract</strong>, <strong>Correct legal entity & billing address</strong>, <strong>Due date & early-pay discounts</strong>, and <strong>Tax/compliance form on file</strong>.</p>\n        ",
+        "resources": [
+          {
+            "label": "Upwork: Bookkeeping & Invoicing VA Tasks",
+            "url": "https://www.upwork.com/hire/virtual-assistants/job-description/",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm7-l4', title: '7.4 Basic Budget vs. Actual & P&L Literacy', duration: '20 min',
-        objectives: ['Calculate variance ($ and %) cleanly and explain what drives over/under-spend.'],
-        content: `
-          <p>Formula: <code>Variance ($) = Actual - Budget</code> | <code>Variance (%) = (Actual - Budget) / Budget</code>. Always flag whether a positive variance is <em>favorable</em> (higher revenue) or <em>unfavorable</em> (higher expense).</p>
-        `,
-        resources: [
-          { label: 'Google Sheets: Analyze Data & Formulas Guide', url: 'https://support.google.com/a/users/answer/9282959?hl=en', badge: 'FREE' }
+        "id": "m7-l4",
+        "title": "7.4 Basic Budget vs. Actual & P&L Literacy",
+        "duration": "20 min",
+        "objectives": [
+          "Calculate variance ($ and %) cleanly and explain what drives over/under-spend."
+        ],
+        "content": "\n          <p>Formula: <code>Variance ($) = Actual - Budget</code> | <code>Variance (%) = (Actual - Budget) / Budget</code>. Always flag whether a positive variance is <em>favorable</em> (higher revenue) or <em>unfavorable</em> (higher expense).</p>\n        ",
+        "resources": [
+          {
+            "label": "Google Sheets: Analyze Data & Formulas Guide",
+            "url": "https://support.google.com/a/users/answer/9282959?hl=en",
+            "badge": "FREE"
+          }
         ]
       }
     ]
   },
   {
-    id: 'm8', num: 8, title: 'AI Workflows, Automation & Career Launch', shortTitle: 'AI, Zapier & Career', icon: 'sparkles', estHours: '3.5 hrs',
-    summary: 'Build practical AI prompts, automate repetitive admin with Zapier Learn, assemble a high-converting portfolio, and ace structured EVA interviews.',
-    lessons: [
+    "id": "m8",
+    "num": 8,
+    "title": "AI Workflows, Automation & Career Launch",
+    "shortTitle": "AI, Zapier & Career",
+    "icon": "sparkles",
+    "estHours": "3.5 hrs",
+    "summary": "Build practical AI prompts, automate repetitive admin with Zapier Learn, assemble a high-converting portfolio, and ace structured EVA interviews.",
+    "lessons": [
       {
-        id: 'm8-l1', title: '8.1 Practical AI Prompting for Executive Support', duration: '25 min',
-        objectives: ['Use a repeatable 5-step prompting framework for emails, briefs, research, and meeting notes.'],
-        content: `
-          <p>2026 hiring data from Pareto Talent shows candidates who actively <em>build</em> with AI outperform passive "AI enthusiasts." Use this 5-step prompt structure with ChatGPT, Claude, or Gemini:</p>
-          <ol>
-            <li><strong>Role / Persona:</strong> "Act as a senior executive assistant supporting a SaaS CEO."</li>
-            <li><strong>Context & Audience:</strong> Who is reading this and what do they care about?</li>
-            <li><strong>Exact Task:</strong> Draft, summarize, extract action items, compare 3 vendors.</li>
-            <li><strong>Format & Constraints:</strong> Word limit, bullet table, tone ("warm, crisp, zero fluff").</li>
-            <li><strong>Verification Pass:</strong> Review <em>every</em> name, date, dollar amount, and link manually before sending!</li>
-          </ol>
-          <p class="text-xs text-slate-600 bg-slate-100 p-3 rounded-lg"><strong>Cost Transparency Note:</strong> While core prompt guides and Zapier Learn are free, Google’s official <em>AI Essentials</em> and <em>Prompting Essentials</em> certificates on Coursera are <strong>paid</strong> ($49/mo after a 7-day trial or Coursera Plus in US/CA).</p>
-        `,
-        resources: [
-          { label: 'Google AI Essentials (Coursera Paid / 7-Day Trial)', url: 'https://grow.google/ai-essentials/', badge: 'PAID / SUB' },
-          { label: 'Google Prompting Essentials (Coursera Paid / Sub)', url: 'https://www.coursera.org/specializations/prompting-essentials-google', badge: 'PAID / SUB' }
+        "id": "m8-l1",
+        "title": "8.1 Practical AI Prompting for Executive Support",
+        "duration": "25 min",
+        "objectives": [
+          "Use a repeatable 5-step prompting framework for emails, briefs, research, and meeting notes."
+        ],
+        "content": "\n          <p>2026 hiring data from Pareto Talent shows candidates who actively <em>build</em> with AI outperform passive \"AI enthusiasts.\" Use this 5-step prompt structure with ChatGPT, Claude, or Gemini:</p>\n          <ol>\n            <li><strong>Role / Persona:</strong> \"Act as a senior executive assistant supporting a SaaS CEO.\"</li>\n            <li><strong>Context & Audience:</strong> Who is reading this and what do they care about?</li>\n            <li><strong>Exact Task:</strong> Draft, summarize, extract action items, compare 3 vendors.</li>\n            <li><strong>Format & Constraints:</strong> Word limit, bullet table, tone (\"warm, crisp, zero fluff\").</li>\n            <li><strong>Verification Pass:</strong> Review <em>every</em> name, date, dollar amount, and link manually before sending!</li>\n          </ol>\n          <p class=\"text-xs text-slate-600 bg-slate-100 p-3 rounded-lg\"><strong>Cost Transparency Note:</strong> While core prompt guides and Zapier Learn are free, Google’s official <em>AI Essentials</em> and <em>Prompting Essentials</em> certificates on Coursera are <strong>paid</strong> ($49/mo after a 7-day trial or Coursera Plus in US/CA).</p>\n        ",
+        "resources": [
+          {
+            "label": "Google AI Essentials (Coursera Paid / 7-Day Trial)",
+            "url": "https://grow.google/ai-essentials/",
+            "badge": "PAID / SUB"
+          },
+          {
+            "label": "Google Prompting Essentials (Coursera Paid / Sub)",
+            "url": "https://www.coursera.org/specializations/prompting-essentials-google",
+            "badge": "PAID / SUB"
+          }
         ]
       },
       {
-        id: 'm8-l2', title: '8.2 No-Code Automation with Zapier Learn (100% Free)', duration: '25 min',
-        objectives: ['Map Triggers → Filters → Actions to automate repetitive executive admin tasks.', 'Maintain an Automation Log so broken Zaps get caught fast.'],
-        content: `
-          <p><strong>Zapier Learn</strong> offers completely free, short self-paced courses with certificates using a free Zapier account—covering <em>01 Chat (AI prompting), 02 Delegate (connecting AI to apps via MCP), 03 Automate (Zaps), and 04 Engineer (scalable team systems)</em>.</p>
-          <h3>3 Starter Automations Every Executive Loves</h3>
-          <ul>
-            <li><strong>Form → CRM + Slack Alert:</strong> New inquiry form submission automatically creates a HubSpot contact and posts a summary card in Slack.</li>
-            <li><strong>Labeled Email → Task Tracker:</strong> Emails labeled <code>Action-EA</code> automatically turn into Asana/ClickUp tasks with a link back to the thread.</li>
-            <li><strong>Meeting Recap → Shared Doc:</strong> Approved meeting notes automatically archive by date into the team Drive folder.</li>
-          </ul>
-          <p><strong>Pro Habit:</strong> Keep a simple <em>Automation Inventory Log</em> (Trigger, Action, Apps Connected, Owner, Last Checked) so nothing breaks silently.</p>
-        `,
-        resources: [
-          { label: 'Zapier Learn: Free Courses & Certificates', url: 'https://learn.zapier.com/', badge: 'FREE' },
-          { label: 'Zapier: Learn Zapier in 14 Days', url: 'https://zapier.com/l/learn-14-days', badge: 'FREE' }
+        "id": "m8-l2",
+        "title": "8.2 No-Code Automation with Zapier Learn (100% Free)",
+        "duration": "25 min",
+        "objectives": [
+          "Map Triggers → Filters → Actions to automate repetitive executive admin tasks.",
+          "Maintain an Automation Log so broken Zaps get caught fast."
+        ],
+        "content": "\n          <p><strong>Zapier Learn</strong> offers completely free, short self-paced courses with certificates using a free Zapier account—covering <em>01 Chat (AI prompting), 02 Delegate (connecting AI to apps via MCP), 03 Automate (Zaps), and 04 Engineer (scalable team systems)</em>.</p>\n          <h3>3 Starter Automations Every Executive Loves</h3>\n          <ul>\n            <li><strong>Form → CRM + Slack Alert:</strong> New inquiry form submission automatically creates a HubSpot contact and posts a summary card in Slack.</li>\n            <li><strong>Labeled Email → Task Tracker:</strong> Emails labeled <code>Action-EA</code> automatically turn into Asana/ClickUp tasks with a link back to the thread.</li>\n            <li><strong>Meeting Recap → Shared Doc:</strong> Approved meeting notes automatically archive by date into the team Drive folder.</li>\n          </ul>\n          <p><strong>Pro Habit:</strong> Keep a simple <em>Automation Inventory Log</em> (Trigger, Action, Apps Connected, Owner, Last Checked) so nothing breaks silently.</p>\n        ",
+        "resources": [
+          {
+            "label": "Zapier Learn: Free Courses & Certificates",
+            "url": "https://learn.zapier.com/",
+            "badge": "FREE"
+          },
+          {
+            "label": "Zapier: Learn Zapier in 14 Days",
+            "url": "https://zapier.com/l/learn-14-days",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm8-l3', title: '8.3 Building a Work-Sample Portfolio That Beats Generic Resumes', duration: '20 min',
-        objectives: ['Ship 4 concrete artifacts proving you can execute from Day 1.'],
-        content: `
-          <p>Remember: <strong>work samples beat years on a resume</strong>. Assemble this lightweight, free portfolio using redacted/mock data:</p>
-          <ol>
-            <li><strong>1-Page Sample Executive Brief:</strong> Pretend meeting brief with bios, context, decisions needed, and links.</li>
-            <li><strong>Sample Multi-Timezone Travel Itinerary:</strong> Clean 2-day PDF showing flights, hotel, transit buffers, and local times.</li>
-            <li><strong>Open Loops & Expense Tracker:</strong> Screenshot/PDF of a formatted Google Sheet with dropdowns and conditional alerts.</li>
-            <li><strong>Verified Free Badges:</strong> Add earned free credentials from HubSpot Academy, Asana Academy, Notion Academy, and Zapier Learn + your <strong>ExecDesk Academy Certificate</strong>!</li>
-          </ol>
-        `,
-        resources: [
-          { label: 'Zapier Learn Free Certificates', url: 'https://learn.zapier.com/', badge: 'FREE' },
-          { label: 'HubSpot Academy Free Certifications', url: 'https://academy.hubspot.com/certification-overview', badge: 'FREE' }
+        "id": "m8-l3",
+        "title": "8.3 Building a Work-Sample Portfolio That Beats Generic Resumes",
+        "duration": "20 min",
+        "objectives": [
+          "Ship 4 concrete artifacts proving you can execute from Day 1."
+        ],
+        "content": "\n          <p>Remember: <strong>work samples beat years on a resume</strong>. Assemble this lightweight, free portfolio using redacted/mock data:</p>\n          <ol>\n            <li><strong>1-Page Sample Executive Brief:</strong> Pretend meeting brief with bios, context, decisions needed, and links.</li>\n            <li><strong>Sample Multi-Timezone Travel Itinerary:</strong> Clean 2-day PDF showing flights, hotel, transit buffers, and local times.</li>\n            <li><strong>Open Loops & Expense Tracker:</strong> Screenshot/PDF of a formatted Google Sheet with dropdowns and conditional alerts.</li>\n            <li><strong>Verified Free Badges:</strong> Add earned free credentials from HubSpot Academy, Asana Academy, Notion Academy, and Zapier Learn + your <strong>ExecDesk Academy Certificate</strong>!</li>\n          </ol>\n        ",
+        "resources": [
+          {
+            "label": "Zapier Learn Free Certificates",
+            "url": "https://learn.zapier.com/",
+            "badge": "FREE"
+          },
+          {
+            "label": "HubSpot Academy Free Certifications",
+            "url": "https://academy.hubspot.com/certification-overview",
+            "badge": "FREE"
+          }
         ]
       },
       {
-        id: 'm8-l4', title: '8.4 Acing Structured Executive VA Interviews', duration: '20 min',
-        objectives: ['Answer behavioral questions using concrete STAR stories with metrics.'],
-        content: `
-          <p>Prepare concise 90-second stories for the 5 questions asked in nearly every EVA interview:</p>
-          <ul>
-            <li><em>"Tell me about a time two priorities collided at once—how did you handle it?"</em></li>
-            <li><em>"How do you run an executive’s inbox without missing something important?"</em></li>
-            <li><em>"Share an example of a mistake you caught before it reached a client or executive."</em></li>
-            <li><em>"What automation or AI workflow have you actually built to save time?"</em></li>
-            <li><em>"Walk me through how you onboard onto an executive’s preferences in Week 1."</em></li>
-          </ul>
-          <p>End interviews with sharp, thoughtful questions: <em>"What does winning in the first 30 days look like?"</em> and <em>"Where do you feel the biggest drag on your calendar right now?"</em></p>
-        `,
-        resources: [
-          { label: 'Pareto Talent: Structured Interview & Work Sample Insights', url: 'https://paretotalent.com/guides/executive-assistant-job-description/', badge: 'FREE' }
+        "id": "m8-l4",
+        "title": "8.4 Acing Structured Executive VA Interviews",
+        "duration": "20 min",
+        "objectives": [
+          "Answer behavioral questions using concrete STAR stories with metrics."
+        ],
+        "content": "\n          <p>Prepare concise 90-second stories for the 5 questions asked in nearly every EVA interview:</p>\n          <ul>\n            <li><em>\"Tell me about a time two priorities collided at once—how did you handle it?\"</em></li>\n            <li><em>\"How do you run an executive’s inbox without missing something important?\"</em></li>\n            <li><em>\"Share an example of a mistake you caught before it reached a client or executive.\"</em></li>\n            <li><em>\"What automation or AI workflow have you actually built to save time?\"</em></li>\n            <li><em>\"Walk me through how you onboard onto an executive’s preferences in Week 1.\"</em></li>\n          </ul>\n          <p>End interviews with sharp, thoughtful questions: <em>\"What does winning in the first 30 days look like?\"</em> and <em>\"Where do you feel the biggest drag on your calendar right now?\"</em></p>\n        ",
+        "resources": [
+          {
+            "label": "Pareto Talent: Structured Interview & Work Sample Insights",
+            "url": "https://paretotalent.com/guides/executive-assistant-job-description/",
+            "badge": "FREE"
+          }
         ]
       }
     ]
   },
-{
-  "id": "m9",
-  "num": 9,
-  "title": "M365, Google Workspace, PM & CRM Systems",
-  "shortTitle": "Systems & AI Ops",
-  "icon": "layers",
-  "color": "indigo",
-  "level": "Intermediate",
-  "estHours": "3 hrs",
-  "summary": "Coordinate calendars, action items, stakeholder notes, and safe AI-assisted executive workflows across modern stacks.",
-  "lessons": [
-    {
-      "id": "m9-l1",
-      "title": "9.1 Microsoft 365 & Google Workspace Power Admin",
-      "duration": "20 min",
-      "objectives": [
-        "Maintain inbox filter rules, shared calendars, and clean folder permissions.",
-        "Manage timezone conversions accurately across global executive travel."
-      ],
-      "summary": "Verify every calendar invite includes agenda, goal, link, and confirmed timezone.",
-      "body": "<p>Verify every calendar invite includes agenda, goal, link, and confirmed timezone.</p><p><strong>Security Tie-In:</strong> Cross-check <a href='secureops.html' style='text-decoration:underline;font-weight:600;'>SecureOps Academy</a> fundamentals (MFA, phishing defense, least privilege) alongside this workflow.</p>",
-      "keyTakeaway": "Verify every calendar invite includes agenda, goal, link, and confirmed timezone.",
-      "resources": []
-    },
-    {
-      "id": "m9-l2",
-      "title": "9.2 Asana / ClickUp Action-Item & OKR Tracking",
-      "duration": "20 min",
-      "objectives": [
-        "Capture meeting decisions directly into owned, dated project tasks.",
-        "Send crisp Friday executive digests highlighting blockers and wins."
-      ],
-      "summary": "Every meeting ends with zero orphaned action items.",
-      "body": "<p>Every meeting ends with zero orphaned action items.</p><p><strong>Security Tie-In:</strong> Cross-check <a href='secureops.html' style='text-decoration:underline;font-weight:600;'>SecureOps Academy</a> fundamentals (MFA, phishing defense, least privilege) alongside this workflow.</p>",
-      "keyTakeaway": "Every meeting ends with zero orphaned action items.",
-      "resources": []
-    },
-    {
-      "id": "m9-l3",
-      "title": "9.3 CRM Stakeholder Context & Pre-Meeting Briefs",
-      "duration": "20 min",
-      "objectives": [
-        "Log VIP preferences, renewal dates, and open threads inside CRM notes.",
-        "Deliver concise 1-page briefing packets 24 hours before key calls."
-      ],
-      "summary": "Prep briefs answer: Who, Goal, Context, Risk, and Desired Outcome.",
-      "body": "<p>Prep briefs answer: Who, Goal, Context, Risk, and Desired Outcome.</p><p><strong>Security Tie-In:</strong> Cross-check <a href='secureops.html' style='text-decoration:underline;font-weight:600;'>SecureOps Academy</a> fundamentals (MFA, phishing defense, least privilege) alongside this workflow.</p>",
-      "keyTakeaway": "Prep briefs answer: Who, Goal, Context, Risk, and Desired Outcome.",
-      "resources": []
-    },
-    {
-      "id": "m9-l4",
-      "title": "9.4 Safe AI-Assisted Executive Workflows",
-      "duration": "20 min",
-      "objectives": [
-        "Use AI to tighten drafts and summarize non-confidential meeting notes.",
-        "Enforce strict redlines against pasting NDAs, payroll, or IDs into public AI."
-      ],
-      "summary": "Always review AI outputs line-by-line before sending externally.",
-      "body": "<p>Always review AI outputs line-by-line before sending externally.</p><p><strong>Security Tie-In:</strong> Cross-check <a href='secureops.html' style='text-decoration:underline;font-weight:600;'>SecureOps Academy</a> fundamentals (MFA, phishing defense, least privilege) alongside this workflow.</p>",
-      "keyTakeaway": "Always review AI outputs line-by-line before sending externally.",
-      "resources": []
-    }
-  ]
-},
-{
-  "id": "m10",
-  "num": 10,
-  "title": "Executive Confidentiality, Security & Portfolio",
-  "shortTitle": "Security & Portfolio",
-  "icon": "shield",
-  "color": "teal",
-  "level": "Capstone",
-  "estHours": "2.5 hrs",
-  "summary": "Defend executives against impersonation scams, handle sensitive logins safely, and build a sharp EA portfolio.",
-  "lessons": [
-    {
-      "id": "m10-l1",
-      "title": "10.1 Impersonation & Urgent Request Defense",
-      "duration": "15 min",
-      "objectives": [
-        "Spot fake CEO gift-card, wire, and MFA-reset requests.",
-        "Verify unusual financial or credential demands out-of-band."
-      ],
-      "summary": "Urgency + secrecy is the classic signature of social engineering.",
-      "body": "<p>Urgency + secrecy is the classic signature of social engineering.</p><p><strong>Security Tie-In:</strong> Cross-check <a href='secureops.html' style='text-decoration:underline;font-weight:600;'>SecureOps Academy</a> fundamentals (MFA, phishing defense, least privilege) alongside this workflow.</p>",
-      "keyTakeaway": "Urgency + secrecy is the classic signature of social engineering.",
-      "resources": []
-    },
-    {
-      "id": "m10-l2",
-      "title": "10.2 Delegated Access, Password Vaults & NDAs",
-      "duration": "15 min",
-      "objectives": [
-        "Request delegated inbox/calendar rights instead of sharing master passwords.",
-        "Use encrypted password managers (1Password/Bitwarden) and MFA."
-      ],
-      "summary": "Clean offboarding removes all access within 24 hours.",
-      "body": "<p>Clean offboarding removes all access within 24 hours.</p><p><strong>Security Tie-In:</strong> Cross-check <a href='secureops.html' style='text-decoration:underline;font-weight:600;'>SecureOps Academy</a> fundamentals (MFA, phishing defense, least privilege) alongside this workflow.</p>",
-      "keyTakeaway": "Clean offboarding removes all access within 24 hours.",
-      "resources": []
-    },
-    {
-      "id": "m10-l3",
-      "title": "10.3 Executive Conflict & Inbox Triage Case Study",
-      "duration": "20 min",
-      "objectives": [
-        "Document a realistic double-booked board call resolution across 3 timezones.",
-        "Build a clean sample End-of-Day executive snapshot."
-      ],
-      "summary": "Use fictional names and clearly labeled training scenarios.",
-      "body": "<p>Use fictional names and clearly labeled training scenarios.</p><p><strong>Security Tie-In:</strong> Cross-check <a href='secureops.html' style='text-decoration:underline;font-weight:600;'>SecureOps Academy</a> fundamentals (MFA, phishing defense, least privilege) alongside this workflow.</p>",
-      "keyTakeaway": "Use fictional names and clearly labeled training scenarios.",
-      "resources": []
-    },
-    {
-      "id": "m10-l4",
-      "title": "10.4 Portfolio Packaging & SecureOps Cross-Check",
-      "duration": "15 min",
-      "objectives": [
-        "Pair ExecDesk proof with SecureOps fundamentals.",
-        "Keep claims factual and focused on demonstrated workflow reliability."
-      ],
-      "summary": "Hiring founders value calm judgment and organized proof of work.",
-      "body": "<p>Hiring founders value calm judgment and organized proof of work.</p><p><strong>Security Tie-In:</strong> Cross-check <a href='secureops.html' style='text-decoration:underline;font-weight:600;'>SecureOps Academy</a> fundamentals (MFA, phishing defense, least privilege) alongside this workflow.</p>",
-      "keyTakeaway": "Hiring founders value calm judgment and organized proof of work.",
-      "resources": []
-    }
-  ]
-}
+  {
+    "id": "m9",
+    "num": 9,
+    "title": "M365, Google Workspace, PM & CRM Systems",
+    "shortTitle": "Systems & AI Ops",
+    "icon": "layers",
+    "color": "indigo",
+    "level": "Intermediate",
+    "estHours": "3 hrs",
+    "summary": "Coordinate calendars, action items, stakeholder notes, and safe AI-assisted executive workflows across modern stacks.",
+    "lessons": [
+      {
+        "id": "m9-l1",
+        "title": "9.1 Microsoft 365 & Google Workspace Power Admin",
+        "duration": "20 min",
+        "objectives": [
+          "Maintain inbox filter rules, shared calendars, and clean folder permissions.",
+          "Manage timezone conversions accurately across global executive travel."
+        ],
+        "summary": "Verify every calendar invite includes agenda, goal, link, and confirmed timezone.",
+        "keyTakeaway": "Verify every calendar invite includes agenda, goal, link, and confirmed timezone.",
+        "resources": [],
+        "content": "<p>Executive Assistants are often the informal system administrators for an executive's Google Workspace or Microsoft 365 account. Clean rules and permission discipline save hours every week and prevent accidental calendar or inbox leaks.</p>\n    <table>\n      <thead><tr><th>Area</th><th>Admin Standard</th><th>Common Failure to Avoid</th></tr></thead>\n      <tbody>\n        <tr><td><strong>Inbox Rules &amp; Labels</strong></td><td>Auto-label newsletters, receipts, and CC-only threads; keep VIP senders and urgent approvals at the top.</td><td>Silently archiving client or legal notices without a daily digest check.</td></tr>\n        <tr><td><strong>Shared Calendars</strong></td><td>Use role-based permissions (\"See all event details\" for internal EA, \"Free/Busy\" for external peers).</td><td>Sharing private board or HR details publicly on a booking link.</td></tr>\n        <tr><td><strong>Global Time Zones</strong></td><td>Confirm both city names and UTC/DST offsets inside every invite header before sending.</td><td>Assuming EST/EDT or GMT/BST does not shift across DST changeover weeks.</td></tr>\n        <tr><td><strong>Drive / OneDrive Folders</strong></td><td>Grant folder-level access by role and review external share links monthly.</td><td>Leaving \"Anyone with the link\" active on compensation or board decks.</td></tr>\n      </tbody>\n    </table>\n    <h4>Quick Invite QA Checklist</h4>\n    <ul>\n      <li>Clear title following <code>[Purpose] — [Exec / Stakeholder]</code> format.</li>\n      <li>Confirmed agenda, 1-line decision goal, and verified video link (Zoom/Meet/Teams).</li>\n      <li>Both sender and attendee time zones double-checked (especially during March/November DST shifts).</li>\n      <li>Correct attendee permissions (disable guest invite-forwarding on confidential meetings).</li>\n    </ul>\n    <p><strong>Key Takeaway:</strong> Never send a calendar invite or folder link until permissions, agenda, video link, and time-zone offsets are verified.</p>"
+      },
+      {
+        "id": "m9-l2",
+        "title": "9.2 Asana / ClickUp Action-Item & OKR Tracking",
+        "duration": "20 min",
+        "objectives": [
+          "Capture meeting decisions directly into owned, dated project tasks.",
+          "Send crisp Friday executive digests highlighting blockers and wins."
+        ],
+        "summary": "Every meeting ends with zero orphaned action items.",
+        "keyTakeaway": "Every meeting ends with zero orphaned action items.",
+        "resources": [],
+        "content": "<p>Executives rarely miss work because of a lack of talent—they miss commitments because action items sit buried in Slack threads, emails, and meeting notes. Tools like Asana, ClickUp, and Monday.com act as the single operational source of truth.</p>\n    <h4>Turning Meetings Into Tracked Actions (Same-Day SOP)</h4>\n    <ol>\n      <li><strong>Capture within 2 hours:</strong> Extract every decision, owner, and deadline from meeting notes into the PM board before memory fades.</li>\n      <li><strong>Write action-verb titles:</strong> Use <em>\"Send signed SOW to Vendor X\"</em> rather than vague titles like <em>\"Vendor X follow-up.\"</em></li>\n      <li><strong>Enforce one owner per task:</strong> Shared ownership equals zero ownership. Add supporting collaborators as watchers, not co-assignees.</li>\n      <li><strong>Link to OKRs / quarterly goals:</strong> Tag each project task under its parent quarterly objective so the executive sees progress at a glance.</li>\n      <li><strong>Run a Friday sweep:</strong> Flag overdue items, request status updates asynchronously, and surface only true blockers in Monday's exec brief.</li>\n    </ol>\n    <p><strong>Common Pitfall:</strong> Creating 30 micro-tasks that clutter the executive's dashboard. Keep executive-facing views filtered to milestones, approvals, and blocked items only.</p>\n    <p><strong>Key Takeaway:</strong> Every meeting outcome needs a named owner, a concrete deliverable, a due date, and a tracked link inside the PM tool.</p>"
+      },
+      {
+        "id": "m9-l3",
+        "title": "9.3 CRM Stakeholder Context & Pre-Meeting Briefs",
+        "duration": "20 min",
+        "objectives": [
+          "Log VIP preferences, renewal dates, and open threads inside CRM notes.",
+          "Deliver concise 1-page briefing packets 24 hours before key calls."
+        ],
+        "summary": "Prep briefs answer: Who, Goal, Context, Risk, and Desired Outcome.",
+        "keyTakeaway": "Prep briefs answer: Who, Goal, Context, Risk, and Desired Outcome.",
+        "resources": [],
+        "content": "<p>A sharp pre-meeting brief lets an executive walk into any investor, board, or client call looking completely prepared in under two minutes. Your CRM (HubSpot, Salesforce, Pipedrive, or Notion) holds the relationship history that powers that brief.</p>\n    <h4>The 1-Page Pre-Meeting Brief Structure</h4>\n    <table>\n      <thead><tr><th>Section</th><th>What to Include (BLUF Style)</th></tr></thead>\n      <tbody>\n        <tr><td><strong>Meeting Goal</strong></td><td>1 sentence: why this meeting is happening and the desired outcome.</td></tr>\n        <tr><td><strong>Stakeholder Context</strong></td><td>Name, title, company, LinkedIn/bio line, and last interaction date from the CRM.</td></tr>\n        <tr><td><strong>Open Threads</strong></td><td>Unresolved promises, pending invoices, or follow-ups from the prior call.</td></tr>\n        <tr><td><strong>Talking Points / Risks</strong></td><td>2–3 bulleted priorities plus any sensitive topic to handle carefully.</td></tr>\n        <tr><td><strong>Attachments</strong></td><td>Direct links to the deck, contract, or spreadsheet—checked for access permissions.</td></tr>\n      </tbody>\n    </table>\n    <p><strong>CRM Hygiene Rule:</strong> Log every key call outcome, stakeholder preference, and next-step date inside the CRM within 24 hours so institutional memory never lives only in your head.</p>\n    <p><strong>Key Takeaway:</strong> Deliver pre-meeting briefs by 4:00 PM the business day prior so the executive has time to review before the call.</p>"
+      },
+      {
+        "id": "m9-l4",
+        "title": "9.4 Safe AI-Assisted Executive Workflows",
+        "duration": "20 min",
+        "objectives": [
+          "Use AI to tighten drafts and summarize non-confidential meeting notes.",
+          "Enforce strict redlines against pasting NDAs, payroll, or IDs into public AI."
+        ],
+        "summary": "Always review AI outputs line-by-line before sending externally.",
+        "keyTakeaway": "Always review AI outputs line-by-line before sending externally.",
+        "resources": [],
+        "content": "<p>AI tools speed up executive drafting, meeting summarization, and travel research—but careless usage exposes confidential corporate data and introduces factual errors. Treat AI as a fast junior drafter, never an autonomous sender.</p>\n    <h4>Safe vs. Unsafe Data Boundaries</h4>\n    <table>\n      <thead><tr><th>Safe to Use in Approved AI Tools</th><th>NEVER Paste Into Public AI Chatbots</th></tr></thead>\n      <tbody>\n        <tr><td>Public press releases, news summaries, and industry research</td><td>Signed NDAs, M&amp;A memos, or unannounced earnings</td></tr>\n        <tr><td>Blank agenda templates, formatting prompts, and SOP skeletons</td><td>Payroll numbers, SSNs, passports, or personal home addresses</td></tr>\n        <tr><td>Anonymized bullet notes with names/companies stripped</td><td>Passwords, MFA codes, API keys, or private banking details</td></tr>\n      </tbody>\n    </table>\n    <h4>4-Step Human-in-the-Loop AI Workflow</h4>\n    <ol>\n      <li><strong>Redact first:</strong> Replace sensitive names, deal values, and client identifiers with placeholders like <code>[Client A]</code>.</li>\n      <li><strong>Constrain the prompt:</strong> Specify audience, tone, length limit (e.g., under 150 words), and required format.</li>\n      <li><strong>Fact-check every detail:</strong> Verify dates, dollar figures, names, and links manually against source documents.</li>\n      <li><strong>Own the final send:</strong> The executive (or you) reads and approves every external message before it leaves the inbox.</li>\n    </ol>\n    <p><strong>Key Takeaway:</strong> Use AI to compress first-draft time, keep sensitive data out of public prompts, and never bypass human review.</p>"
+      }
+    ]
+  },
+  {
+    "id": "m10",
+    "num": 10,
+    "title": "Executive Confidentiality, Security & Portfolio",
+    "shortTitle": "Security & Portfolio",
+    "icon": "shield",
+    "color": "teal",
+    "level": "Capstone",
+    "estHours": "2.5 hrs",
+    "summary": "Defend executives against impersonation scams, handle sensitive logins safely, and build a sharp EA portfolio.",
+    "lessons": [
+      {
+        "id": "m10-l1",
+        "title": "10.1 Impersonation & Urgent Request Defense",
+        "duration": "15 min",
+        "objectives": [
+          "Spot fake CEO gift-card, wire, and MFA-reset requests.",
+          "Verify unusual financial or credential demands out-of-band."
+        ],
+        "summary": "Urgency + secrecy is the classic signature of social engineering.",
+        "keyTakeaway": "Urgency + secrecy is the classic signature of social engineering.",
+        "resources": [],
+        "content": "<p>Executive Assistants are prime targets for Business Email Compromise (BEC) and CEO-impersonation scams because attackers know EAs move quickly to satisfy urgent leadership requests. Recognizing the pattern stops costly fraud immediately.</p>\n    <h4>Classic Social-Engineering Red Flags</h4>\n    <ul>\n      <li><strong>Urgency + secrecy:</strong> <em>\"I'm in a board meeting—buy 10 gift cards immediately and don't call me.\"</em></li>\n      <li><strong>Lookalike domains:</strong> <code>ceo@acrne-corp.com</code> (using <code>rn</code> instead of <code>m</code>) or a free personal Gmail spoofing the exec's name.</li>\n      <li><strong>Unexpected payment/MFA shifts:</strong> Requests to wire funds to a new bank account or read back a 6-digit login code.</li>\n      <li><strong>Tone mismatch:</strong> Formal phrasing, odd punctuation, or requests that bypass your normal approval channel.</li>\n    </ul>\n    <h4>Out-of-Band Verification Protocol</h4>\n    <ol>\n      <li><strong>Pause—do not reply</strong> to the suspicious email or text thread.</li>\n      <li><strong>Verify via a separate trusted channel:</strong> Call the executive's saved phone number or message them on internal Slack/Teams.</li>\n      <li><strong>Report immediately:</strong> Alert IT/Security and preserve the original email headers for inspection.</li>\n    </ol>\n    <p><strong>Security Tie-In:</strong> Cross-check <a href=\"secureops.html\" style=\"text-decoration:underline;font-weight:600;\">SecureOps Academy</a> fundamentals (MFA, phishing triage, least privilege) alongside this workflow.</p>\n    <p><strong>Key Takeaway:</strong> No real executive will ever penalize you for spending 60 seconds verifying an unusual financial or credential request out-of-band.</p>"
+      },
+      {
+        "id": "m10-l2",
+        "title": "10.2 Delegated Access, Password Vaults & NDAs",
+        "duration": "15 min",
+        "objectives": [
+          "Request delegated inbox/calendar rights instead of sharing master passwords.",
+          "Use encrypted password managers (1Password/Bitwarden) and MFA."
+        ],
+        "summary": "Clean offboarding removes all access within 24 hours.",
+        "keyTakeaway": "Clean offboarding removes all access within 24 hours.",
+        "resources": [],
+        "content": "<p>Professional EAs handle board decks, legal drafts, payroll summaries, and executive travel IDs. Handling credentials and confidential records cleanly separates trusted senior EAs from high-risk assistants.</p>\n    <h4>Password Vault &amp; Delegated Access Rules</h4>\n    <ul>\n      <li><strong>Never accept plaintext passwords:</strong> Request delegated accounts (Google Workspace delegate, M365 Shared Mailbox, Slack guest, Meta Business role) or encrypted password-manager shares (1Password, Bitwarden, Dashlane).</li>\n      <li><strong>Never share passwords in chat or email:</strong> Even encrypted chats create long-term audit leaks if a device is later compromised.</li>\n      <li><strong>Enable MFA everywhere:</strong> Use an authenticator app or hardware key—never disable two-factor authentication for convenience.</li>\n      <li><strong>Enforce NDAs &amp; offboarding:</strong> Confirm an active NDA before viewing sensitive records, and return/revoke all delegated access within 24 hours when an engagement ends.</li>\n    </ul>\n    <p><strong>Key Takeaway:</strong> Least-privilege access protects both the executive and you—never ask for admin rights or master passwords when delegated access does the job.</p>"
+      },
+      {
+        "id": "m10-l3",
+        "title": "10.3 Executive Conflict & Inbox Triage Case Study",
+        "duration": "20 min",
+        "objectives": [
+          "Document a realistic double-booked board call resolution across 3 timezones.",
+          "Build a clean sample End-of-Day executive snapshot."
+        ],
+        "summary": "Use fictional names and clearly labeled training scenarios.",
+        "keyTakeaway": "Use fictional names and clearly labeled training scenarios.",
+        "resources": [],
+        "content": "<p>Put your entire ExecDesk toolkit together on this realistic capstone scenario. Review the facts below, decide your exact prioritization order, and map every communication step.</p>\n    <h4>Scenario: Monday 7:30 AM Global Travel &amp; Board Conflict</h4>\n    <p>Your CEO's flight from London (LHR) to New York (JFK) is delayed 4 hours—pushing landing from 11:00 AM ET to 3:00 PM ET. On the calendar: (1) an urgent 12:30 PM ET investor lunch with a lead partner, (2) a 2:00 PM ET internal hiring sync, (3) an urgent Slack ping from \"CEO\" asking you to urgently email your personal bank details for a catering reimbursement, and (4) a 4:30 PM ET board prep rehearsal.</p>\n    <h4>Ideal Executive VA Action Sequence</h4>\n    <ol>\n      <li><strong>Security check first:</strong> Flag item (3) immediately—do not send bank details; verify via saved phone/internal channel and report to IT as suspected impersonation.</li>\n      <li><strong>Protect external relationships:</strong> Alert the lead investor immediately about the delay, apologize concisely, and offer two concrete options (reschedule dinner at 6:30 PM ET or convert to a 30-min video call at 4:00 PM ET).</li>\n      <li><strong>Clear internal friction:</strong> Push the 2:00 PM internal hiring sync to a delegate or Thursday slot, protecting the 4:30 PM board prep rehearsal.</li>\n      <li><strong>Send 1 BLUF brief:</strong> Message the CEO one crisp summary with confirmed status, proposed options, and updated ground transport details—never 5 fragmented messages.</li>\n    </ol>\n    <p><strong>Key Takeaway:</strong> Great executive support combines calm threat awareness, proactive stakeholder care, and concise BLUF communication under pressure.</p>"
+      },
+      {
+        "id": "m10-l4",
+        "title": "10.4 Portfolio Packaging & SecureOps Cross-Check",
+        "duration": "15 min",
+        "objectives": [
+          "Pair ExecDesk proof with SecureOps fundamentals.",
+          "Keep claims factual and focused on demonstrated workflow reliability."
+        ],
+        "summary": "Hiring founders value calm judgment and organized proof of work.",
+        "keyTakeaway": "Hiring founders value calm judgment and organized proof of work.",
+        "resources": [],
+        "content": "<p>Hiring managers want proof you can organize real chaos—not just certificates or buzzwords. Because client data is confidential, a great EA portfolio uses strictly fictional, anonymized work samples that showcase structure and judgement.</p>\n    <h4>4 High-Impact Fictional Portfolio Pieces</h4>\n    <table>\n      <thead><tr><th>Sample Artifact</th><th>What It Proves</th></tr></thead>\n      <tbody>\n        <tr><td><strong>Redacted Weekly Exec Brief</strong></td><td>BLUF writing, priority triage, and decision-ready formatting.</td></tr>\n        <tr><td><strong>Multi-Timezone Travel Dossier</strong></td><td>Logistics accuracy, buffer planning, and contingency thinking.</td></tr>\n        <tr><td><strong>Inbox Triage &amp; Filter SOP</strong></td><td>Process documentation, SLA rules, and delegation discipline.</td></tr>\n        <tr><td><strong>Meeting-to-Action Tracker</strong></td><td>Follow-through across PM tools with owners, dates, and status tags.</td></tr>\n      </tbody>\n    </table>\n    <p><strong>Final Security Cross-Check:</strong> Confirm zero real client names, email addresses, invoices, or confidential URLs appear anywhere in your portfolio. Cross-check <a href=\"secureops.html\" style=\"text-decoration:underline;font-weight:600;\">SecureOps Academy</a> before sharing public links, then upload your verified samples inside the browser-based Portfolio Builder.</p>\n    <p><strong>Key Takeaway:</strong> Three sharp, clearly labeled fictional samples outperform a 20-page generic resume every time.</p>"
+      }
+    ]
+  }
 ];
 
 const QUIZZES = {
@@ -1853,81 +1964,125 @@ const QUIZZES = {
     ]
   },
   "m9": {
-  "title": "Module 9: M365, Google Workspace, PM & CRM Systems Quiz",
-  "questions": [
-    {
-      "q": "What should NEVER be pasted into a public AI chatbot while drafting exec briefs?",
-      "options": [
-        "Confidential NDAs, payroll numbers, passwords, or private IDs",
-        "General formatting instructions",
-        "Blank template headings",
-        "Public press releases"
-      ],
-      "a": 0,
-      "exp": "Public AI tools should never receive sensitive executive or personal data."
-    },
-    {
-      "q": "When should an executive pre-meeting briefing packet ideally arrive?",
-      "options": [
-        "12–24 hours before the meeting",
-        "10 minutes after the meeting ends",
-        "Next quarter",
-        "Only if requested twice"
-      ],
-      "a": 0,
-      "exp": "Early delivery lets executives scan context calmly and show up prepared."
-    },
-    {
-      "q": "What makes a follow-up action log reliable?",
-      "options": [
-        "Every item has 1 owner, 1 clear verb, and 1 due date",
-        "Vague bullet points with no names",
-        "Unedited chat dumps",
-        "Hidden personal notes"
-      ],
-      "a": 0,
-      "exp": "Clear ownership stops important commitments from stalling."
-    }
-  ]
-},
+    "title": "Module 9: M365, Google Workspace, PM & CRM Systems Quiz",
+    "questions": [
+      {
+        "q": "What should NEVER be pasted into a public AI chatbot while drafting exec briefs?",
+        "options": [
+          "Confidential NDAs, payroll numbers, passwords, or private IDs",
+          "General formatting instructions",
+          "Blank template headings",
+          "Public press releases"
+        ],
+        "a": 0,
+        "exp": "Public AI tools should never receive sensitive executive or personal data."
+      },
+      {
+        "q": "When should an executive pre-meeting briefing packet ideally arrive?",
+        "options": [
+          "12–24 hours before the meeting",
+          "10 minutes after the meeting ends",
+          "Next quarter",
+          "Only if requested twice"
+        ],
+        "a": 0,
+        "exp": "Early delivery lets executives scan context calmly and show up prepared."
+      },
+      {
+        "q": "What makes a follow-up action log reliable?",
+        "options": [
+          "Every item has 1 owner, 1 clear verb, and 1 due date",
+          "Vague bullet points with no names",
+          "Unedited chat dumps",
+          "Hidden personal notes"
+        ],
+        "a": 0,
+        "exp": "Clear ownership stops important commitments from stalling."
+      },
+      {
+        "q": "When sending a calendar invite across US and European teams near a Daylight Saving Time shift, what is the safest check?",
+        "options": [
+          "Assume the hour offset never changes",
+          "Verify both city names and UTC/local offsets directly in the invite",
+          "Send a blank hold with no time zone",
+          "Ask attendees to convert manually"
+        ],
+        "a": 1,
+        "exp": "US and European DST changeover dates differ by 1–2 weeks, so checking both city offsets prevents missed executive meetings."
+      },
+      {
+        "q": "What makes a pre-meeting brief genuinely usable for a busy executive in under 2 minutes?",
+        "options": [
+          "A 4-page transcript of past emails",
+          "BLUF structure: meeting goal, stakeholder context, open threads, talking points, and verified links",
+          "Raw calendar exports with no commentary",
+          "Only the meeting start time and video link"
+        ],
+        "a": 1,
+        "exp": "Executives need concise, decision-ready context with working links delivered the business day before."
+      }
+    ]
+  },
   "m10": {
-  "title": "Module 10: Executive Confidentiality, Security & Portfolio Quiz",
-  "questions": [
-    {
-      "q": "What is the safest way for an EA to manage an executive's inbox and calendar?",
-      "options": [
-        "Delegated permissions with individual login & MFA enabled",
-        "Sharing the executive's master password in Slack",
-        "Writing logins in a shared spreadsheet",
-        "Disabling MFA"
-      ],
-      "a": 0,
-      "exp": "Delegated access keeps an audit trail and can be revoked anytime."
-    },
-    {
-      "q": "An email claiming to be the founder urgently requests 5 gift cards and asks you NOT to call. What is this?",
-      "options": [
-        "A classic impersonation / social engineering scam",
-        "Normal Friday admin work",
-        "A calendar update",
-        "An HR policy"
-      ],
-      "a": 0,
-      "exp": "Always confirm unusual requests via a trusted secondary channel."
-    },
-    {
-      "q": "Which trait makes an Executive Assistant portfolio stand out honestly?",
-      "options": [
-        "Clear fictional case studies (calendar triage, 1-page brief, EOD digest)",
-        "Unverified revenue guarantees",
-        "Real confidential client screenshots",
-        "Buzzword walls"
-      ],
-      "a": 0,
-      "exp": "Clean simulated deliverables prove judgment without violating NDAs."
-    }
-  ]
-}
+    "title": "Module 10: Executive Confidentiality, Security & Portfolio Quiz",
+    "questions": [
+      {
+        "q": "What is the safest way for an EA to manage an executive's inbox and calendar?",
+        "options": [
+          "Delegated permissions with individual login & MFA enabled",
+          "Sharing the executive's master password in Slack",
+          "Writing logins in a shared spreadsheet",
+          "Disabling MFA"
+        ],
+        "a": 0,
+        "exp": "Delegated access keeps an audit trail and can be revoked anytime."
+      },
+      {
+        "q": "An email claiming to be the founder urgently requests 5 gift cards and asks you NOT to call. What is this?",
+        "options": [
+          "A classic impersonation / social engineering scam",
+          "Normal Friday admin work",
+          "A calendar update",
+          "An HR policy"
+        ],
+        "a": 0,
+        "exp": "Always confirm unusual requests via a trusted secondary channel."
+      },
+      {
+        "q": "Which trait makes an Executive Assistant portfolio stand out honestly?",
+        "options": [
+          "Clear fictional case studies (calendar triage, 1-page brief, EOD digest)",
+          "Unverified revenue guarantees",
+          "Real confidential client screenshots",
+          "Buzzword walls"
+        ],
+        "a": 0,
+        "exp": "Clean simulated deliverables prove judgment without violating NDAs."
+      },
+      {
+        "q": "When sharing access to an executive's inbox or password vault, what is the industry-standard method?",
+        "options": [
+          "Ask for their master password over Slack",
+          "Use delegated role-based access or encrypted vault sharing with MFA enabled",
+          "Save logins in a shared Google Doc",
+          "Turn off two-factor authentication temporarily"
+        ],
+        "a": 1,
+        "exp": "Delegated access and encrypted password managers preserve audit logs and allow instant revocation without exposing master credentials."
+      },
+      {
+        "q": "What should NEVER appear in a public Executive VA portfolio?",
+        "options": [
+          "Fictional redacted weekly briefs",
+          "Real client names, confidential decks, emails, or invoices",
+          "A sample multi-timezone travel dossier",
+          "A blank inbox triage SOP template"
+        ],
+        "a": 1,
+        "exp": "Portfolios must use strictly fictional or anonymized examples so client confidentiality and NDAs are never breached."
+      }
+    ]
+  }
 };
 
 const TRIAGE_EMAILS = [
@@ -2077,6 +2232,19 @@ function isModuleUnlocked(modId) {
   const idx = MODULES.findIndex(m => m.id === modId);
   if (idx <= 0) return true;
   return isModuleQuizPassed(MODULES[idx - 1].id);
+}
+function getIncompleteRequirementsHtml() {
+  const missingLessons = [];
+  const missingQuizzes = [];
+  MODULES.forEach(m => {
+    const un = m.lessons.filter(l => !state.completedLessons.includes(l.id));
+    if (un.length > 0) missingLessons.push('Module ' + m.num + ' (' + un.map(u => u.title.split(' ')[0]).join(', ') + ')');
+    if (!isModuleQuizPassed(m.id)) missingQuizzes.push('Module ' + m.num + ' Quiz');
+  });
+  const parts = [];
+  if (missingLessons.length) parts.push('<strong>Unchecked lessons:</strong> ' + missingLessons.join(' · '));
+  if (missingQuizzes.length) parts.push('<strong>Pending quizzes (&ge;80%):</strong> ' + missingQuizzes.join(' · '));
+  return parts.length ? '<div class="mt-3 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3 text-left max-w-xl mx-auto space-y-1">' + parts.map(p => '<div>' + p + '</div>').join('') + '</div>' : '';
 }
 function areAllModulesCompleted() {
   return MODULES.every(m => isModuleLessonsDone(m.id) && isModuleQuizPassed(m.id));
@@ -2962,7 +3130,8 @@ function renderCertificateCard() {
       <div class="bg-white rounded-2xl border border-slate-200 p-8 text-center shadow-sm">
         <div class="w-12 h-12 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center mx-auto mb-3"><i data-lucide="lock" class="w-6 h-6"></i></div>
         <h3 class="text-lg font-extrabold text-slate-900 mb-1">Official Certificate Locked</h3>
-        <p class="text-sm text-slate-600 max-w-md mx-auto">Complete all 10 modules (all lessons + 80% on each module quiz) and score at least <strong>80%</strong> on the Final Exam to unlock your verified certificate with QR code.</p>
+        <p class="text-sm text-slate-600 max-w-md mx-auto">Complete all 10 modules (all 40 lessons + 80% on each module quiz) and score at least <strong>80%</strong> on the Final Exam to unlock your verified certificate with QR code.</p>
+        ${getIncompleteRequirementsHtml()}
       </div>`;
   }
   const pct = Math.round((state.finalExam.score / state.finalExam.total) * 100);
